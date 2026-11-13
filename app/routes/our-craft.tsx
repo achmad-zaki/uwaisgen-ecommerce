@@ -16,11 +16,11 @@ import { siteConfig } from "~/config/site";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: `Our Craft & Materials — ${siteConfig.name}` },
+    { title: `Keahlian & Material Kami — ${siteConfig.name}` },
     {
       name: "description",
       content:
-        "Discover the time-honored craftsmanship behind UwaisGen: sacred Balinese Endek weaving, natural jute fibers, and genuine hand-burnished leather.",
+        "Pelajari keahlian tradisional di balik UwaisGen: tenun ikat Endek Bali yang sakral, serat goni alami, dan kulit sapi asli yang dipoles manual.",
     },
   ];
 }
@@ -34,25 +34,25 @@ export default function OurCraftPage() {
         {/* Breadcrumb */}
         <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-1.5 text-xs text-muted-foreground font-sans">
           <Link to="/" className="hover:text-foreground transition-colors">
-            Home
+            Beranda
           </Link>
           <RiArrowRightSLine className="size-3.5 text-muted-foreground/60" />
-          <span className="text-foreground font-medium">Our Craft</span>
+          <span className="text-foreground font-medium">Keahlian Kami</span>
         </nav>
 
         {/* Hero Section */}
         <div className="py-10 md:py-16 text-center max-w-3xl mx-auto space-y-4">
           <span className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.2em] font-semibold text-primary font-sans bg-primary-50 px-3.5 py-1 rounded-full border border-primary-200/60 shadow-2xs">
             <RiHammerLine className="size-3.5" />
-            <span>BALINESE ARTISAN WORKMANSHIP</span>
+            <span>SENI KERAJINAN TANGAN BALI</span>
           </span>
 
           <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl font-medium tracking-tight text-foreground leading-[1.12]">
-            The Art of Balinese Craftsmanship
+            Seni Kerajinan Tangan Bali
           </h1>
 
           <p className="text-base sm:text-lg text-muted-foreground leading-relaxed pt-2">
-            Every UwaisGen piece is born from a harmonious union between three raw materials: sacred woven Endek, natural golden jute, and genuine leather, assembled slowly by hand.
+            Setiap karya UwaisGen terlahir dari perpaduan harmonis tiga material utama: tenun ikat Endek sakral, serat goni alami, dan kulit sapi asli yang dirakit perlahan dengan tangan.
           </p>
         </div>
 
@@ -112,7 +112,7 @@ export default function OurCraftPage() {
                   <div className="pt-2">
                     <Button asChild variant="outline" size="default" className="gap-2">
                       <Link to={`/products?material=${mat.id}`}>
-                        <span>Explore {mat.name} Pieces</span>
+                        <span>Lihat Koleksi {mat.name}</span>
                         <RiArrowRightLine className="size-4" />
                       </Link>
                     </Button>
@@ -126,9 +126,9 @@ export default function OurCraftPage() {
         {/* 5-Step Production Journey */}
         <section className="my-16 md:my-24 py-16 px-6 sm:px-10 rounded-2xl bg-secondary/40 border border-border">
           <SectionHeading
-            eyebrow="Slow Creation"
-            title="The Making Process"
-            subtitle="From initial warp bundling on wooden handlooms to final edge burnishing, explore our meticulous 5-step journey."
+            eyebrow="Karya Penuh Kesabaran"
+            title="Proses Pembuatan"
+            subtitle="Mulai dari penataan untaian benang pada alat tenun kayu hingga tahap pemolesan tepi kulit, telusuri 5 langkah cermat proses kami."
             align="center"
           />
 
@@ -155,18 +155,18 @@ export default function OurCraftPage() {
         {/* Sustainability & Community Highlight */}
         <section className="my-16 text-center max-w-2xl mx-auto space-y-4">
           <span className="text-xs uppercase tracking-widest text-primary font-semibold block font-sans">
-            SUSTAINABLE HERITAGE
+            WARISAN BERKELANJUTAN
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl font-medium tracking-tight text-foreground">
-            Respect for the Craft, Honor for the Makers
+            Menghormati Tradisi, Memuliakan Pengrajin
           </h2>
           <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-            By purchasing an UwaisGen piece, you become an active custodian of Balinese living culture. Your support directly finances village handloom workshops and sustains master artisan families in Klungkung and Sukawati.
+            Dengan memiliki karya UwaisGen, Anda turut menjadi penjaga kelestarian budaya hidup Bali. Dukungan Anda langsung membantu keberlangsungan kelompok tenun tradisional dan memberdayakan keluarga pengrajin lokal di Klungkung dan Sukawati.
           </p>
           <div className="pt-4 flex justify-center">
             <Button asChild size="lg" className="gap-2">
               <Link to="/products">
-                <span>Shop the Collection</span>
+                <span>Jelajahi Koleksi</span>
                 <RiArrowRightLine className="size-4" />
               </Link>
             </Button>

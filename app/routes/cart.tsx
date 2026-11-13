@@ -11,10 +11,10 @@ import { siteConfig } from "~/config/site";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: `Shopping Bag — ${siteConfig.name}` },
+    { title: `Keranjang Belanja — ${siteConfig.name}` },
     {
       name: "description",
-      content: "Review your selected handcrafted bags and wallets before ordering directly via WhatsApp.",
+      content: "Periksa daftar tas dan dompet buatan tangan pilihan Anda sebelum memesan langsung melalui WhatsApp.",
     },
   ];
 }
@@ -34,24 +34,24 @@ export default function CartPage() {
         {/* Breadcrumb */}
         <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-1.5 text-xs text-muted-foreground font-sans">
           <Link to="/" className="hover:text-foreground transition-colors">
-            Home
+            Beranda
           </Link>
           <RiArrowRightSLine className="size-3.5 text-muted-foreground/60" />
-          <span className="text-foreground font-medium">Shopping Bag</span>
+          <span className="text-foreground font-medium">Keranjang Belanja</span>
         </nav>
 
         {/* Page Header */}
         <div className="mb-8 border-b border-border/70 pb-6">
           <span className="text-xs uppercase tracking-[0.2em] font-semibold text-primary block mb-2 font-sans">
-            YOUR SELECTION
+            PILIHAN ANDA
           </span>
           <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2">
             <h1 className="font-serif text-3xl sm:text-4xl font-medium tracking-tight text-foreground">
-              Shopping Bag
+              Keranjang Belanja
             </h1>
             {items.length > 0 && (
               <span className="text-sm text-muted-foreground">
-                {totalItems} {totalItems === 1 ? "item" : "items"} ready for WhatsApp order
+                {totalItems} produk siap dipesan via WhatsApp
               </span>
             )}
           </div>
@@ -64,7 +64,7 @@ export default function CartPage() {
             <div className="lg:col-span-8 rounded-xl border border-border bg-card p-6 shadow-2xs">
               <div className="flex items-center justify-between pb-3 border-b border-border">
                 <h2 className="font-serif text-lg font-medium text-foreground">
-                  Bag Items ({totalItems})
+                  Daftar Barang ({totalItems})
                 </h2>
                 <button
                   type="button"
@@ -72,7 +72,7 @@ export default function CartPage() {
                   className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-destructive transition-colors"
                 >
                   <RiDeleteBinLine className="size-3.5" />
-                  <span>Clear Bag</span>
+                  <span>Kosongkan Keranjang</span>
                 </button>
               </div>
 
@@ -100,9 +100,9 @@ export default function CartPage() {
         ) : (
           <EmptyState
             icon={<RiShoppingBag3Line className="size-8" />}
-            title="Your bag is waiting for something special."
-            description="Explore our collection of handcrafted Balinese bags and wallets made from authentic Endek, natural jute, and genuine leather."
-            actionText="Explore Collection"
+            title="Keranjang belanja Anda masih kosong."
+            description="Jelajahi koleksi tas dan dompet buatan tangan khas Bali dari tenun ikat Endek, serat goni alami, dan kulit asli pilihan."
+            actionText="Jelajahi Koleksi"
             actionHref="/products"
           />
         )}

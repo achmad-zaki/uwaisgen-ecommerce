@@ -44,7 +44,7 @@ export function QuantitySelector({
         type="button"
         onClick={handleDecrement}
         disabled={quantity <= min}
-        aria-label="Decrease quantity"
+        aria-label="Kurangi jumlah"
         className={cn(
           "inline-flex items-center justify-center text-foreground hover:bg-muted transition-colors disabled:opacity-40 disabled:pointer-events-none rounded-l-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
           isSmall ? "size-9" : "size-11 min-w-[44px] min-h-[44px]"
@@ -66,7 +66,7 @@ export function QuantitySelector({
         type="button"
         onClick={handleIncrement}
         disabled={quantity >= max}
-        aria-label="Increase quantity"
+        aria-label="Tambah jumlah"
         className={cn(
           "inline-flex items-center justify-center text-foreground hover:bg-muted transition-colors disabled:opacity-40 disabled:pointer-events-none rounded-r-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
           isSmall ? "size-9" : "size-11 min-w-[44px] min-h-[44px]"

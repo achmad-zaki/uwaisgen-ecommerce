@@ -19,11 +19,11 @@ import { siteConfig } from "~/config/site";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: `Our Story — ${siteConfig.name}` },
+    { title: `Kisah Kami — ${siteConfig.name}` },
     {
       name: "description",
       content:
-        "Learn about UwaisGen, our dedication to Balinese Endek weaving, artisan empowerment, and timeless handmade craftsmanship.",
+        "Pelajari kisah UwaisGen, dedikasi kami pada seni tenun Endek Bali, pemberdayaan pengrajin lokal, dan kerajinan buatan tangan yang abadi.",
     },
   ];
 }
@@ -42,10 +42,10 @@ export default function AboutPage() {
         {/* Breadcrumb */}
         <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-1.5 text-xs text-muted-foreground font-sans">
           <Link to="/" className="hover:text-foreground transition-colors">
-            Home
+            Beranda
           </Link>
           <RiArrowRightSLine className="size-3.5 text-muted-foreground/60" />
-          <span className="text-foreground font-medium">About UwaisGen</span>
+          <span className="text-foreground font-medium">Tentang UwaisGen</span>
         </nav>
 
         {/* Hero Section */}
@@ -70,14 +70,14 @@ export default function AboutPage() {
             <div className="aspect-[4/5] w-full overflow-hidden rounded-2xl border border-border shadow-md bg-secondary/60">
               <img
                 src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=1000&q=80"
-                alt="Balinese artisan weaving Endek ikat cloth"
+                alt="Pengrajin Bali menenun kain tenun Endek tradisional"
                 loading="lazy"
                 className="h-full w-full object-cover object-center"
               />
             </div>
             <div className="absolute -bottom-6 -right-4 sm:-bottom-8 sm:-right-6 max-w-[280px] rounded-xl border border-border bg-card p-4 sm:p-5 shadow-lg">
               <span className="text-[10px] uppercase tracking-wider text-primary font-semibold font-sans block mb-1">
-                LIVING HERITAGE
+                WARISAN BUDAYA HIDUP
               </span>
               <p className="font-serif text-sm sm:text-base italic text-foreground leading-snug">
                 &ldquo;{brandStoryData.ourStory.quote}&rdquo;
@@ -87,7 +87,7 @@ export default function AboutPage() {
 
           <div className="lg:col-span-6 space-y-6">
             <span className="text-xs font-semibold uppercase tracking-[0.2em] text-primary font-sans block">
-              OUR MISSION
+              MISI KAMI
             </span>
             <h2 className="font-serif text-3xl sm:text-4xl font-medium tracking-tight text-foreground leading-snug">
               {brandStoryData.ourStory.heading}
@@ -102,7 +102,7 @@ export default function AboutPage() {
             <div className="pt-2 flex flex-wrap gap-4">
               <Button asChild size="lg" className="gap-2">
                 <Link to="/products">
-                  <span>Explore Collection</span>
+                  <span>Jelajahi Koleksi</span>
                   <RiArrowRightLine className="size-4" />
                 </Link>
               </Button>
@@ -113,7 +113,7 @@ export default function AboutPage() {
                   rel="noopener noreferrer"
                 >
                   <RiWhatsappLine className="size-4 text-primary" />
-                  <span>Chat With Us</span>
+                  <span>Chat via WhatsApp</span>
                 </a>
               </Button>
             </div>
@@ -123,9 +123,9 @@ export default function AboutPage() {
         {/* Core Values Grid */}
         <section className="my-16 md:my-24 pt-12 border-t border-border">
           <SectionHeading
-            eyebrow="What We Stand For"
-            title="Our Guiding Values"
-            subtitle="Every UwaisGen piece is shaped by principles of authenticity, cultural dignity, and environmental responsibility."
+            eyebrow="Prinsip Kami"
+            title="Nilai-Nilai Utama Kami"
+            subtitle="Setiap karya UwaisGen dibentuk oleh prinsip autentisitas, keluhuran budaya, dan tanggung jawab terhadap alam."
             align="center"
           />
 
@@ -152,9 +152,9 @@ export default function AboutPage() {
         {/* Artisan Spotlights */}
         <section className="my-16 md:my-24 py-12 px-6 sm:px-10 rounded-2xl bg-secondary/50 border border-border">
           <SectionHeading
-            eyebrow="The Hands Behind The Craft"
-            title="Meet Our Balinese Artisans"
-            subtitle="We celebrate the master craftsmen and female weavers whose decades of dedication bring every design to life."
+            eyebrow="Tangan-Tangan Terampil"
+            title="Mengenal Pengrajin Bali Kami"
+            subtitle="Kami menghormati para ahli pembuat kulit dan penenun wanita yang dedikasinya selama puluhan tahun menghidupkan setiap karya."
             align="center"
           />
 
@@ -195,14 +195,14 @@ export default function AboutPage() {
         {/* Bottom CTA Banner */}
         <section className="my-16 text-center max-w-2xl mx-auto py-12 px-6 rounded-2xl bg-primary-900 text-primary-50 space-y-4">
           <h2 className="font-serif text-3xl sm:text-4xl font-medium text-white">
-            Carry Bali With You Wherever You Go
+            Bawa Sentuhan Jiwa Bali Kemanapun Anda Melangkah
           </h2>
           <p className="text-sm text-primary-100 max-w-lg mx-auto">
-            Explore our curated collections of handmade Endek totes, evening clutches, genuine leather wallets, and natural jute pouches.
+            Jelajahi koleksi tote bag tenun Endek buatan tangan, clutch pesta, dompet kulit sapi asli, dan pouch goni alami kami.
           </p>
           <div className="pt-2 flex justify-center">
             <Button asChild size="lg" className="bg-white text-primary-900 hover:bg-primary-50">
-              <Link to="/products">Explore Our Catalog &rarr;</Link>
+              <Link to="/products">Jelajahi Katalog Kami &rarr;</Link>
             </Button>
           </div>
         </section>

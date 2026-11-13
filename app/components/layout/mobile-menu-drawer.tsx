@@ -1,4 +1,5 @@
 import { Link, useLocation } from "react-router";
+import logoImg from "~/assets/logo.webp";
 import {
   RiCloseLine,
   RiWhatsappLine,
@@ -31,13 +32,15 @@ export function MobileMenuDrawer({ isOpen, onClose }: MobileMenuDrawerProps) {
             <Link
               to="/"
               onClick={onClose}
-              className="flex flex-col tracking-wider font-serif"
+              className="flex items-center gap-2.5 tracking-wider font-serif"
             >
+              <img
+                src={logoImg}
+                alt="UwaisGen"
+                className="size-8 object-contain"
+              />
               <span className="text-xl font-semibold tracking-wide text-primary-900">
                 UWAISGEN
-              </span>
-              <span className="text-[10px] uppercase tracking-widest text-muted-foreground -mt-1 font-sans">
-                Bali · Heritage
               </span>
             </Link>
           </div>
@@ -74,7 +77,7 @@ export function MobileMenuDrawer({ isOpen, onClose }: MobileMenuDrawerProps) {
           {/* Category Quick Links */}
           <div className="px-6 py-4 border-t border-border flex flex-col space-y-2">
             <span className="text-[11px] uppercase tracking-widest text-muted-foreground font-semibold mb-1">
-              Shop Categories
+              Kategori Produk
             </span>
             {siteConfig.categories.map((cat) => (
               <Link
@@ -84,7 +87,7 @@ export function MobileMenuDrawer({ isOpen, onClose }: MobileMenuDrawerProps) {
                 className="py-1.5 text-sm text-foreground/80 hover:text-primary transition-colors flex items-center justify-between"
               >
                 <span>{cat.name}</span>
-                <span className="text-xs text-muted-foreground font-serif italic">View</span>
+                <span className="text-xs text-muted-foreground font-serif italic">Lihat</span>
               </Link>
             ))}
           </div>

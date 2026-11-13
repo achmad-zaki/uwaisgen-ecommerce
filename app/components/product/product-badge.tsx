@@ -15,7 +15,7 @@ export function ProductBadge({
   if (!isAvailable) {
     return (
       <Badge variant="soldout" className={className}>
-        Sold Out
+        Habis
       </Badge>
     );
   }
@@ -26,19 +26,19 @@ export function ProductBadge({
     case "bestseller":
       return (
         <Badge variant="tan" className={className}>
-          Best Seller
+          Terlaris
         </Badge>
       );
     case "new":
       return (
         <Badge variant="teal" className={className}>
-          New Arrival
+          Terbaru
         </Badge>
       );
     case "limited":
       return (
         <Badge variant="tan" className={className}>
-          Limited Edition
+          Edisi Terbatas
         </Badge>
       );
     default:

@@ -20,7 +20,7 @@ export function StickyMobileCTA({
       <div className="flex items-center justify-between gap-3">
         <div className="flex flex-col">
           <span className="text-[10px] uppercase tracking-wider text-muted-foreground">
-            Price
+            Harga
           </span>
           <span className="text-base font-semibold text-foreground">
             {formatIDR(price)}
@@ -37,7 +37,7 @@ export function StickyMobileCTA({
                 className="gap-1.5 px-3 min-w-[100px] text-xs font-medium"
               >
                 <RiShoppingBag3Line className="size-4" />
-                <span>Add</span>
+                <span>Tambah</span>
               </Button>
 
               <Button
@@ -53,7 +53,7 @@ export function StickyMobileCTA({
             </>
           ) : (
             <Button disabled size="default" className="w-full text-xs">
-              Sold Out
+              Habis
             </Button>
           )}
         </div>

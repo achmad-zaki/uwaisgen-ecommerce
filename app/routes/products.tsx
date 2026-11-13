@@ -13,11 +13,11 @@ import { siteConfig } from "~/config/site";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: `Our Collection — ${siteConfig.name}` },
+    { title: `Koleksi Kami — ${siteConfig.name}` },
     {
       name: "description",
       content:
-        "Browse the complete collection of handcrafted bags, clutches, wallets, and pouches made with Balinese Endek, jute, and genuine leather.",
+        "Jelajahi koleksi lengkap tas jinjing, clutch, dompet, dan pouch buatan tangan dari tenun ikat Endek Bali, serat goni alami, dan kulit sapi asli.",
     },
   ];
 }
@@ -144,28 +144,28 @@ export default function ProductsPage() {
         {/* Breadcrumb */}
         <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-1.5 text-xs text-muted-foreground font-sans">
           <Link to="/" className="hover:text-foreground transition-colors">
-            Home
+            Beranda
           </Link>
           <RiArrowRightSLine className="size-3.5 text-muted-foreground/60" />
-          <span className="text-foreground font-medium">Shop Collection</span>
+          <span className="text-foreground font-medium">Katalog Koleksi</span>
         </nav>
 
         {/* Page Header */}
         <div className="mb-8 border-b border-border/70 pb-6">
           <span className="text-xs uppercase tracking-[0.2em] font-semibold text-primary block mb-2 font-sans">
-            HANDMADE CATALOG
+            KATALOG HANDMADE
           </span>
           <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
             <div>
               <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl font-medium tracking-tight text-foreground">
-                Our Collection
+                Koleksi Kami
               </h1>
               <p className="mt-2 text-sm text-muted-foreground max-w-xl">
-                Explore handcrafted bags and wallets marrying traditional Balinese Endek woven fabric, organic jute, and genuine leather.
+                Jelajahi tas dan dompet buatan tangan yang memadukan kain tenun Endek tradisional Bali, serat goni organik, dan kulit sapi asli pilihan.
               </p>
             </div>
             <span className="text-xs text-muted-foreground font-medium shrink-0 self-start sm:self-auto">
-              Showing {filteredProducts.length} of {productsData.length} items
+              Menampilkan {filteredProducts.length} dari {productsData.length} produk
             </span>
           </div>
         </div>
@@ -194,7 +194,7 @@ export default function ProductsPage() {
           {/* Desktop Filter Sidebar */}
           <aside className="hidden lg:block lg:col-span-1 rounded-xl border border-border bg-card p-5 sticky top-24 shadow-2xs">
             <h2 className="font-serif text-lg font-medium text-foreground pb-3 mb-4 border-b border-border">
-              Filter Catalog
+              Filter Katalog
             </h2>
             <ProductFilters
               selectedCategory={selectedCategory}
@@ -217,9 +217,9 @@ export default function ProductsPage() {
             ) : (
               <EmptyState
                 icon={<RiShoppingBag3Line className="size-8" />}
-                title="No Products Found"
-                description="We couldn't find any products matching your current filters. Try resetting the filters or searching with different keywords."
-                actionText="Reset All Filters"
+                title="Produk Tidak Ditemukan"
+                description="Kami tidak dapat menemukan produk yang sesuai dengan filter Anda saat ini. Coba atur ulang filter atau cari dengan kata kunci lain."
+                actionText="Atur Ulang Semua Filter"
                 onActionClick={handleReset}
               />
             )}

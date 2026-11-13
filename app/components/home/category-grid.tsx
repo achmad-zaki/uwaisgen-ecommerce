@@ -8,9 +8,9 @@ export function CategoryGrid() {
     <section className="py-12 md:py-20 bg-background">
       <PageContainer>
         <SectionHeading
-          eyebrow="Collections"
-          title="Shop by Category"
-          subtitle="Discover handcrafted accessories designed for versatility, cultural elegance, and everyday longevity."
+          eyebrow="Koleksi Pilihan"
+          title="Kategori Produk"
+          subtitle="Temukan karya buatan tangan yang memadukan keanggunan budaya, fungsionalitas, dan ketahanan harian."
           align="center"
         />
 
@@ -34,7 +34,7 @@ export function CategoryGrid() {
                 {/* Overlaid Title & Item Count */}
                 <div className="absolute bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-4 text-white">
                   <span className="text-[10px] uppercase tracking-widest text-primary-100 font-medium">
-                    {category.itemCount} Designs
+                    {category.itemCount} Desain
                   </span>
                   <h3 className="font-serif text-lg sm:text-2xl font-medium tracking-tight leading-snug">
                     {category.name}

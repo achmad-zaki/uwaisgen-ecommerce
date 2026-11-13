@@ -12,18 +12,18 @@ export function BestSellers() {
     <section className="py-12 md:py-20 bg-secondary/30">
       <PageContainer>
         <SectionHeading
-          eyebrow="Popular Creations"
-          title="Best Sellers"
-          subtitle="Our most beloved pieces, marrying traditional Balinese Endek with genuine leather craftsmanship."
+          eyebrow="Karya Terpopuler"
+          title="Produk Terlaris"
+          subtitle="Koleksi paling dicintai, memadukan tenun ikat Endek Bali autentik dengan kerajinan kulit sapi asli."
           align="left"
-          cta={{ label: "View All Products", href: "/products" }}
+          cta={{ label: "Lihat Semua Produk", href: "/products" }}
         />
 
         <ProductGrid products={featuredProducts} />
 
         <div className="mt-10 text-center sm:hidden">
           <Button asChild variant="outline" size="lg" className="w-full">
-            <Link to="/products">View All Products &rarr;</Link>
+            <Link to="/products">Lihat Semua Produk &rarr;</Link>
           </Button>
         </div>
       </PageContainer>

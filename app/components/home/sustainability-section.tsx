@@ -11,27 +11,27 @@ export function SustainabilitySection() {
   const impacts = [
     {
       icon: <RiHandHeartLine className="size-6 text-primary" />,
-      title: "Fair Artisan Wages",
+      title: "Upah Pengrajin yang Layak",
       description:
-        "Every artisan family receives fair, dignified compensation directly without intermediary markups.",
+        "Setiap keluarga pengrajin menerima penghasilan yang adil dan bermartabat secara langsung tanpa potongan perantara.",
     },
     {
       icon: <RiFlowerLine className="size-6 text-primary" />,
-      title: "Cultural Heritage Living",
+      title: "Kelestarian Warisan Budaya",
       description:
-        "Investing in traditional wooden handloom weavers keeps ancient Balinese ikat skills alive across generations.",
+        "Investasi pada alat tenun kayu tradisional menjaga keahlian tenun ikat Bali tetap hidup melintasi generasi.",
     },
     {
       icon: <RiPlantLine className="size-6 text-primary" />,
-      title: "Earth-Friendly Materials",
+      title: "Material Ramah Lingkungan",
       description:
-        "Prioritizing natural biodegradable jute fibers, natural cotton threads, and vegetable-tanned leather.",
+        "Mengutamakan serat goni alami yang mudah terurai, benang katun ramah lingkungan, serta kulit samak nabati.",
     },
     {
       icon: <RiCommunityLine className="size-6 text-primary" />,
-      title: "Women's Empowerment",
+      title: "Pemberdayaan Wanita",
       description:
-        "Over 80% of our weaving collective members are local Balinese women working flexibly within their home villages.",
+        "Lebih dari 80% kelompok penenun kami adalah wanita Bali yang berkarya fleksibel dari desa tempat tinggal mereka.",
     },
   ];
 
@@ -39,9 +39,9 @@ export function SustainabilitySection() {
     <section className="py-16 md:py-24 bg-background">
       <PageContainer>
         <SectionHeading
-          eyebrow="Ethical Philosophy"
-          title="Rooted in Local Community"
-          subtitle="True luxury respects both the creator and the earth. We build relationships that sustain communities."
+          eyebrow="Filosofi Berkelanjutan"
+          title="Berakar pada Komunitas Lokal"
+          subtitle="Kemewahan sejati menghargai sang pembuat karya dan kelestarian bumi. Kami membangun hubungan yang saling memberdayakan."
           align="center"
         />
 

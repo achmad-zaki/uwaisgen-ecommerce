@@ -26,7 +26,7 @@ export function MobileBottomNav() {
   return (
     <nav
       className="fixed bottom-0 left-0 right-0 z-40 lg:hidden border-t border-border bg-background/95 backdrop-blur-md pb-safe"
-      aria-label="Mobile navigation"
+      aria-label="Navigasi ponsel"
     >
       <div className="grid grid-cols-4 h-16 items-center">
         {/* Home */}
@@ -37,7 +37,7 @@ export function MobileBottomNav() {
           }`}
         >
           {isHome ? <RiHome5Fill className="size-5" /> : <RiHome5Line className="size-5" />}
-          <span className="text-[10px] mt-1">Home</span>
+          <span className="text-[10px] mt-1">Beranda</span>
         </Link>
 
         {/* Shop */}
@@ -48,7 +48,7 @@ export function MobileBottomNav() {
           }`}
         >
           {isShop ? <RiStore2Fill className="size-5" /> : <RiStore2Line className="size-5" />}
-          <span className="text-[10px] mt-1">Shop</span>
+          <span className="text-[10px] mt-1">Koleksi</span>
         </Link>
 
         {/* Wishlist */}
@@ -80,7 +80,7 @@ export function MobileBottomNav() {
               {cartCount > 9 ? "9+" : cartCount}
             </span>
           )}
-          <span className="text-[10px] mt-1">Bag</span>
+          <span className="text-[10px] mt-1">Keranjang</span>
         </Link>
       </div>
     </nav>

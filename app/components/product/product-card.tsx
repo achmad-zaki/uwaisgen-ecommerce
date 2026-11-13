@@ -45,7 +45,7 @@ export function ProductCard({ product, className }: ProductCardProps) {
           {!product.isAvailable && (
             <div className="absolute inset-0 bg-background/60 backdrop-blur-xs flex items-center justify-center p-2 text-center pointer-events-none">
               <span className="text-xs font-semibold tracking-wider uppercase text-muted-foreground bg-card/90 px-3 py-1 rounded-full shadow-xs">
-                Sold Out
+                Habis
               </span>
             </div>
           )}

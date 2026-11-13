@@ -17,7 +17,7 @@ export function EmptyState({
   icon,
   title,
   description,
-  actionText = "Explore Collection",
+  actionText = "Jelajahi Koleksi",
   actionHref = "/products",
   onActionClick,
   className,

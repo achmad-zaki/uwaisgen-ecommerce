@@ -12,18 +12,18 @@ export function WhatsAppCTASection() {
 
       <PageContainer className="relative z-10 text-center max-w-3xl mx-auto">
         <span className="text-xs uppercase tracking-[0.25em] font-semibold text-primary-200 block mb-3 font-sans">
-          DIRECT ARTISAN ORDERING
+          PESAN LANGSUNG KE PENGRAJIN
         </span>
 
         <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-medium tracking-tight text-white leading-[1.15] mb-4">
-          Bring a Piece of Bali <br />
+          Hadirkan Sentuhan Bali <br />
           <span className="italic font-normal text-primary-200">
-            Into Your Everyday Life.
+            Ke dalam Keseharian Anda.
           </span>
         </h2>
 
         <p className="text-sm sm:text-base text-primary-100/90 leading-relaxed max-w-xl mx-auto mb-8">
-          Every piece is handcrafted with love in Bali. Have questions about our fabrics, custom orders, or availability? Chat directly with our artisan team via WhatsApp.
+          Setiap karya dibuat dengan penuh dedikasi di Bali. Punya pertanyaan seputar pilihan kain, pesanan khusus, atau ketersediaan stok? Hubungi langsung tim pengrajin kami melalui WhatsApp.
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -51,11 +51,11 @@ export function WhatsAppCTASection() {
         <div className="mt-10 pt-8 border-t border-primary-800 flex flex-wrap items-center justify-center gap-6 text-xs text-primary-200">
           <div className="flex items-center gap-2">
             <RiShieldCheckLine className="size-4 text-primary-300" />
-            <span>100% Handcrafted Authenticity</span>
+            <span>100% Keaslian Buatan Tangan</span>
           </div>
           <div className="flex items-center gap-2">
             <RiTruckLine className="size-4 text-primary-300" />
-            <span>Carefully Packaged from Bali</span>
+            <span>Dikemas Aman Langsung dari Bali</span>
           </div>
         </div>
       </PageContainer>

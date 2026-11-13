@@ -32,26 +32,26 @@ export function ProductFilters({
   className,
 }: ProductFiltersProps) {
   const categories: { id: string; label: string }[] = [
-    { id: "all", label: "All Categories" },
-    { id: "handbags", label: "Handbags" },
-    { id: "clutches", label: "Clutches" },
-    { id: "wallets", label: "Wallets" },
-    { id: "pouches", label: "Pouches" },
+    { id: "all", label: "Semua Kategori" },
+    { id: "handbags", label: "Tas Jinjing & Bahu" },
+    { id: "clutches", label: "Clutch" },
+    { id: "wallets", label: "Dompet" },
+    { id: "pouches", label: "Pouch Serbaguna" },
   ];
 
   const materials: { id: string; label: string }[] = [
-    { id: "all", label: "All Materials" },
-    { id: "endek", label: "Balinese Endek" },
-    { id: "goni", label: "Natural Goni (Jute)" },
-    { id: "leather", label: "Genuine Leather" },
+    { id: "all", label: "Semua Material" },
+    { id: "endek", label: "Tenun Endek Bali" },
+    { id: "goni", label: "Serat Goni Alami" },
+    { id: "leather", label: "Kulit Sapi Asli" },
   ];
 
   const sortOptions: { id: SortOption; label: string }[] = [
-    { id: "featured", label: "Featured" },
-    { id: "newest", label: "Newest" },
-    { id: "price-low", label: "Price: Low to High" },
-    { id: "price-high", label: "Price: High to Low" },
-    { id: "name-asc", label: "Name: A to Z" },
+    { id: "featured", label: "Unggulan" },
+    { id: "newest", label: "Terbaru" },
+    { id: "price-low", label: "Harga: Rendah ke Tinggi" },
+    { id: "price-high", label: "Harga: Tinggi ke Rendah" },
+    { id: "name-asc", label: "Nama: A ke Z" },
   ];
 
   return (
@@ -61,7 +61,7 @@ export function ProductFilters({
         <RiSearchLine className="absolute left-3.5 top-1/2 -translate-y-1/2 size-4 text-muted-foreground pointer-events-none" />
         <Input
           type="search"
-          placeholder="Search bags, wallets, materials..."
+          placeholder="Cari tas, dompet, material..."
           value={searchQuery}
           onChange={(e) => onSearchChange(e.target.value)}
           className="pl-10 pr-9 bg-card"
@@ -71,7 +71,7 @@ export function ProductFilters({
             type="button"
             onClick={() => onSearchChange("")}
             className="absolute right-3 top-1/2 -translate-y-1/2 p-0.5 text-muted-foreground hover:text-foreground"
-            aria-label="Clear search"
+            aria-label="Hapus pencarian"
           >
             <RiCloseLine className="size-4" />
           </button>
@@ -81,7 +81,7 @@ export function ProductFilters({
       {/* Category Filter Pills */}
       <div>
         <label className="text-xs font-semibold uppercase tracking-wider text-muted-foreground font-sans block mb-2">
-          Category
+          Kategori
         </label>
         <div className="flex flex-wrap gap-1.5 sm:gap-2">
           {categories.map((cat) => {
@@ -136,7 +136,7 @@ export function ProductFilters({
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2 border-t border-border/60">
         <div className="flex items-center gap-2">
           <label htmlFor="shop-sort" className="text-xs font-medium text-muted-foreground shrink-0">
-            Sort by:
+            Urutkan:
           </label>
           <NativeSelect
             id="shop-sort"
@@ -159,7 +159,7 @@ export function ProductFilters({
             onClick={onReset}
             className="text-xs font-medium text-primary hover:underline self-start sm:self-auto"
           >
-            Reset Filters
+            Atur Ulang Filter
           </button>
         )}
       </div>

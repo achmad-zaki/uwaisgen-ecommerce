@@ -10,7 +10,7 @@ interface WhatsAppButtonProps extends Omit<ButtonProps, "asChild"> {
 
 export function WhatsAppButton({
   href,
-  label = "Order via WhatsApp",
+  label = "Pesan via WhatsApp",
   variant = "default",
   size = "lg",
   className,

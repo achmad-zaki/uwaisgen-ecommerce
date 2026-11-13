@@ -47,7 +47,7 @@ export function CartItem({ item, onUpdateQuantity, onRemove }: CartItemProps) {
           )}
 
           <span className="text-xs font-medium text-muted-foreground sm:hidden pt-0.5">
-            Unit: {formatIDR(item.price)}
+            Satuan: {formatIDR(item.price)}
           </span>
         </div>
       </div>
@@ -67,14 +67,14 @@ export function CartItem({ item, onUpdateQuantity, onRemove }: CartItemProps) {
             {formatIDR(lineSubtotal)}
           </span>
           <span className="hidden sm:block text-[11px] text-muted-foreground">
-            {formatIDR(item.price)} each
+            {formatIDR(item.price)} per pcs
           </span>
         </div>
 
         <button
           type="button"
           onClick={() => onRemove(item.id)}
-          aria-label={`Remove ${item.name} from cart`}
+          aria-label={`Hapus ${item.name} dari keranjang`}
           className="p-2 text-muted-foreground hover:text-destructive transition-colors rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
           <RiDeleteBinLine className="size-4" />

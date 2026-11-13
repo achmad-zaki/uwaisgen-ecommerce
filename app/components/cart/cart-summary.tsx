@@ -17,17 +17,17 @@ export function CartSummary({ items, totalItems, subtotal }: CartSummaryProps) {
   return (
     <div className="rounded-xl border border-border bg-card p-6 shadow-xs space-y-5">
       <h2 className="font-serif text-xl font-medium text-foreground pb-3 border-b border-border">
-        Order Summary
+        Ringkasan Pesanan
       </h2>
 
       <div className="space-y-3 text-sm">
         <div className="flex items-center justify-between text-muted-foreground">
-          <span>Total Items:</span>
+          <span>Total Barang:</span>
           <span className="font-medium text-foreground">{totalItems} pcs</span>
         </div>
 
         <div className="flex items-center justify-between text-muted-foreground">
-          <span>Estimated Subtotal:</span>
+          <span>Estimasi Subtotal:</span>
           <span className="text-base font-semibold text-foreground">
             {formatIDR(subtotal)}
           </span>
@@ -37,10 +37,10 @@ export function CartSummary({ items, totalItems, subtotal }: CartSummaryProps) {
         <div className="rounded-lg bg-secondary/60 border border-border/80 p-3 text-xs text-muted-foreground space-y-1.5">
           <div className="flex items-center gap-1.5 font-medium text-foreground">
             <RiInformationLine className="size-4 text-primary shrink-0" />
-            <span>Ordering via WhatsApp</span>
+            <span>Pemesanan via WhatsApp</span>
           </div>
           <p className="leading-relaxed">
-            Clicking the button below generates a pre-formatted message with your selected items. Our artisan team in Bali will confirm stock, calculate shipping to your city, and provide payment details.
+            Menekan tombol di bawah akan membuka pesan otomatis yang merinci produk pilihan Anda. Tim pengrajin kami di Bali akan memeriksa ketersediaan stok, menghitung ongkos kirim ke alamat Anda, dan memberikan instruksi pembayaran.
           </p>
         </div>
       </div>
@@ -54,18 +54,18 @@ export function CartSummary({ items, totalItems, subtotal }: CartSummaryProps) {
         >
           <a href={whatsAppCheckoutUrl} target="_blank" rel="noopener noreferrer">
             <RiWhatsappLine className="size-5" />
-            <span>Continue Order via WhatsApp</span>
+            <span>Lanjutkan Pesanan via WhatsApp</span>
           </a>
         </Button>
 
         <Button asChild variant="outline" size="lg" className="w-full">
-          <Link to="/products">Continue Shopping</Link>
+          <Link to="/products">Lanjut Belanja</Link>
         </Button>
       </div>
 
       <div className="pt-2 flex items-center justify-center gap-2 text-xs text-muted-foreground text-center">
         <RiShieldCheckLine className="size-4 text-primary shrink-0" />
-        <span>Direct Artisan Support & Free Consultation</span>
+        <span>Dukungan Langsung Pengrajin & Konsultasi Gratis</span>
       </div>
     </div>
   );

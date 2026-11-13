@@ -10,10 +10,10 @@ import { siteConfig } from "~/config/site";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: `Saved Wishlist — ${siteConfig.name}` },
+    { title: `Wishlist Tersimpan — ${siteConfig.name}` },
     {
       name: "description",
-      content: "View your saved handmade Balinese bags and wallets.",
+      content: "Lihat koleksi tas dan dompet buatan tangan Bali yang Anda simpan.",
     },
   ];
 }
@@ -28,7 +28,7 @@ export default function WishlistPage() {
         {/* Breadcrumb */}
         <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-1.5 text-xs text-muted-foreground font-sans">
           <Link to="/" className="hover:text-foreground transition-colors">
-            Home
+            Beranda
           </Link>
           <RiArrowRightSLine className="size-3.5 text-muted-foreground/60" />
           <span className="text-foreground font-medium">Wishlist</span>
@@ -37,22 +37,22 @@ export default function WishlistPage() {
         {/* Page Header */}
         <div className="mb-8 border-b border-border/70 pb-6">
           <span className="text-xs uppercase tracking-[0.2em] font-semibold text-primary block mb-2 font-sans">
-            YOUR SAVED FAVORITES
+            FAVORIT TERSIMPAN
           </span>
           <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
             <div>
               <h1 className="font-serif text-3xl sm:text-4xl font-medium tracking-tight text-foreground">
-                Saved Wishlist
+                Wishlist Tersimpan
               </h1>
               <p className="mt-2 text-sm text-muted-foreground">
-                Keep track of your favorite artisan designs and easily review them before ordering.
+                Simpan produk pengrajin favorit Anda dan tinjau kembali sebelum melakukan pemesanan.
               </p>
             </div>
 
             {items.length > 0 && (
               <div className="flex items-center gap-4 self-start sm:self-auto">
                 <span className="text-xs text-muted-foreground font-medium">
-                  {items.length} {items.length === 1 ? "product" : "products"} saved
+                  {items.length} produk tersimpan
                 </span>
                 <button
                   type="button"
@@ -60,7 +60,7 @@ export default function WishlistPage() {
                   className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-destructive transition-colors"
                 >
                   <RiDeleteBinLine className="size-3.5" />
-                  <span>Clear Wishlist</span>
+                  <span>Kosongkan Wishlist</span>
                 </button>
               </div>
             )}
@@ -75,9 +75,9 @@ export default function WishlistPage() {
         ) : (
           <EmptyState
             icon={<RiHeartLine className="size-8" />}
-            title="Your wishlist is waiting for your favorites."
-            description="Browse our handmade collections and click the heart icon on any piece to save it here for later."
-            actionText="Explore Collection"
+            title="Wishlist Anda masih kosong."
+            description="Jelajahi koleksi kerajinan kami dan tekan ikon hati pada produk yang Anda sukai untuk menyimpannya di sini."
+            actionText="Jelajahi Koleksi"
             actionHref="/products"
           />
         )}

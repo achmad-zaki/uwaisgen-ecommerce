@@ -6,6 +6,7 @@ import {
 } from "@remixicon/react";
 import * as React from "react";
 import { Link, useLocation } from "react-router";
+import logoImg from "~/assets/logo.webp";
 import { siteConfig } from "~/config/site";
 import { useCartStore } from "~/stores/cart-store";
 import { useHydratedStore } from "~/stores/use-hydrated-store";
@@ -29,7 +30,7 @@ export function Navbar() {
               type="button"
               onClick={() => setMobileMenuOpen(true)}
               className="inline-flex size-11 items-center justify-center rounded-md p-2 text-foreground hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-              aria-label="Open mobile menu"
+              aria-label="Buka menu navigasi"
             >
               <RiMenu3Line className="size-6" />
             </button>
@@ -39,13 +40,15 @@ export function Navbar() {
           <div className="flex items-center">
             <Link
               to="/"
-              className="group flex flex-col items-center lg:items-start text-center lg:text-left transition-opacity hover:opacity-90"
+              className="group flex items-center gap-2.5 sm:gap-3 transition-opacity hover:opacity-90"
             >
+              <img
+                src={logoImg}
+                alt="UwaisGen"
+                className="size-9 sm:size-10 object-contain"
+              />
               <span className="font-serif text-2xl font-semibold tracking-wider text-primary-900 group-hover:text-primary transition-colors">
                 UWAISGEN
-              </span>
-              <span className="font-sans text-[10px] uppercase tracking-[0.25em] text-muted-foreground -mt-1">
-                Bali · Heritage
               </span>
             </Link>
           </div>
@@ -82,7 +85,7 @@ export function Navbar() {
             <Link
               to="/wishlist"
               className="relative inline-flex size-11 items-center justify-center rounded-md text-foreground hover:bg-muted hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-              aria-label={`Wishlist (${wishlistCount} items)`}
+              aria-label={`Wishlist (${wishlistCount} item)`}
             >
               {wishlistCount > 0 ? (
                 <RiHeartFill className="size-5 text-primary" />
@@ -100,7 +103,7 @@ export function Navbar() {
             <Link
               to="/cart"
               className="relative inline-flex size-11 items-center justify-center rounded-md text-foreground hover:bg-muted hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-              aria-label={`Shopping bag (${cartCount} items)`}
+              aria-label={`Keranjang belanja (${cartCount} item)`}
             >
               <RiShoppingBag3Line className="size-5" />
               {cartCount > 0 && (

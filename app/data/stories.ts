@@ -1,93 +1,93 @@
 export const brandStoryData = {
   hero: {
-    eyebrow: "BALI HERITAGE COLLECTION",
-    title: "More Than a Bag. A Piece of Bali.",
+    eyebrow: "KOLEKSI WARISAN BALI",
+    title: "Lebih dari Sekadar Tas. Sehelai Jiwa Budaya Bali.",
     subtitle:
-      "Every stitch, weave, and fold is a testament to the living heritage of Balinese artisans, translated into modern, timeless accessories.",
+      "Setiap jahitan, tenunan, dan lipatan merupakan wujud hidup tradisi pengrajin Bali, diwujudkan menjadi aksesori harian yang modern dan abadi.",
   },
   ourStory: {
-    heading: "Rooted in Tradition, Designed for Contemporary Living",
+    heading: "Berakar pada Tradisi, Diciptakan untuk Gaya Hidup Modern",
     paragraphs: [
-      "UwaisGen was born in the heart of Bali from a deep reverence for ancestral craftsmanship. While mass production sweeps the modern market, we chose a deliberate path: honoring the slow, sacred rhythm of traditional handloom weaving and leatherwork.",
-      "Our signature creations combine three distinct raw materials: Balinese Endek woven ikat cloth, natural golden jute (goni), and genuine vegetable-tanned leather. Each material carries its own tactile narrative, creating pieces that age with character and grace.",
-      "We partner directly with traditional weaving collectives and master leathercrafters across Gianyar and Klungkung, providing sustainable, dignified livelihoods while preserving cultural heritage for future generations.",
+      "UwaisGen lahir di tanah Bali dari rasa hormat mendalam terhadap warisan kerajinan leluhur. Di tengah derasnya arus produksi massal cepat (fast fashion), kami memilih jalan yang penuh kesadaran: menghargai ritme hening tenun tradisional dan kerajinan kulit buatan tangan.",
+      "Karya khas kami memadukan tiga material utama: kain tenun ikat Endek Bali, serat goni keemasan alami, serta kulit sapi asli. Masing-masing bahan membawa kisah tersendiri, melahirkan karya yang semakin berkarakter seiring waktu.",
+      "Kami bermitra langsung dengan kelompok pengrajin tenun dan pembuat kulit lokal di Gianyar dan Klungkung, menghadirkan mata pencaharian yang berkelanjutan dan bermartabat sekaligus menjaga warisan budaya bagi generasi mendatang.",
     ],
-    quote: "We don't just craft bags. We craft bridges between ancient Balinese culture and modern everyday elegance.",
+    quote: "Kami tidak sekadar membuat tas. Kami membangun jembatan antara kearifan budaya Bali dengan keanggunan gaya hidup masa kini.",
   },
   values: [
     {
-      title: "Authentic Craftsmanship",
+      title: "Kerajinan Autentik",
       description:
-        "Every single bag and wallet is assembled by hand using traditional handlooms, saddle stitching, and artisanal edge-finishing techniques.",
+        "Setiap tas dan dompet dirakit dengan tangan menggunakan alat tenun kayu tradisional, jahitan pelana, dan teknik penghalusan tepi yang cermat.",
       icon: "RiHandHeartLine",
     },
     {
-      title: "Cultural Preservation",
+      title: "Pelestarian Budaya",
       description:
-        "By utilizing sacred Balinese Endek woven textiles, we help keep centuries-old handloom weaving traditions alive and thriving.",
+        "Dengan memanfaatkan kain tenun Endek khas Bali, kami turut menjaga kelestarian tradisi tenun yang telah berusia ratusan tahun agar tetap hidup.",
       icon: "RiFlowerLine",
     },
     {
-      title: "Natural & Sustainable",
+      title: "Alami & Berkelanjutan",
       description:
-        "We prioritize organic jute fibers and vegetable-tanned leathers that minimize chemical footprints and biodegradably return to the earth.",
+        "Kami mengutamakan serat goni alami dan kulit samak nabati yang meminimalkan jejak kimia serta ramah bagi lingkungan bumi.",
       icon: "RiPlantLine",
     },
     {
-      title: "Fair Artisan Empowerment",
+      title: "Pemberdayaan Pengrajin Lokal",
       description:
-        "We ensure direct, transparent trade with local artisan families in Bali, fostering economic independence and female empowerment.",
+        "Kami menjalin kerja sama langsung dan adil dengan keluarga pengrajin di Bali, mendorong kemandirian ekonomi dan pemberdayaan wanita.",
       icon: "RiCommunityLine",
     },
   ],
   artisanSpotlight: [
     {
       name: "Ibu Ketut Sariani",
-      role: "Master Endek Weaver, Klungkung",
-      experience: "32 years weaving traditional Balinese ikat",
+      role: "Ahli Penenun Endek, Klungkung",
+      experience: "32 tahun menenun ikat tradisional Bali",
       quote:
-        "Weaving is like meditation. Each thread must align with the spirit of the pattern. When someone carries our bag, a piece of our island's heart walks with them.",
+        "Menenun adalah bentuk meditasi. Setiap helai benang harus selaras dengan jiwa motifnya. Saat seseorang membawa tas kami, sepotong cinta dari pulau kami ikut menyertai mereka.",
       image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80",
     },
     {
       name: "Pak Wayan Arta",
-      role: "Master Leather Artisan, Sukawati",
-      experience: "25 years handcrafted leathercrafting",
+      role: "Ahli Kerajinan Kulit, Sukawati",
+      experience: "25 tahun menekuni seni kerajinan kulit",
       quote:
-        "Good leather responds to the hand of the maker. We hand-bevel every seam and burnish every edge so it lasts for decades, not seasons.",
+        "Kulit yang bagus akan merespons sentuhan tangan pembuatnya. Kami memotong dan menggosok setiap tepian dengan tangan agar tas ini bertahan puluhan tahun, bukan sekadar musiman.",
       image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80",
     },
   ],
   processSteps: [
     {
       step: "01",
-      title: "Motif Design & Thread Preparation",
+      title: "Desain Motif & Penyiapan Benang",
       description:
-        "Selecting raw cotton threads, bundling them according to traditional geometric motifs, and tying resists for the ikat dyeing process.",
+        "Memilih benang katun berkualitas, mengikat benang sesuai pola motif geometris tradisional untuk proses pewarnaan ikat bertahap.",
     },
     {
       step: "02",
-      title: "Traditional Handloom Weaving",
+      title: "Penenunan Tradisional ATBM",
       description:
-        "Artisans weave the dyed weft threads on wooden non-mechanized handlooms (ATBM) over several days to create the distinctive Endek pattern.",
+        "Para pengrajin menenun benang pada alat tenun bukan mesin kayu selama berhari-hari hingga menghasilkan lembaran motif Endek yang khas.",
     },
     {
       step: "03",
-      title: "Leather Selection & Hand Cutting",
+      title: "Pemilihan & Pemotongan Kulit",
       description:
-        "Carefully inspecting full-grain cowhide hides, pattern cutting by hand, and thinning edges for seamless transitions.",
+        "Memeriksa lembaran kulit sapi asli dengan teliti, memotong pola secara manual, dan menipiskan tepi untuk sambungan yang rapi.",
     },
     {
       step: "04",
-      title: "Assembly & Saddle Stitching",
+      title: "Perakitan & Jahitan Pelana",
       description:
-        "Uniting the woven Endek, organic jute lining, and leather structural panels using reinforced saddle-stitch joinery.",
+        "Menyatukan kain tenun Endek, lapisan goni alami, dan panel struktur kulit menggunakan jahitan pelana bertulang yang kuat.",
     },
     {
       step: "05",
-      title: "Edge Burnishing & Quality Inspection",
+      title: "Penghalusan Tepi & Uji Kualitas",
       description:
-        "Hand-sanding, waxing, and polishing leather edges before final inspection and signing the artisan authenticity card.",
+        "Pengamplasan tangan, pelapisan lilin alami, dan pemolesan tepi kulit sebelum pemeriksaan akhir serta pemberian kartu keaslian.",
     },
   ],
 };

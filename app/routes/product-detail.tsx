@@ -36,8 +36,8 @@ export function meta({ params }: Route.MetaArgs) {
 
   if (!product) {
     return [
-      { title: `Product Not Found — ${siteConfig.name}` },
-      { name: "description", content: "The requested product could not be found." },
+      { title: `Produk Tidak Ditemukan — ${siteConfig.name}` },
+      { name: "description", content: "Produk yang Anda cari tidak dapat ditemukan." },
     ];
   }
 
@@ -76,16 +76,16 @@ export default function ProductDetailPage() {
       <div className="py-20 bg-background text-center">
         <PageContainer className="max-w-md">
           <span className="text-xs uppercase tracking-widest text-primary font-semibold block mb-2 font-sans">
-            CATALOG NOTICE
+            PEMBERITAHUAN KATALOG
           </span>
           <h1 className="font-serif text-3xl sm:text-4xl font-medium tracking-tight mb-4">
-            Product Not Found
+            Produk Tidak Ditemukan
           </h1>
           <p className="text-muted-foreground text-sm mb-6 leading-relaxed">
-            The artisan piece you are looking for is no longer available or the link may have changed.
+            Karya pengrajin yang Anda cari tidak lagi tersedia atau tautan produk telah berpindah.
           </p>
           <Button asChild size="lg">
-            <Link to="/products">Browse All Collections</Link>
+            <Link to="/products">Lihat Semua Koleksi</Link>
           </Button>
         </PageContainer>
       </div>
@@ -117,11 +117,11 @@ export default function ProductDetailPage() {
         {/* Breadcrumbs */}
         <nav aria-label="Breadcrumb" className="mb-6 flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground font-sans">
           <Link to="/" className="hover:text-foreground transition-colors">
-            Home
+            Beranda
           </Link>
           <RiArrowRightSLine className="size-3.5 text-muted-foreground/60" />
           <Link to="/products" className="hover:text-foreground transition-colors">
-            Shop
+            Koleksi
           </Link>
           <RiArrowRightSLine className="size-3.5 text-muted-foreground/60" />
           <Link
@@ -174,13 +174,13 @@ export default function ProductDetailPage() {
             {/* Material & Specs Quick Info */}
             <div className="rounded-lg border border-border bg-secondary/30 p-4 space-y-2 text-xs sm:text-sm">
               <div className="flex items-center justify-between">
-                <span className="text-muted-foreground">Materials:</span>
+                <span className="text-muted-foreground">Material:</span>
                 <span className="font-medium text-foreground">
                   {product.materialNames.join(" · ")}
                 </span>
               </div>
               <div className="flex items-center justify-between">
-                <span className="text-muted-foreground">Dimensions:</span>
+                <span className="text-muted-foreground">Dimensi:</span>
                 <span className="font-medium text-foreground">{product.dimensions}</span>
               </div>
               {product.sku && (
@@ -195,7 +195,7 @@ export default function ProductDetailPage() {
             {product.colors.length > 0 && (
               <div className="space-y-2 pt-2">
                 <div className="flex items-center justify-between text-xs sm:text-sm">
-                  <span className="font-medium text-foreground">Color / Pattern:</span>
+                  <span className="font-medium text-foreground">Warna / Varian:</span>
                   <span className="text-muted-foreground">{selectedColor?.name}</span>
                 </div>
                 <div className="flex flex-wrap gap-2.5">
@@ -229,7 +229,7 @@ export default function ProductDetailPage() {
               <div className="flex items-center gap-4">
                 <div className="flex flex-col">
                   <label className="text-xs font-medium text-muted-foreground mb-1">
-                    Quantity:
+                    Jumlah:
                   </label>
                   <QuantitySelector
                     quantity={quantity}
@@ -248,7 +248,7 @@ export default function ProductDetailPage() {
                     className="w-full gap-2 shadow-xs"
                   >
                     <RiShoppingBag3Line className="size-5" />
-                    <span>{product.isAvailable ? "Add to Bag" : "Sold Out"}</span>
+                    <span>{product.isAvailable ? "Tambah ke Keranjang" : "Habis"}</span>
                   </Button>
                 </div>
 
@@ -272,7 +272,7 @@ export default function ProductDetailPage() {
                 >
                   <a href={whatsAppUrl} target="_blank" rel="noopener noreferrer">
                     <RiWhatsappLine className="size-5" />
-                    <span>Order Directly via WhatsApp</span>
+                    <span>Pesan Langsung via WhatsApp</span>
                   </a>
                 </Button>
               )}
@@ -283,11 +283,11 @@ export default function ProductDetailPage() {
                   <div className="flex items-center gap-2">
                     <RiCheckLine className="size-4 text-primary shrink-0" />
                     <span>
-                      <strong>{product.name}</strong> ({quantity} pcs) added to your shopping bag!
+                      <strong>{product.name}</strong> ({quantity} pcs) berhasil ditambahkan ke keranjang belanja!
                     </span>
                   </div>
                   <Link to="/cart" className="font-semibold text-primary underline ml-2 shrink-0">
-                    View Bag &rarr;
+                    Lihat Keranjang &rarr;
                   </Link>
                 </div>
               )}
@@ -297,11 +297,11 @@ export default function ProductDetailPage() {
             <div className="grid grid-cols-2 gap-3 pt-3 border-t border-border/60 text-xs text-muted-foreground">
               <div className="flex items-center gap-2">
                 <RiShieldCheckLine className="size-4 text-primary shrink-0" />
-                <span>100% Authentic Balinese Craft</span>
+                <span>100% Kerajinan Asli Bali</span>
               </div>
               <div className="flex items-center gap-2">
                 <RiTruckLine className="size-4 text-primary shrink-0" />
-                <span>Dispatched Safely from Bali</span>
+                <span>Pengiriman Aman Langsung dari Bali</span>
               </div>
             </div>
 
@@ -310,7 +310,7 @@ export default function ProductDetailPage() {
               <Accordion type="single" collapsible defaultValue="description">
                 {/* Description */}
                 <AccordionItem value="description">
-                  <AccordionTrigger>Product Description</AccordionTrigger>
+                  <AccordionTrigger>Deskripsi Produk</AccordionTrigger>
                   <AccordionContent>
                     <p>{product.description}</p>
                   </AccordionContent>
@@ -318,7 +318,7 @@ export default function ProductDetailPage() {
 
                 {/* Materials & Craftsmanship */}
                 <AccordionItem value="craftsmanship">
-                  <AccordionTrigger>Materials & Craftsmanship</AccordionTrigger>
+                  <AccordionTrigger>Material & Keahlian Tangan</AccordionTrigger>
                   <AccordionContent>
                     <div className="space-y-3">
                       <p>{product.materialDescription}</p>
@@ -331,7 +331,7 @@ export default function ProductDetailPage() {
 
                 {/* Care Instructions */}
                 <AccordionItem value="care">
-                  <AccordionTrigger>Care & Maintenance</AccordionTrigger>
+                  <AccordionTrigger>Perawatan & Pemeliharaan</AccordionTrigger>
                   <AccordionContent>
                     <ul className="list-disc pl-5 space-y-1.5">
                       {product.careInstructions.map((inst, idx) => (
@@ -343,11 +343,11 @@ export default function ProductDetailPage() {
 
                 {/* Shipping & Orders */}
                 <AccordionItem value="shipping">
-                  <AccordionTrigger>Shipping & Ordering Info</AccordionTrigger>
+                  <AccordionTrigger>Informasi Pengiriman & Pemesanan</AccordionTrigger>
                   <AccordionContent>
                     <p>{product.shippingInfo}</p>
                     <p className="mt-2 text-xs text-muted-foreground">
-                      All orders are confirmed through WhatsApp to ensure personal consultation, custom requests, and exact shipping calculations to your address.
+                      Seluruh pemesanan dikonfirmasi melalui WhatsApp untuk memastikan konsultasi personal, pesanan khusus, dan perhitungan ongkos kirim yang akurat ke alamat Anda.
                     </p>
                   </AccordionContent>
                 </AccordionItem>
@@ -362,17 +362,17 @@ export default function ProductDetailPage() {
             <div className="mb-8 flex items-end justify-between">
               <div>
                 <span className="text-xs uppercase tracking-widest font-semibold text-primary block mb-1 font-sans">
-                  DISCOVER MORE
+                  REKOMENDASI LAINNYA
                 </span>
                 <h2 className="font-serif text-2xl sm:text-3xl font-medium text-foreground">
-                  You May Also Love
+                  Anda Mungkin Juga Menyukai
                 </h2>
               </div>
               <Link
                 to="/products"
                 className="text-xs font-medium text-primary hover:underline hidden sm:inline-block"
               >
-                View Catalog &rarr;
+                Lihat Semua Koleksi &rarr;
               </Link>
             </div>
 

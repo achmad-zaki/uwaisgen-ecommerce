@@ -51,7 +51,7 @@ export function ProductFilterSheet({
           className="lg:hidden w-full gap-2 justify-center border-border shadow-xs"
         >
           <RiFilter3Line className="size-4 text-primary" />
-          <span>Filter & Sort</span>
+          <span>Filter & Urutkan</span>
           {hasActiveFilters && (
             <span className="flex size-2 rounded-full bg-primary" />
           )}
@@ -61,7 +61,7 @@ export function ProductFilterSheet({
       <SheetContent side="bottom" className="p-6">
         <SheetHeader className="mb-4">
           <SheetTitle className="font-serif text-xl">
-            Filter & Sort Products
+            Filter & Urutkan Produk
           </SheetTitle>
         </SheetHeader>
 
@@ -88,7 +88,7 @@ export function ProductFilterSheet({
               onClick={onReset}
               className="flex-1"
             >
-              Reset
+              Atur Ulang
             </Button>
           )}
           <Button
@@ -96,7 +96,7 @@ export function ProductFilterSheet({
             onClick={() => onOpenChange(false)}
             className="flex-1"
           >
-            Show {totalFiltered} Products
+            Tampilkan {totalFiltered} Produk
           </Button>
         </SheetFooter>
       </SheetContent>

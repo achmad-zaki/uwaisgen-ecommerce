@@ -47,8 +47,8 @@ export function WishlistButton({
       onClick={handleClick}
       aria-label={
         isInWishlist
-          ? `Remove ${product.name} from wishlist`
-          : `Add ${product.name} to wishlist`
+          ? `Hapus ${product.name} dari wishlist`
+          : `Tambahkan ${product.name} ke wishlist`
       }
       className={cn(
         "inline-flex items-center justify-center rounded-full bg-white/90 backdrop-blur-xs text-foreground transition-all duration-200 hover:scale-105 hover:bg-white shadow-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring active:scale-95",

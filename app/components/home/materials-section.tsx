@@ -11,9 +11,9 @@ export function MaterialsSection() {
     <section className="py-16 md:py-24 bg-secondary/40">
       <PageContainer>
         <SectionHeading
-          eyebrow="Noble Materials"
-          title="Materials & Craftsmanship"
-          subtitle="Three tactile elements united in every collection: sacred woven Endek, natural golden jute, and genuine leather."
+          eyebrow="Material Pilihan"
+          title="Material & Keahlian Tangan"
+          subtitle="Tiga elemen alami yang menyatu dalam setiap karya: tenun ikat Endek sakral, serat goni alami, dan kulit sapi asli."
           align="center"
         />
 
@@ -66,7 +66,7 @@ export function MaterialsSection() {
             to="/our-craft"
             className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:text-primary-600 transition-colors"
           >
-            <span>Learn More About Our Process & Heritage</span>
+            <span>Pelajari Lebih Lanjut Tentang Proses & Warisan Kami</span>
             <RiArrowRightLine className="size-4" />
           </Link>
         </div>
