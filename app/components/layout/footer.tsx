@@ -81,6 +81,14 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  to="/gallery"
+                  className="text-muted-foreground hover:text-primary transition-colors"
+                >
+                  Galeri & Pameran
+                </Link>
+              </li>
+              <li>
+                <Link
                   to="/about"
                   className="text-muted-foreground hover:text-primary transition-colors"
                 >

@@ -7,6 +7,7 @@ import { BrandStorySection } from "~/components/home/brand-story-section";
 import { MaterialsSection } from "~/components/home/materials-section";
 import { SustainabilitySection } from "~/components/home/sustainability-section";
 import { TestimonialsSection } from "~/components/home/testimonials-section";
+import { GalleryPreviewSection } from "~/components/home/gallery-preview-section";
 import { WhatsAppCTASection } from "~/components/home/whatsapp-cta-section";
 
 export function meta({}: Route.MetaArgs) {
@@ -37,6 +38,7 @@ export default function Home() {
       <MaterialsSection />
       <SustainabilitySection />
       <TestimonialsSection />
+      <GalleryPreviewSection />
       <WhatsAppCTASection />
     </div>
   );

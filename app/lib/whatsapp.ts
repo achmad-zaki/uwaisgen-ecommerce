@@ -110,3 +110,22 @@ export function getCartOrderWhatsAppUrl(items: CartItem[]): string {
   return createWhatsAppUrl(lines.join("\n"));
 }
 
+/**
+ * Generates a WhatsApp URL for inquiring about a specific gallery photo or featured piece.
+ */
+export function getGalleryInquiryWhatsAppUrl(photoTitle: string): string {
+  const cleanPhone = whatsappConfig.phoneNumber.replace(/[^0-9]/g, "");
+  const message = [
+    whatsappConfig.greeting,
+    "",
+    `Saya melihat dokumentasi di Galeri UwaisGen: *"${photoTitle}"*.`,
+    "Saya tertarik untuk mengetahui lebih lanjut mengenai koleksi atau produk kerajinan terkait.",
+    "Bisa dibantu informasi ketersediaan atau pemesanannya?",
+    "",
+    "Terima kasih!",
+  ].join("\n");
+
+  return `https://wa.me/${cleanPhone}?text=${encodeURIComponent(message)}`;
+}
+
+
