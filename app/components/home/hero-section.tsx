@@ -1,0 +1,98 @@
+import { Link } from "react-router";
+import { RiArrowRightLine, RiWhatsappLine, RiSparklingLine } from "@remixicon/react";
+import { Button } from "~/components/ui/button";
+import { PageContainer } from "~/components/layout/page-container";
+import { getGeneralInquiryWhatsAppUrl } from "~/lib/whatsapp";
+
+export function HeroSection() {
+  return (
+    <section className="relative overflow-hidden bg-gradient-to-b from-secondary/50 via-background to-background pt-8 pb-16 md:pt-14 md:pb-24">
+      <PageContainer>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          {/* Text Content */}
+          <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
+            <div className="inline-flex items-center gap-2 rounded-full bg-primary-50 px-3.5 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-primary border border-primary-200/60 font-sans shadow-2xs">
+              <RiSparklingLine className="size-3.5" />
+              <span>BALI HERITAGE COLLECTION</span>
+            </div>
+
+            <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl font-medium tracking-tight text-foreground leading-[1.12]">
+              Crafted by Heritage, <br className="hidden sm:inline" />
+              <span className="italic font-normal text-primary">Designed for Today.</span>
+            </h1>
+
+            <p className="text-base sm:text-lg text-muted-foreground leading-relaxed max-w-xl mx-auto lg:mx-0">
+              UwaisGen celebrates Balinese craftsmanship through handmade bags and wallets combining traditional Balinese Endek woven fabric, natural jute, and genuine leather.
+            </p>
+
+            {/* CTAs */}
+            <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-2">
+              <Button asChild size="lg" className="w-full sm:w-auto min-w-[180px] gap-2">
+                <Link to="/products">
+                  <span>Explore Collection</span>
+                  <RiArrowRightLine className="size-4" />
+                </Link>
+              </Button>
+
+              <Button asChild variant="outline" size="lg" className="w-full sm:w-auto min-w-[160px] gap-2">
+                <a
+                  href={getGeneralInquiryWhatsAppUrl()}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <RiWhatsappLine className="size-4 text-primary" />
+                  <span>Chat With Us</span>
+                </a>
+              </Button>
+            </div>
+
+            {/* Trust Highlights */}
+            <div className="pt-6 border-t border-border/80 grid grid-cols-3 gap-4 text-center lg:text-left">
+              <div>
+                <span className="block font-serif text-xl sm:text-2xl font-semibold text-primary">100%</span>
+                <span className="text-xs text-muted-foreground">Handmade in Bali</span>
+              </div>
+              <div>
+                <span className="block font-serif text-xl sm:text-2xl font-semibold text-primary">Endek</span>
+                <span className="text-xs text-muted-foreground">Sacred Ikat Weaving</span>
+              </div>
+              <div>
+                <span className="block font-serif text-xl sm:text-2xl font-semibold text-primary">Genuine</span>
+                <span className="text-xs text-muted-foreground">Full-Grain Leather</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Hero Visual Composition */}
+          <div className="lg:col-span-5 relative">
+            <div className="relative mx-auto max-w-md lg:max-w-none">
+              {/* Primary 4:5 Hero Image */}
+              <div className="aspect-[4/5] w-full overflow-hidden rounded-2xl border border-border shadow-lg bg-secondary/80">
+                <img
+                  src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=1200&q=85"
+                  alt="Dewi Endek and Leather Tote crafted in Bali"
+                  className="h-full w-full object-cover object-center"
+                  loading="eager"
+                />
+              </div>
+
+              {/* Floating Craftsmanship Badge Card */}
+              <div className="absolute -bottom-5 -left-4 sm:-bottom-6 sm:-left-6 rounded-xl border border-border/90 bg-card/95 p-4 sm:p-5 shadow-lg backdrop-blur-md max-w-[220px] sm:max-w-[250px] space-y-1">
+                <span className="text-[10px] uppercase tracking-widest font-semibold text-primary font-sans block">
+                  Artisanal Craft
+                </span>
+                <p className="font-serif text-sm sm:text-base font-medium text-foreground leading-snug">
+                  Slow-made by master village weavers in Bali
+                </p>
+                <span className="text-xs text-muted-foreground block font-sans">
+                  Zero mass production
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </PageContainer>
+    </section>
+  );
+}
+
