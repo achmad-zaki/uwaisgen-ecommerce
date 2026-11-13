@@ -1,87 +1,47 @@
-# Welcome to React Router!
+# UwaisGen — Website Remake
 
-A modern, production-ready template for building full-stack React applications using React Router.
+Project ini merupakan **remake dari website [UwaisGen](https://uwaisgen.com/)** yang dikembangkan sebagai bagian dari eksplorasi desain antarmuka (UI), pengalaman pengguna (UX), dan implementasi teknologi web modern.
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+Tujuan utama project ini adalah mereplikasi tampilan dan pengalaman pengguna dari website referensi dengan pendekatan implementasi mandiri, sekaligus menjadi sarana untuk meningkatkan kemampuan dalam pengembangan frontend.
 
-## Features
+## 🎯 Project Overview
 
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
+- **Project Name:** UwaisGen Remake
+- **Reference Website:** https://uwaisgen.com/
+- **Project Type:** Website Remake
+- **Purpose:** Learning & Portfolio
+- **Development:** Independent Implementation
 
-## Getting Started
+## ✨ Objectives
 
-### Installation
+Beberapa tujuan dari pengembangan project ini:
 
-Install the dependencies:
+- Mempelajari dan memahami struktur desain website referensi.
+- Mengimplementasikan kembali komponen UI dan layout.
+- Mengeksplorasi penerapan design system.
+- Meningkatkan kemampuan frontend development.
+- Membangun project sebagai showcase dalam portfolio.
 
-```bash
-npm install
-```
+## 🛠️ Tech Stack
 
-### Development
+Teknologi yang digunakan dalam project ini:
 
-Start the development server with HMR:
+- React
+- React Router
+- Tailwind CSS
 
-```bash
-npm run dev
-```
+_Catatan: Sesuaikan daftar teknologi dengan dependensi yang benar-benar digunakan dalam project._
 
-Your application will be available at `http://localhost:5173`.
+## 📌 Disclaimer
 
-## Building for Production
+Project ini dibuat secara independen untuk keperluan edukasi, pembelajaran, dan portfolio.
 
-Create a production build:
+Project ini bukan website resmi UwaisGen dan tidak memiliki afiliasi, hubungan kerja sama, maupun endorsement dari pemilik website aslinya.
 
-```bash
-npm run build
-```
+Seluruh hak atas nama brand, logo, konten, dan aset asli tetap menjadi milik pemegang hak masing-masing.
 
-## Deployment
-
-### Docker Deployment
-
-To build and run using Docker:
-
-```bash
-docker build -t my-app .
-
-# Run the container
-docker run -p 3000:3000 my-app
-```
-
-The containerized application can be deployed to any platform that supports Docker, including:
-
-- AWS ECS
-- Google Cloud Run
-- Azure Container Apps
-- Digital Ocean App Platform
-- Fly.io
-- Railway
-
-### DIY Deployment
-
-If you're familiar with deploying Node applications, the built-in app server is production-ready.
-
-Make sure to deploy the output of `npm run build`
-
-```
-├── package.json
-├── package-lock.json (or pnpm-lock.yaml, or bun.lockb)
-├── build/
-│   ├── client/    # Static assets
-│   └── server/    # Server-side code
-```
-
-## Styling
-
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
+**Original Website:** https://uwaisgen.com/
 
 ---
 
-Built with ❤️ using React Router.
+Made with ❤️ for learning and exploration.
