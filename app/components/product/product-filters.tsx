@@ -1,6 +1,7 @@
 import { RiSearchLine, RiCloseLine } from "@remixicon/react";
 import type { ProductCategory, ProductMaterial, SortOption } from "~/types/product";
 import { Input } from "~/components/ui/input";
+import { NativeSelect, NativeSelectOption } from "~/components/ui/native-select";
 import { cn } from "~/lib/utils";
 
 interface ProductFiltersProps {
@@ -137,18 +138,18 @@ export function ProductFilters({
           <label htmlFor="shop-sort" className="text-xs font-medium text-muted-foreground shrink-0">
             Sort by:
           </label>
-          <select
+          <NativeSelect
             id="shop-sort"
             value={selectedSort}
             onChange={(e) => onSelectSort(e.target.value as SortOption)}
-            className="h-10 rounded-md border border-border bg-card px-3 text-xs sm:text-sm text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            className="bg-card"
           >
             {sortOptions.map((opt) => (
-              <option key={opt.id} value={opt.id}>
+              <NativeSelectOption key={opt.id} value={opt.id}>
                 {opt.label}
-              </option>
+              </NativeSelectOption>
             ))}
-          </select>
+          </NativeSelect>
         </div>
 
         {/* Reset Action */}
