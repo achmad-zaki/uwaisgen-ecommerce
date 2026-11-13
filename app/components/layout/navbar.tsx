@@ -66,14 +66,11 @@ export function Navbar() {
                   key={item.href}
                   to={item.href}
                   className={`text-sm font-medium transition-colors relative py-1 ${isActive
-                    ? "text-primary font-semibold"
+                    ? "text-primary"
                     : "text-foreground/80 hover:text-primary"
                     }`}
                 >
                   {item.label}
-                  {isActive && (
-                    <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-primary rounded-full animate-in fade-in" />
-                  )}
                 </Link>
               );
             })}

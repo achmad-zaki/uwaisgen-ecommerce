@@ -1,30 +1,30 @@
-import { Link } from "react-router";
-import type { Route } from "./+types/about";
 import {
   RiArrowRightLine,
-  RiWhatsappLine,
-  RiSparklingLine,
-  RiFlowerLine,
-  RiHandHeartLine,
-  RiPlantLine,
-  RiCommunityLine,
   RiArrowRightSLine,
-  RiRecycleLine,
-  RiGlobalLine,
+  RiCheckLine,
+  RiCommunityLine,
   RiCompass3Line,
   RiEyeLine,
-  RiCheckLine,
+  RiFlowerLine,
+  RiGlobalLine,
+  RiHandHeartLine,
+  RiPlantLine,
+  RiRecycleLine,
   RiShieldCheckLine,
+  RiSparklingLine,
+  RiWhatsappLine,
 } from "@remixicon/react";
-import { PageContainer } from "~/components/layout/page-container";
-import { SectionHeading } from "~/components/common/section-heading";
-import { Button } from "~/components/ui/button";
-import { getGeneralInquiryWhatsAppUrl } from "~/lib/whatsapp";
-import { siteConfig } from "~/config/site";
-import uwaisScaledImg from "~/assets/uwais-scaled.webp";
+import { Link } from "react-router";
 import aboutImg from "~/assets/about-img.webp";
+import uwaisScaledImg from "~/assets/uwais-scaled.webp";
+import { SectionHeading } from "~/components/common/section-heading";
+import { PageContainer } from "~/components/layout/page-container";
+import { Button } from "~/components/ui/button";
+import { siteConfig } from "~/config/site";
+import { getGeneralInquiryWhatsAppUrl } from "~/lib/whatsapp";
+import type { Route } from "./+types/about";
 
-export function meta({}: Route.MetaArgs) {
+export function meta({ }: Route.MetaArgs) {
   return [
     { title: `Tentang Kami — ${siteConfig.name}` },
     {
@@ -153,20 +153,9 @@ export default function AboutPage() {
                 src={uwaisScaledImg}
                 alt="Koleksi tas dan dompet kerajinan tangan handmade UwaisGen Bali"
                 loading="eager"
-                className="h-full w-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
+                className="h-full w-full object-cover object-center"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none" />
-            </div>
-
-            {/* Overlaid Quote / Highlight Card */}
-            <div className="absolute -bottom-6 -right-3 sm:-bottom-8 sm:-right-6 max-w-[280px] sm:max-w-[320px] rounded-xl border border-border bg-card/95 backdrop-blur-xs p-4 sm:p-5 shadow-lg">
-              <span className="text-[10px] uppercase tracking-wider text-primary font-semibold font-sans block mb-1">
-                KERAJINAN TANGAN AUTENTIK BALI
-              </span>
-              <p className="font-serif text-xs sm:text-sm italic text-foreground leading-snug">
-                &ldquo;Dibuat dengan penuh perhatian oleh pengrajin lokal untuk
-                menghasilkan karya yang unik, fungsional, dan estetis.&rdquo;
-              </p>
             </div>
           </div>
 
@@ -337,11 +326,10 @@ export default function AboutPage() {
               return (
                 <div
                   key={item.num}
-                  className={`rounded-xl border border-border bg-card p-6 shadow-xs hover:border-primary/50 hover:shadow-sm transition-all duration-200 flex flex-col justify-between ${
-                    isLast
-                      ? "md:col-span-2 md:max-w-md md:mx-auto lg:max-w-none lg:col-start-2 lg:col-span-1 w-full"
-                      : ""
-                  }`}
+                  className={`rounded-xl border border-border bg-card p-6 shadow-xs hover:border-primary/50 hover:shadow-sm transition-all duration-200 flex flex-col justify-between ${isLast
+                    ? "md:col-span-2 md:max-w-md md:mx-auto lg:max-w-none lg:col-start-2 lg:col-span-1 w-full"
+                    : ""
+                    }`}
                 >
                   <div className="space-y-4">
                     <div className="flex items-center justify-between">
