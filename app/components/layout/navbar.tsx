@@ -66,8 +66,8 @@ export function Navbar() {
                   key={item.href}
                   to={item.href}
                   className={`text-sm font-medium transition-colors relative py-1 ${isActive
-                      ? "text-primary font-semibold"
-                      : "text-foreground/80 hover:text-primary"
+                    ? "text-primary font-semibold"
+                    : "text-foreground/80 hover:text-primary"
                     }`}
                 >
                   {item.label}
