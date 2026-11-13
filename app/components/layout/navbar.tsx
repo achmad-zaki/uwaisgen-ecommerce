@@ -1,16 +1,15 @@
+import {
+  RiHeartFill,
+  RiHeartLine,
+  RiMenu3Line,
+  RiShoppingBag3Line
+} from "@remixicon/react";
 import * as React from "react";
 import { Link, useLocation } from "react-router";
-import {
-  RiMenu3Line,
-  RiSearchLine,
-  RiHeartLine,
-  RiHeartFill,
-  RiShoppingBag3Line,
-} from "@remixicon/react";
 import { siteConfig } from "~/config/site";
 import { useCartStore } from "~/stores/cart-store";
-import { useWishlistStore } from "~/stores/wishlist-store";
 import { useHydratedStore } from "~/stores/use-hydrated-store";
+import { useWishlistStore } from "~/stores/wishlist-store";
 import { MobileMenuDrawer } from "./mobile-menu-drawer";
 
 export function Navbar() {
@@ -63,11 +62,10 @@ export function Navbar() {
                 <Link
                   key={item.href}
                   to={item.href}
-                  className={`text-sm font-medium transition-colors relative py-1 ${
-                    isActive
+                  className={`text-sm font-medium transition-colors relative py-1 ${isActive
                       ? "text-primary font-semibold"
                       : "text-foreground/80 hover:text-primary"
-                  }`}
+                    }`}
                 >
                   {item.label}
                   {isActive && (
@@ -80,15 +78,6 @@ export function Navbar() {
 
           {/* Action Icons (Search, Wishlist, Bag) */}
           <div className="flex items-center space-x-1 sm:space-x-2">
-            {/* Search Link */}
-            <Link
-              to="/products"
-              className="inline-flex size-11 items-center justify-center rounded-md text-foreground hover:bg-muted hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-              aria-label="Search collection"
-            >
-              <RiSearchLine className="size-5" />
-            </Link>
-
             {/* Wishlist Link */}
             <Link
               to="/wishlist"

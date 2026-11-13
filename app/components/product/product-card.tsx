@@ -1,9 +1,8 @@
 import { Link } from "react-router";
-import type { Product } from "~/types/product";
-import { ProductPrice } from "./product-price";
-import { ProductBadge } from "./product-badge";
 import { WishlistButton } from "~/components/common/wishlist-button";
 import { cn } from "~/lib/utils";
+import type { Product } from "~/types/product";
+import { ProductPrice } from "./product-price";
 
 interface ProductCardProps {
   product: Product;
@@ -12,7 +11,6 @@ interface ProductCardProps {
 
 export function ProductCard({ product, className }: ProductCardProps) {
   const primaryImage = product.images[0] ?? "";
-  const secondaryImage = product.images[1] ?? primaryImage;
 
   return (
     <div
@@ -37,13 +35,6 @@ export function ProductCard({ product, className }: ProductCardProps) {
               className="h-full w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105"
             />
           </Link>
-
-          {/* Top-Left Status Badge */}
-          {product.badge && (
-            <div className="absolute top-2.5 left-2.5 z-10 pointer-events-none">
-              <ProductBadge badge={product.badge} isAvailable={product.isAvailable} />
-            </div>
-          )}
 
           {/* Top-Right Wishlist Action */}
           <div className="absolute top-2.5 right-2.5 z-10">
@@ -81,19 +72,13 @@ export function ProductCard({ product, className }: ProductCardProps) {
         </div>
       </div>
 
-      {/* Price & Action */}
-      <div className="pt-2 border-t border-border/50 flex items-center justify-between mt-auto">
+      {/* Price */}
+      <div className="pt-2 border-t border-border/50 mt-auto">
         <ProductPrice
           price={product.price}
           compareAtPrice={product.compareAtPrice}
           size="default"
         />
-        <Link
-          to={`/products/${product.slug}`}
-          className="text-xs font-medium text-primary hover:underline sm:opacity-0 group-hover:opacity-100 transition-opacity"
-        >
-          View Details &rarr;
-        </Link>
       </div>
     </div>
   );

@@ -1,6 +1,6 @@
+import { cn } from "~/lib/utils";
 import type { Product } from "~/types/product";
 import { ProductCard } from "./product-card";
-import { cn } from "~/lib/utils";
 
 interface ProductGridProps {
   products: Product[];
@@ -11,7 +11,7 @@ export function ProductGrid({ products, className }: ProductGridProps) {
   return (
     <div
       className={cn(
-        "grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5 lg:gap-6",
+        "grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-5 lg:gap-6",
         className
       )}
     >
