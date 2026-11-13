@@ -9,38 +9,114 @@ import {
   RiPlantLine,
   RiCommunityLine,
   RiArrowRightSLine,
+  RiRecycleLine,
+  RiGlobalLine,
+  RiCompass3Line,
+  RiEyeLine,
+  RiCheckLine,
+  RiShieldCheckLine,
 } from "@remixicon/react";
 import { PageContainer } from "~/components/layout/page-container";
 import { SectionHeading } from "~/components/common/section-heading";
 import { Button } from "~/components/ui/button";
-import { brandStoryData } from "~/data/stories";
 import { getGeneralInquiryWhatsAppUrl } from "~/lib/whatsapp";
 import { siteConfig } from "~/config/site";
+import uwaisScaledImg from "~/assets/uwais-scaled.webp";
+import aboutImg from "~/assets/about-img.webp";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: `Kisah Kami — ${siteConfig.name}` },
+    { title: `Tentang Kami — ${siteConfig.name}` },
     {
       name: "description",
       content:
-        "Pelajari kisah UwaisGen, dedikasi kami pada seni tenun Endek Bali, pemberdayaan pengrajin lokal, dan kerajinan buatan tangan yang abadi.",
+        "UwaisGen adalah merek lokal Indonesia berbasis di Bali yang menghadirkan koleksi tas dan dompet kerajinan tangan (handmade) berkualitas tinggi dengan kain tenun endek khas Bali, goni, dan kulit asli.",
     },
   ];
 }
 
-export default function AboutPage() {
-  const valueIcons = [
-    <RiHandHeartLine className="size-6 text-primary" />,
-    <RiFlowerLine className="size-6 text-primary" />,
-    <RiPlantLine className="size-6 text-primary" />,
-    <RiCommunityLine className="size-6 text-primary" />,
-  ];
+const missionList = [
+  {
+    num: "01",
+    title: "Desain Modern & Nilai Budaya",
+    description:
+      "Menghadirkan aksesori berkualitas tinggi yang memadukan desain modern dengan nilai sejarah dan budaya Bali secara autentik.",
+    icon: <RiSparklingLine className="size-5 text-primary" />,
+  },
+  {
+    num: "02",
+    title: "Zero Waste & Keberlanjutan",
+    description:
+      "Menerapkan proses produksi yang ramah lingkungan dengan prinsip zero waste dan keberlanjutan pada setiap tahap pembuatan produk.",
+    icon: <RiRecycleLine className="size-5 text-primary" />,
+  },
+  {
+    num: "03",
+    title: "Material Bertanggung Jawab",
+    description:
+      "Menggunakan material pilihan yang bertanggung jawab untuk meminimalkan dampak terhadap lingkungan.",
+    icon: <RiPlantLine className="size-5 text-primary" />,
+  },
+  {
+    num: "04",
+    title: "Pelestarian Warisan Budaya Bali",
+    description:
+      "Melestarikan warisan budaya Bali melalui karya handmade yang dikerjakan dengan ketelitian, dedikasi, dan sentuhan seni tinggi.",
+    icon: <RiFlowerLine className="size-5 text-primary" />,
+  },
+  {
+    num: "05",
+    title: "Pemberdayaan Perempuan Lokal",
+    description:
+      "Memberdayakan perempuan lokal dengan menciptakan ruang kerja yang inklusif, adil, dan berkelanjutan.",
+    icon: <RiHandHeartLine className="size-5 text-primary" />,
+  },
+  {
+    num: "06",
+    title: "Penguatan Ekonomi Kreatif",
+    description:
+      "Mendukung pengrajin lokal serta memperkuat ekonomi kreatif Bali.",
+    icon: <RiCommunityLine className="size-5 text-primary" />,
+  },
+  {
+    num: "07",
+    title: "Kepercayaan Nasional & Global",
+    description:
+      "Membangun brand yang dipercaya secara nasional dan internasional dengan mengedepankan kualitas, etika, dan nilai budaya.",
+    icon: <RiGlobalLine className="size-5 text-primary" />,
+  },
+];
 
+const keyMaterials = [
+  {
+    title: "Kain Tenun Endek Khas Bali",
+    description:
+      "Kain tenun ikat tradisional Bali yang sarat nilai filosofis leluhur, ditenun secara manual dengan ketelitian tinggi oleh penenun lokal.",
+    badge: "Warisan Budaya",
+  },
+  {
+    title: "Serat Goni Alami (Jute)",
+    description:
+      "Material serat nabati ramah lingkungan dan terbarukan yang kuat, memberikan tekstur natural alami yang berkarakter serta tahan lama.",
+    badge: "Ramah Lingkungan",
+  },
+  {
+    title: "Kulit Asli Berkualitas",
+    description:
+      "Kulit sapi asli pilihan yang dipotong dan dihaluskan secara manual oleh pengrajin kulit Bali, menghasilkan sentuhan mewah dan awet bertahun-tahun.",
+    badge: "Kualitas Premium",
+  },
+];
+
+export default function AboutPage() {
   return (
     <div className="py-8 sm:py-12 bg-background">
       <PageContainer>
         {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-1.5 text-xs text-muted-foreground font-sans">
+        <nav
+          aria-label="Breadcrumb"
+          className="mb-6 flex items-center gap-1.5 text-xs text-muted-foreground font-sans"
+        >
           <Link to="/" className="hover:text-foreground transition-colors">
             Beranda
           </Link>
@@ -48,58 +124,102 @@ export default function AboutPage() {
           <span className="text-foreground font-medium">Tentang UwaisGen</span>
         </nav>
 
-        {/* Hero Section */}
-        <div className="py-10 md:py-16 text-center max-w-3xl mx-auto space-y-4">
+        {/* Hero Header */}
+        <header className="py-8 md:py-14 text-center max-w-3xl mx-auto space-y-4">
           <span className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.2em] font-semibold text-primary font-sans bg-primary-50 px-3.5 py-1 rounded-full border border-primary-200/60 shadow-2xs">
             <RiSparklingLine className="size-3.5" />
-            <span>{brandStoryData.hero.eyebrow}</span>
+            <span>Merek Lokal Indonesia · Bali</span>
           </span>
 
-          <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl font-medium tracking-tight text-foreground leading-[1.12]">
-            {brandStoryData.hero.title}
+          <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-medium tracking-tight text-foreground leading-[1.14]">
+            Harmoni Tradisi Bali & Desain Modern
           </h1>
 
-          <p className="text-base sm:text-lg text-muted-foreground leading-relaxed pt-2">
-            {brandStoryData.hero.subtitle}
+          <p className="text-sm sm:text-base md:text-lg text-muted-foreground leading-relaxed pt-1 max-w-2xl mx-auto">
+            Tas dan dompet kerajinan tangan buatan pengrajin terampil Bali, memadukan
+            kearifan lokal, keberlanjutan lingkungan, dan nilai estetika tinggi.
           </p>
-        </div>
+        </header>
 
-        {/* Editorial Story Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center my-12 md:my-16">
+        {/* Editorial Story Section with uwais-scaled.webp */}
+        <section
+          aria-labelledby="about-story-heading"
+          className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center my-8 md:my-16"
+        >
+          {/* Portrait Image Column */}
           <div className="lg:col-span-6 relative">
-            <div className="aspect-[4/5] w-full overflow-hidden rounded-2xl border border-border shadow-md bg-secondary/60">
+            <div className="aspect-[4/5] w-full overflow-hidden rounded-2xl border border-border shadow-md bg-secondary/60 relative group">
               <img
-                src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=1000&q=80"
-                alt="Pengrajin Bali menenun kain tenun Endek tradisional"
-                loading="lazy"
-                className="h-full w-full object-cover object-center"
+                src={uwaisScaledImg}
+                alt="Koleksi tas dan dompet kerajinan tangan handmade UwaisGen Bali"
+                loading="eager"
+                className="h-full w-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
               />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none" />
             </div>
-            <div className="absolute -bottom-6 -right-4 sm:-bottom-8 sm:-right-6 max-w-[280px] rounded-xl border border-border bg-card p-4 sm:p-5 shadow-lg">
+
+            {/* Overlaid Quote / Highlight Card */}
+            <div className="absolute -bottom-6 -right-3 sm:-bottom-8 sm:-right-6 max-w-[280px] sm:max-w-[320px] rounded-xl border border-border bg-card/95 backdrop-blur-xs p-4 sm:p-5 shadow-lg">
               <span className="text-[10px] uppercase tracking-wider text-primary font-semibold font-sans block mb-1">
-                WARISAN BUDAYA HIDUP
+                KERAJINAN TANGAN AUTENTIK BALI
               </span>
-              <p className="font-serif text-sm sm:text-base italic text-foreground leading-snug">
-                &ldquo;{brandStoryData.ourStory.quote}&rdquo;
+              <p className="font-serif text-xs sm:text-sm italic text-foreground leading-snug">
+                &ldquo;Dibuat dengan penuh perhatian oleh pengrajin lokal untuk
+                menghasilkan karya yang unik, fungsional, dan estetis.&rdquo;
               </p>
             </div>
           </div>
 
-          <div className="lg:col-span-6 space-y-6">
+          {/* Story Narrative Column */}
+          <div className="lg:col-span-6 space-y-6 pt-6 lg:pt-0">
             <span className="text-xs font-semibold uppercase tracking-[0.2em] text-primary font-sans block">
-              MISI KAMI
+              TENTANG UWAISGEN
             </span>
-            <h2 className="font-serif text-3xl sm:text-4xl font-medium tracking-tight text-foreground leading-snug">
-              {brandStoryData.ourStory.heading}
+
+            <h2
+              id="about-story-heading"
+              className="font-serif text-2xl sm:text-3xl md:text-4xl font-medium tracking-tight text-foreground leading-snug"
+            >
+              Kearifan Lokal dalam Setiap Karya Handmade
             </h2>
 
             <div className="space-y-4 text-sm sm:text-base text-muted-foreground leading-relaxed">
-              {brandStoryData.ourStory.paragraphs.map((p, i) => (
-                <p key={i}>{p}</p>
-              ))}
+              <p>
+                UwaisGen adalah merek lokal Indonesia yang berbasis di Bali,
+                yang menghadirkan koleksi tas dan dompet kerajinan tangan
+                (handmade) dengan kualitas tinggi. Mengusung kearifan lokal,
+                setiap produk UwaisGen memadukan keindahan desain modern dengan
+                tradisi Bali yang kaya, menggunakan bahan baku terbaik seperti
+                kain tenun endek khas Bali, goni, dan kulit asli.
+              </p>
+              <p>
+                Setiap produk dibuat dengan penuh perhatian dan keahlian oleh
+                pengrajin lokal Bali yang terampil, menjadikan setiap tas dan
+                dompet unik, fungsional, dan estetis. UwaisGen tidak hanya
+                berfokus pada kualitas, tetapi juga pada keberlanjutan, dengan
+                menggunakan bahan-bahan yang ramah lingkungan dan mendukung
+                perekonomian lokal serta pemberdayaan perempuan.
+              </p>
             </div>
 
-            <div className="pt-2 flex flex-wrap gap-4">
+            {/* Feature Pills */}
+            <div className="flex flex-wrap gap-2.5 pt-2">
+              <span className="inline-flex items-center gap-1.5 text-xs font-medium text-foreground bg-secondary/80 px-3 py-1.5 rounded-full border border-border">
+                <RiFlowerLine className="size-3.5 text-primary" />
+                Tenun Endek Khas Bali
+              </span>
+              <span className="inline-flex items-center gap-1.5 text-xs font-medium text-foreground bg-secondary/80 px-3 py-1.5 rounded-full border border-border">
+                <RiPlantLine className="size-3.5 text-primary" />
+                Goni Alami & Kulit Asli
+              </span>
+              <span className="inline-flex items-center gap-1.5 text-xs font-medium text-foreground bg-secondary/80 px-3 py-1.5 rounded-full border border-border">
+                <RiHandHeartLine className="size-3.5 text-primary" />
+                Pemberdayaan Perempuan
+              </span>
+            </div>
+
+            {/* CTAs */}
+            <div className="pt-3 flex flex-wrap gap-3.5">
               <Button asChild size="lg" className="gap-2">
                 <Link to="/products">
                   <span>Jelajahi Koleksi</span>
@@ -118,91 +238,211 @@ export default function AboutPage() {
               </Button>
             </div>
           </div>
-        </div>
+        </section>
 
-        {/* Core Values Grid */}
-        <section className="my-16 md:my-24 pt-12 border-t border-border">
+        {/* Wide Visual Banner with about-img.webp */}
+        <section
+          aria-label="Studio dan Pengrajin UwaisGen"
+          className="my-14 md:my-24"
+        >
+          <div className="aspect-[16/9] md:aspect-[21/9] w-full overflow-hidden rounded-2xl border border-border shadow-md relative group bg-secondary/60">
+            <img
+              src={aboutImg}
+              alt="Pengrajin lokal Bali sedang mengerjakan kerajinan tangan produk UwaisGen"
+              loading="lazy"
+              className="h-full w-full object-cover object-center group-hover:scale-102 transition-transform duration-700 ease-out"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-black/10 flex flex-col justify-end p-6 sm:p-8 md:p-12 text-white">
+              <div className="max-w-2xl space-y-2">
+                <span className="inline-flex items-center gap-1.5 text-[11px] sm:text-xs uppercase tracking-[0.2em] font-semibold text-primary-200 font-sans">
+                  <RiCompass3Line className="size-3.5" />
+                  WARISAN BUDAYA HIDUP
+                </span>
+                <h3 className="font-serif text-xl sm:text-2xl md:text-3xl lg:text-4xl font-medium tracking-tight text-white leading-snug">
+                  Sentuhan Tangan Terampil Pengrajin Lokal Bali
+                </h3>
+                <p className="text-xs sm:text-sm md:text-base text-white/80 leading-relaxed font-sans max-w-xl pt-1">
+                  Melestarikan kekayaan seni dan kearifan tradisional melalui
+                  dedikasi, ketelitian, serta cinta di setiap helai jahitan.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Visi Section */}
+        <section
+          aria-labelledby="vision-heading"
+          className="my-14 md:my-20"
+        >
+          <div className="rounded-2xl border border-primary-800 bg-gradient-to-br from-primary-950 via-primary-900 to-primary-950 text-white p-8 sm:p-12 md:p-16 shadow-xl relative overflow-hidden">
+            {/* Subtle decorative glow */}
+            <div className="absolute -top-24 -right-24 size-72 rounded-full bg-primary-400/10 blur-3xl pointer-events-none" />
+            <div className="absolute -bottom-24 -left-24 size-72 rounded-full bg-primary-300/10 blur-3xl pointer-events-none" />
+
+            <div className="relative z-10 max-w-3xl mx-auto text-center space-y-5">
+              <span className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.22em] font-semibold text-primary-200 font-sans bg-white/10 px-4 py-1.5 rounded-full border border-white/15 backdrop-blur-xs">
+                <RiEyeLine className="size-3.5" />
+                Visi UwaisGen
+              </span>
+
+              <h2
+                id="vision-heading"
+                className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-4xl font-medium tracking-tight text-white leading-relaxed italic"
+              >
+                &ldquo;Menjadi brand aksesori berkelas dunia yang
+                memperkenalkan keindahan, filosofi, dan kekayaan budaya Bali
+                melalui karya autentik bernilai estetika tinggi, diproduksi
+                secara berkelanjutan, ramah lingkungan, serta memberikan dampak
+                positif bagi alam dan masyarakat.&rdquo;
+              </h2>
+
+              <div className="pt-4 flex flex-wrap items-center justify-center gap-3 text-xs text-primary-100 font-sans">
+                <span className="flex items-center gap-1 bg-white/10 px-3 py-1 rounded-full border border-white/10">
+                  <RiCheckLine className="size-3.5 text-primary-300" />
+                  Berkelas Dunia
+                </span>
+                <span className="flex items-center gap-1 bg-white/10 px-3 py-1 rounded-full border border-white/10">
+                  <RiCheckLine className="size-3.5 text-primary-300" />
+                  Kekayaan Budaya Bali
+                </span>
+                <span className="flex items-center gap-1 bg-white/10 px-3 py-1 rounded-full border border-white/10">
+                  <RiCheckLine className="size-3.5 text-primary-300" />
+                  Produksi Berkelanjutan
+                </span>
+                <span className="flex items-center gap-1 bg-white/10 px-3 py-1 rounded-full border border-white/10">
+                  <RiCheckLine className="size-3.5 text-primary-300" />
+                  Dampak Sosial Positif
+                </span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Misi Section */}
+        <section
+          aria-labelledby="missions-heading"
+          className="my-14 md:my-24 pt-6"
+        >
           <SectionHeading
-            eyebrow="Prinsip Kami"
-            title="Nilai-Nilai Utama Kami"
-            subtitle="Setiap karya UwaisGen dibentuk oleh prinsip autentisitas, keluhuran budaya, dan tanggung jawab terhadap alam."
+            eyebrow="Komitmen Nyata Kami"
+            title="Misi UwaisGen"
+            subtitle="Tujuh langkah nyata UwaisGen dalam mewujudkan karya berkualitas, melestarikan alam, dan memberdayakan masyarakat."
             align="center"
           />
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {brandStoryData.values.map((val, idx) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
+            {missionList.map((item, idx) => {
+              const isLast = idx === 6;
+              return (
+                <div
+                  key={item.num}
+                  className={`rounded-xl border border-border bg-card p-6 shadow-xs hover:border-primary/50 hover:shadow-sm transition-all duration-200 flex flex-col justify-between ${
+                    isLast
+                      ? "md:col-span-2 md:max-w-md md:mx-auto lg:max-w-none lg:col-start-2 lg:col-span-1 w-full"
+                      : ""
+                  }`}
+                >
+                  <div className="space-y-4">
+                    <div className="flex items-center justify-between">
+                      <div className="flex size-11 items-center justify-center rounded-xl bg-primary-50 border border-primary-100">
+                        {item.icon}
+                      </div>
+                      <span className="font-mono text-xs font-semibold text-primary bg-secondary px-2.5 py-1 rounded-md border border-border/60">
+                        {item.num}
+                      </span>
+                    </div>
+
+                    <div className="space-y-2">
+                      <h3 className="font-serif text-lg sm:text-xl font-medium text-foreground">
+                        {item.title}
+                      </h3>
+                      <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed font-sans">
+                        {item.description}
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="pt-4 mt-4 border-t border-border/50 flex items-center gap-1.5 text-[11px] text-primary font-medium font-sans">
+                    <RiShieldCheckLine className="size-3.5" />
+                    <span>Komitmen Resmi UwaisGen</span>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
+        {/* Bahan Baku Terbaik (Materials Feature) */}
+        <section
+          aria-labelledby="materials-heading"
+          className="my-14 md:my-24 py-12 px-6 sm:px-10 rounded-2xl bg-secondary/50 border border-border"
+        >
+          <SectionHeading
+            eyebrow="Bahan Baku Pilihan"
+            title="Kombinasi Material Terbaik"
+            subtitle="Setiap tas dan dompet UwaisGen memadukan tiga elemen material unggulan yang dipilih secara bertanggung jawab."
+            align="center"
+          />
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+            {keyMaterials.map((mat, idx) => (
               <div
                 key={idx}
-                className="rounded-xl border border-border bg-card p-6 text-center space-y-3 shadow-xs hover:border-primary/50 transition-colors"
+                className="bg-card rounded-xl p-6 border border-border shadow-xs hover:border-primary/40 transition-colors space-y-3"
               >
-                <div className="mx-auto flex size-12 items-center justify-center rounded-full bg-primary-50">
-                  {valueIcons[idx] ?? <RiSparklingLine className="size-6 text-primary" />}
-                </div>
+                <span className="inline-block text-[10px] uppercase tracking-wider text-primary font-semibold font-sans bg-primary-50 px-2.5 py-1 rounded-md border border-primary-200/50">
+                  {mat.badge}
+                </span>
                 <h3 className="font-serif text-xl font-medium text-foreground">
-                  {val.title}
+                  {mat.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
-                  {val.description}
+                <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed font-sans">
+                  {mat.description}
                 </p>
               </div>
             ))}
           </div>
         </section>
 
-        {/* Artisan Spotlights */}
-        <section className="my-16 md:my-24 py-12 px-6 sm:px-10 rounded-2xl bg-secondary/50 border border-border">
-          <SectionHeading
-            eyebrow="Tangan-Tangan Terampil"
-            title="Mengenal Pengrajin Bali Kami"
-            subtitle="Kami menghormati para ahli pembuat kulit dan penenun wanita yang dedikasinya selama puluhan tahun menghidupkan setiap karya."
-            align="center"
-          />
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 mt-8">
-            {brandStoryData.artisanSpotlight.map((artisan, idx) => (
-              <div
-                key={idx}
-                className="flex flex-col sm:flex-row items-center sm:items-start gap-6 bg-card rounded-xl p-6 border border-border shadow-xs"
-              >
-                <div className="relative aspect-square w-28 sm:w-32 shrink-0 overflow-hidden rounded-full sm:rounded-xl border border-border">
-                  <img
-                    src={artisan.image}
-                    alt={artisan.name}
-                    className="h-full w-full object-cover object-center"
-                    loading="lazy"
-                  />
-                </div>
-
-                <div className="space-y-2 text-center sm:text-left">
-                  <h3 className="font-serif text-xl font-medium text-foreground">
-                    {artisan.name}
-                  </h3>
-                  <span className="block text-xs uppercase tracking-wider text-primary font-semibold font-sans">
-                    {artisan.role}
-                  </span>
-                  <span className="block text-xs text-muted-foreground">
-                    {artisan.experience}
-                  </span>
-                  <p className="font-serif italic text-xs sm:text-sm text-foreground/90 pt-2 border-t border-border/60">
-                    &ldquo;{artisan.quote}&rdquo;
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
-
         {/* Bottom CTA Banner */}
-        <section className="my-16 text-center max-w-2xl mx-auto py-12 px-6 rounded-2xl bg-primary-900 text-primary-50 space-y-4">
-          <h2 className="font-serif text-3xl sm:text-4xl font-medium text-white">
-            Bawa Sentuhan Jiwa Bali Kemanapun Anda Melangkah
+        <section className="my-16 text-center max-w-3xl mx-auto py-12 px-6 sm:px-10 rounded-2xl bg-primary-900 text-primary-50 space-y-5 shadow-lg">
+          <span className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.2em] font-semibold text-primary-200 font-sans">
+            <RiSparklingLine className="size-3.5" />
+            KARYA DARI BALI UNTUK ANDA
+          </span>
+          <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-medium text-white leading-tight">
+            Bawa Sentuhan Jiwa Budaya Bali Kemanapun Anda Melangkah
           </h2>
-          <p className="text-sm text-primary-100 max-w-lg mx-auto">
-            Jelajahi koleksi tote bag tenun Endek buatan tangan, clutch pesta, dompet kulit sapi asli, dan pouch goni alami kami.
+          <p className="text-xs sm:text-sm md:text-base text-primary-100 max-w-xl mx-auto leading-relaxed">
+            Dukung pengrajin lokal dan miliki koleksi tas tenun Endek, clutch,
+            serta dompet kulit asli berkualitas tinggi buatan tangan hari ini.
           </p>
-          <div className="pt-2 flex justify-center">
-            <Button asChild size="lg" className="bg-white text-primary-900 hover:bg-primary-50">
-              <Link to="/products">Jelajahi Katalog Kami &rarr;</Link>
+          <div className="pt-3 flex flex-wrap justify-center gap-3">
+            <Button
+              asChild
+              size="lg"
+              className="bg-white text-primary-900 hover:bg-primary-50 font-medium"
+            >
+              <Link to="/products">
+                <span>Jelajahi Katalog Produk</span>
+                <RiArrowRightLine className="size-4 ml-1.5" />
+              </Link>
+            </Button>
+            <Button
+              asChild
+              variant="outline"
+              size="lg"
+              className="bg-transparent border-primary-300 text-white hover:bg-white/10"
+            >
+              <a
+                href={getGeneralInquiryWhatsAppUrl()}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <RiWhatsappLine className="size-4 mr-1.5 text-primary-200" />
+                <span>Konsultasi WhatsApp</span>
+              </a>
             </Button>
           </div>
         </section>
@@ -210,4 +450,3 @@ export default function AboutPage() {
     </div>
   );
 }
-
