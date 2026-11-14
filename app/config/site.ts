@@ -1,6 +1,14 @@
 export const siteConfig = {
   name: "UwaisGen",
   tagline: "Karya dari Bali. Dibuat dengan Warisan Budaya.",
+  contact: {
+    email: "hello@uwaisgen.com",
+    address:
+      "Jl. Raya Ubud No. 88, Ubud, Gianyar, Bali 80571, Indonesia",
+    googleMapsEmbedUrl:
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15783.990234375!2d115.25750000000001!3d-8.506900000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd23d739f22c9c3%3A0x54a38afd6bf5c935!2sUbud%2C%20Gianyar%20Regency%2C%20Bali!5e0!3m2!1sid!2sid!4v1700000000000",
+    googleMapsUrl: "https://maps.google.com/?q=Ubud+Bali+Indonesia",
+  },
   heroHeadline: "Dibuat dari Warisan Tradisi, Didesain untuk Masa Kini.",
   heroSubheadline:
     "Tas dan dompet handmade yang memadukan tenun Endek tradisional Bali, serat goni alami, dan kulit asli menjadi karya harian yang modern dan abadi.",
@@ -19,6 +27,7 @@ export const siteConfig = {
     { label: "Keahlian Kami", href: "/our-craft" },
     { label: "Testimoni", href: "/testimony" },
     { label: "Tentang Kami", href: "/about" },
+    { label: "Kontak", href: "/contact" },
   ],
   categories: [
     {

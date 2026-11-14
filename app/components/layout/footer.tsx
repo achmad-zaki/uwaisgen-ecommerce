@@ -97,6 +97,14 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  to="/contact"
+                  className="text-muted-foreground hover:text-primary transition-colors"
+                >
+                  Kontak & Lokasi
+                </Link>
+              </li>
+              <li>
+                <Link
                   to="/wishlist"
                   className="text-muted-foreground hover:text-primary transition-colors"
                 >

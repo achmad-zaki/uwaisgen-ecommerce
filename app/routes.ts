@@ -10,4 +10,5 @@ export default [
   route("our-craft", "routes/our-craft.tsx"),
   route("testimony", "routes/testimony.tsx"),
   route("gallery", "routes/gallery.tsx"),
+  route("contact", "routes/contact.tsx"),
 ] satisfies RouteConfig;
