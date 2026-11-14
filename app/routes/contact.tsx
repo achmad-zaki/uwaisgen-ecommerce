@@ -27,7 +27,7 @@ import { whatsappConfig } from "~/config/whatsapp";
 import { getGeneralInquiryWhatsAppUrl } from "~/lib/whatsapp";
 import type { Route } from "./+types/contact";
 
-export function meta({}: Route.MetaArgs) {
+export function meta({ }: Route.MetaArgs) {
   return [
     { title: `Kontak & Studio — ${siteConfig.name}` },
     {
@@ -144,10 +144,9 @@ export default function ContactPage() {
             {/* Column 1: Direct Communication Hub (5 Columns) */}
             <div className="lg:col-span-5 flex flex-col justify-between space-y-5">
               {/* Featured WhatsApp Business Card */}
-              <div className="rounded-2xl border-2 border-primary-500/25 bg-gradient-to-br from-primary-50/70 via-background to-secondary/30 p-6 shadow-sm space-y-5">
+              <div className="rounded-2xl border border-border bg-card p-6 space-y-5">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2">
-                    <span className="flex size-2 rounded-full bg-emerald-500 animate-pulse" />
                     <span className="text-[11px] font-semibold uppercase tracking-wider text-primary font-sans">
                       Saluran Utama · Respon Cepat
                     </span>
@@ -302,7 +301,7 @@ export default function ContactPage() {
 
             {/* Column 2: Studio Location & Google Maps (7 Columns) */}
             <div className="lg:col-span-7 flex flex-col">
-              <div className="rounded-2xl border border-border bg-card shadow-md overflow-hidden flex flex-col h-full">
+              <div className="rounded-2xl border border-border bg-card overflow-hidden flex flex-col h-full">
                 {/* Map Header Card */}
                 <div className="p-4 sm:p-5 border-b border-border bg-secondary/30 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <div className="space-y-1">
