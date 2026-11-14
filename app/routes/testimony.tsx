@@ -15,9 +15,9 @@ import {
   DialogTitle,
 } from "~/components/ui/dialog";
 import { siteConfig } from "~/config/site";
-import { galleryCategories, galleryItems } from "~/data/galleries";
+import { galleryItems } from "~/data/galleries";
 import { getGeneralInquiryWhatsAppUrl } from "~/lib/whatsapp";
-import type { GalleryCategory, GalleryItem } from "~/types/gallery";
+import type { GalleryItem } from "~/types/gallery";
 
 export function meta() {
   return [
@@ -31,36 +31,29 @@ export function meta() {
 }
 
 export default function TestimonyPage() {
-  const [selectedCategory, setSelectedCategory] = React.useState<GalleryCategory>("all");
   const [activeItem, setActiveItem] = React.useState<GalleryItem | null>(null);
 
-  // Filter items
-  const filteredItems = React.useMemo(() => {
-    if (selectedCategory === "all") return galleryItems;
-    return galleryItems.filter((item) => item.category === selectedCategory);
-  }, [selectedCategory]);
-
-  // Current active index inside filtered list for Prev/Next navigation in modal
+  // Current active index inside gallery list for Prev/Next navigation in modal
   const activeIndex = React.useMemo(() => {
     if (!activeItem) return -1;
-    return filteredItems.findIndex((item) => item.id === activeItem.id);
-  }, [activeItem, filteredItems]);
+    return galleryItems.findIndex((item) => item.id === activeItem.id);
+  }, [activeItem]);
 
   const handlePrev = React.useCallback(() => {
     if (activeIndex > 0) {
-      setActiveItem(filteredItems[activeIndex - 1]);
+      setActiveItem(galleryItems[activeIndex - 1]);
     } else {
-      setActiveItem(filteredItems[filteredItems.length - 1]);
+      setActiveItem(galleryItems[galleryItems.length - 1]);
     }
-  }, [activeIndex, filteredItems]);
+  }, [activeIndex]);
 
   const handleNext = React.useCallback(() => {
-    if (activeIndex < filteredItems.length - 1) {
-      setActiveItem(filteredItems[activeIndex + 1]);
+    if (activeIndex < galleryItems.length - 1) {
+      setActiveItem(galleryItems[activeIndex + 1]);
     } else {
-      setActiveItem(filteredItems[0]);
+      setActiveItem(galleryItems[0]);
     }
-  }, [activeIndex, filteredItems]);
+  }, [activeIndex]);
 
   // Keyboard navigation for lightbox
   React.useEffect(() => {
@@ -107,45 +100,10 @@ export default function TestimonyPage() {
           </p>
         </header>
 
-        {/* Category Filter Tabs */}
-        <section aria-label="Filter Foto Dokumentasi" className="mb-8">
-          <div className="flex flex-wrap items-center justify-center gap-2 border-b border-border pb-5">
-            {galleryCategories.map((cat) => {
-              const isActive = selectedCategory === cat.id;
-              const count =
-                cat.id === "all"
-                  ? galleryItems.length
-                  : galleryItems.filter((i) => i.category === cat.id).length;
-
-              return (
-                <button
-                  key={cat.id}
-                  type="button"
-                  onClick={() => setSelectedCategory(cat.id)}
-                  className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors ${isActive
-                    ? "bg-primary text-primary-foreground shadow-xs"
-                    : "bg-secondary/70 text-foreground/80 hover:bg-secondary hover:text-foreground border border-border/60"
-                    }`}
-                >
-                  <span>{cat.label}</span>
-                  <span
-                    className={`inline-flex items-center justify-center size-5 rounded-full text-[10px] font-semibold ${isActive
-                      ? "bg-white/20 text-white"
-                      : "bg-background text-muted-foreground border border-border"
-                      }`}
-                  >
-                    {count}
-                  </span>
-                </button>
-              );
-            })}
-          </div>
-        </section>
-
         {/* Gallery Grid (Images Only, No Hover Scale) */}
         <section aria-label="Daftar Foto Dokumentasi" className="my-8">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-            {filteredItems.map((item) => (
+            {galleryItems.map((item) => (
               <div
                 key={item.id}
                 onClick={() => setActiveItem(item)}
@@ -256,7 +214,7 @@ export default function TestimonyPage() {
                 </div>
 
                 <div className="mt-3 flex items-center justify-between w-full px-2 text-xs text-muted-foreground font-mono">
-                  <span>{activeIndex + 1} / {filteredItems.length}</span>
+                  <span>{activeIndex + 1} / {galleryItems.length}</span>
                   <Button asChild variant="ghost" size="sm" className="h-8 gap-1.5 text-xs text-foreground hover:text-primary">
                     <a
                       href={getGeneralInquiryWhatsAppUrl()}
