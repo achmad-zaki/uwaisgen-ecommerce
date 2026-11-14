@@ -19,7 +19,7 @@ export function GalleryPreviewSection() {
           </div>
 
           <Button asChild variant="outline" size="sm" className="gap-1.5">
-            <Link to="/gallery">
+            <Link to="/testimony">
               <span>Lihat Semua</span>
               <RiArrowRightLine className="size-4" />
             </Link>
@@ -31,7 +31,7 @@ export function GalleryPreviewSection() {
           {previewItems.map((item) => (
             <Link
               key={item.id}
-              to="/gallery"
+              to="/testimony"
               className="overflow-hidden rounded-2xl border border-border bg-card shadow-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               aria-label={item.alt}
             >
@@ -50,8 +50,8 @@ export function GalleryPreviewSection() {
         {/* CTA Buttons */}
         <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
           <Button asChild size="lg" className="gap-2">
-            <Link to="/gallery">
-              <span>Buka Galeri Selengkapnya</span>
+            <Link to="/testimony">
+              <span>Lihat Dokumentasi & Testimoni</span>
               <RiArrowRightLine className="size-4" />
             </Link>
           </Button>

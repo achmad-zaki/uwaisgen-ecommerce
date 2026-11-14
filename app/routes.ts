@@ -8,5 +8,6 @@ export default [
   route("wishlist", "routes/wishlist.tsx"),
   route("about", "routes/about.tsx"),
   route("our-craft", "routes/our-craft.tsx"),
+  route("testimony", "routes/testimony.tsx"),
   route("gallery", "routes/gallery.tsx"),
 ] satisfies RouteConfig;

@@ -17,7 +17,7 @@ export const siteConfig = {
     { label: "Beranda", href: "/" },
     { label: "Koleksi", href: "/products" },
     { label: "Keahlian Kami", href: "/our-craft" },
-    { label: "Galeri", href: "/gallery" },
+    { label: "Testimoni", href: "/testimony" },
     { label: "Tentang Kami", href: "/about" },
   ],
   categories: [

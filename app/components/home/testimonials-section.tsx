@@ -1,48 +1,17 @@
-import { RiDoubleQuotesL, RiStarFill, RiVerifiedBadgeFill } from "@remixicon/react";
-import client1Img from "~/assets/client-1.webp";
-import client2Img from "~/assets/client-2.webp";
-import client3Img from "~/assets/client-3.webp";
+import {
+  RiArrowRightLine,
+  RiDoubleQuotesL,
+  RiSparklingLine,
+  RiStarFill,
+  RiVerifiedBadgeFill,
+  RiWhatsappLine,
+} from "@remixicon/react";
+import { Link } from "react-router";
 import { SectionHeading } from "~/components/common/section-heading";
 import { PageContainer } from "~/components/layout/page-container";
-
-interface TestimonialItem {
-  id: string;
-  name: string;
-  role: string;
-  quote: string;
-  image: string;
-  rating: number;
-}
-
-const testimonials: TestimonialItem[] = [
-  {
-    id: "client-1",
-    name: "Jenny Kartika",
-    role: "Business Owner",
-    quote:
-      "Produknya terbukti berkualitas, aku pake produknya udah 6 tahun masih awet",
-    image: client3Img,
-    rating: 5,
-  },
-  {
-    id: "client-2",
-    name: "Barbara Smith",
-    role: "Designer",
-    quote:
-      "Beautiful product with good quality. I love the ethnic style like Uwais and the other local brand from Bali",
-    image: client1Img,
-    rating: 5,
-  },
-  {
-    id: "client-3",
-    name: "Anak Agung Widnyana",
-    role: "Pengusaha Hotel",
-    quote:
-      "Kerajinan tas sangat cantik dengan kombinasi kain endek khas Bali. Cocok untuk yang mau tampil modis",
-    image: client2Img,
-    rating: 5,
-  },
-];
+import { Button } from "~/components/ui/button";
+import { testimonialsData } from "~/data/testimonials";
+import { getGeneralInquiryWhatsAppUrl } from "~/lib/whatsapp";
 
 export function TestimonialsSection() {
   return (
@@ -59,7 +28,7 @@ export function TestimonialsSection() {
         />
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-          {testimonials.map((item) => (
+          {testimonialsData.map((item) => (
             <div
               key={item.id}
               className="relative flex flex-col justify-between rounded-2xl border border-border/80 bg-card p-6 sm:p-8 shadow-xs hover:shadow-md hover:border-primary/30 transition-all duration-300"
@@ -115,6 +84,48 @@ export function TestimonialsSection() {
               </div>
             </div>
           ))}
+        </div>
+
+        {/* Bottom CTA Banner */}
+        <div className="mt-16 text-center max-w-3xl mx-auto py-12 px-6 sm:px-10 rounded-2xl bg-primary-900 text-primary-50 space-y-5 shadow-lg">
+          <span className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.2em] font-semibold text-primary-200 font-sans">
+            <RiSparklingLine className="size-3.5" />
+            KARYA DARI BALI UNTUK ANDA
+          </span>
+          <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-medium text-white leading-tight">
+            Bawa Sentuhan Jiwa Budaya Bali Kemanapun Anda Melangkah
+          </h2>
+          <p className="text-xs sm:text-sm md:text-base text-primary-100 max-w-xl mx-auto leading-relaxed">
+            Dukung pengrajin lokal dan miliki koleksi tas tenun Endek, clutch,
+            serta dompet kulit asli berkualitas tinggi buatan tangan hari ini.
+          </p>
+          <div className="pt-3 flex flex-wrap justify-center gap-3">
+            <Button
+              asChild
+              size="lg"
+              className="bg-white text-primary-900 hover:bg-primary-50 font-medium"
+            >
+              <Link to="/products">
+                <span>Jelajahi Katalog Produk</span>
+                <RiArrowRightLine className="size-4 ml-1.5" />
+              </Link>
+            </Button>
+            <Button
+              asChild
+              variant="outline"
+              size="lg"
+              className="bg-transparent border-primary-300 text-white hover:bg-white/10"
+            >
+              <a
+                href={getGeneralInquiryWhatsAppUrl()}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <RiWhatsappLine className="size-4 mr-1.5 text-primary-200" />
+                <span>Konsultasi WhatsApp</span>
+              </a>
+            </Button>
+          </div>
         </div>
       </PageContainer>
     </section>

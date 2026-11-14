@@ -9,9 +9,9 @@ import pelangganBelanjaImg from "~/assets/galleries/pelanggan-belanja-koleksi-uw
 
 export const galleryCategories: GalleryCategoryTab[] = [
   { id: "all", label: "Semua" },
-  { id: "pameran", label: "Pameran" },
-  { id: "galeri", label: "Galeri" },
   { id: "testimoni", label: "Testimoni" },
+  { id: "pameran", label: "Pameran" },
+  { id: "galeri", label: "Galeri & Workshop" },
 ];
 
 export const galleryItems: GalleryItem[] = [
