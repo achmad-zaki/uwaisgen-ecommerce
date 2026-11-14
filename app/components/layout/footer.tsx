@@ -73,14 +73,6 @@ export function Footer() {
             <ul className="space-y-2.5 text-sm">
               <li>
                 <Link
-                  to="/our-craft"
-                  className="text-muted-foreground hover:text-primary transition-colors"
-                >
-                  Keahlian & Material Kami
-                </Link>
-              </li>
-              <li>
-                <Link
                   to="/testimony"
                   className="text-muted-foreground hover:text-primary transition-colors"
                 >

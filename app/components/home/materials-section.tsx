@@ -1,5 +1,4 @@
-import { Link } from "react-router";
-import { RiArrowRightLine, RiCheckLine } from "@remixicon/react";
+import { RiCheckLine } from "@remixicon/react";
 import { PageContainer } from "~/components/layout/page-container";
 import { SectionHeading } from "~/components/common/section-heading";
 import { materialsData } from "~/data/materials";
@@ -59,16 +58,6 @@ export function MaterialsSection() {
               </div>
             </div>
           ))}
-        </div>
-
-        <div className="mt-12 text-center">
-          <Link
-            to="/our-craft"
-            className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:text-primary-600 transition-colors"
-          >
-            <span>Pelajari Lebih Lanjut Tentang Proses & Warisan Kami</span>
-            <RiArrowRightLine className="size-4" />
-          </Link>
         </div>
       </PageContainer>
     </section>
