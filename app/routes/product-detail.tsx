@@ -263,7 +263,7 @@ export default function ProductDetailPage() {
               </Link>
             </div>
 
-            <ProductGrid products={relatedProducts} />
+            <ProductGrid products={relatedProducts} columns={4} />
           </section>
         )}
       </PageContainer>
