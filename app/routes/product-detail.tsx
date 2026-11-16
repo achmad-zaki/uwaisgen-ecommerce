@@ -11,7 +11,6 @@ import {
   RiSparklingLine,
 } from "@remixicon/react";
 import { getProductBySlug, getRelatedProducts, productsData } from "~/data/products";
-import type { ProductColor } from "~/types/product";
 import { PageContainer } from "~/components/layout/page-container";
 import { ProductGallery } from "~/components/product/product-gallery";
 import { ProductPrice } from "~/components/product/product-price";
@@ -21,12 +20,6 @@ import { QuantitySelector } from "~/components/common/quantity-selector";
 import { WishlistButton } from "~/components/common/wishlist-button";
 import { StickyMobileCTA } from "~/components/product/sticky-mobile-cta";
 import { Button } from "~/components/ui/button";
-import {
-  Accordion,
-  AccordionItem,
-  AccordionTrigger,
-  AccordionContent,
-} from "~/components/ui/accordion";
 import { useCartStore } from "~/stores/cart-store";
 import { getProductOrderWhatsAppUrl } from "~/lib/whatsapp";
 import { siteConfig } from "~/config/site";
@@ -55,17 +48,13 @@ export default function ProductDetailPage() {
   const product = slug ? getProductBySlug(slug) : undefined;
 
   const [quantity, setQuantity] = React.useState(1);
-  const [selectedColor, setSelectedColor] = React.useState<ProductColor | undefined>(
-    product?.colors[0]
-  );
   const [addedToast, setAddedToast] = React.useState(false);
 
   const addItemToCart = useCartStore((s) => s.addItem);
 
-  // Reset selected color and quantity when navigating between products
+  // Reset quantity when navigating between products
   React.useEffect(() => {
     if (product) {
-      setSelectedColor(product.colors[0]);
       setQuantity(1);
       setAddedToast(false);
     }
@@ -93,7 +82,7 @@ export default function ProductDetailPage() {
   }
 
   const handleAddToCart = () => {
-    addItemToCart(product, quantity, selectedColor);
+    addItemToCart(product, quantity);
     setAddedToast(true);
     setTimeout(() => {
       setAddedToast(false);
@@ -105,7 +94,6 @@ export default function ProductDetailPage() {
   const whatsAppUrl = getProductOrderWhatsAppUrl({
     product,
     quantity,
-    selectedColor,
     productUrl: productPageUrl,
   });
 
@@ -166,98 +154,46 @@ export default function ProductDetailPage() {
                 />
               </div>
 
-              <p className="mt-4 text-sm sm:text-base text-muted-foreground leading-relaxed">
-                {product.shortDescription}
-              </p>
+              {/* Product Description */}
+              <div className="mt-5 pt-5 border-t border-border/70 whitespace-pre-line text-sm sm:text-base text-foreground/90 leading-relaxed font-sans">
+                {product.description}
+              </div>
             </div>
-
-            {/* Material & Specs Quick Info */}
-            <div className="rounded-lg border border-border bg-secondary/30 p-4 space-y-2 text-xs sm:text-sm">
-              <div className="flex items-center justify-between">
-                <span className="text-muted-foreground">Material:</span>
-                <span className="font-medium text-foreground">
-                  {product.materialNames.join(" · ")}
-                </span>
-              </div>
-              <div className="flex items-center justify-between">
-                <span className="text-muted-foreground">Dimensi:</span>
-                <span className="font-medium text-foreground">{product.dimensions}</span>
-              </div>
-              {product.sku && (
-                <div className="flex items-center justify-between">
-                  <span className="text-muted-foreground">SKU:</span>
-                  <span className="font-mono text-xs text-muted-foreground">{product.sku}</span>
-                </div>
-              )}
-            </div>
-
-            {/* Color / Variant Selector */}
-            {product.colors.length > 0 && (
-              <div className="space-y-2 pt-2">
-                <div className="flex items-center justify-between text-xs sm:text-sm">
-                  <span className="font-medium text-foreground">Warna / Varian:</span>
-                  <span className="text-muted-foreground">{selectedColor?.name}</span>
-                </div>
-                <div className="flex flex-wrap gap-2.5">
-                  {product.colors.map((color) => {
-                    const isSelected = selectedColor?.name === color.name;
-                    return (
-                      <button
-                        key={color.name}
-                        type="button"
-                        onClick={() => setSelectedColor(color)}
-                        className={`flex items-center gap-2 px-3.5 py-2 rounded-md border text-xs font-medium transition-all min-h-[44px] ${
-                          isSelected
-                            ? "border-primary bg-primary-50 text-primary-900 ring-1 ring-primary shadow-xs font-semibold"
-                            : "border-border bg-card text-foreground/80 hover:border-foreground/30"
-                        }`}
-                      >
-                        <span
-                          className="size-3.5 rounded-full border border-black/20 shrink-0"
-                          style={{ backgroundColor: color.hex }}
-                        />
-                        <span>{color.name}</span>
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
-            )}
 
             {/* Quantity Selector & Main Actions */}
-            <div className="space-y-3 pt-2">
-              <div className="flex items-center gap-4">
-                <div className="flex flex-col">
-                  <label className="text-xs font-medium text-muted-foreground mb-1">
-                    Jumlah:
+            <div className="space-y-3 pt-4 border-t border-border/70">
+              <div className="flex flex-col sm:flex-row sm:items-end gap-3">
+                {/* Section Jumlah */}
+                <div className="flex items-center justify-between sm:flex-col sm:items-start gap-1.5 shrink-0">
+                  <label className="text-xs font-semibold uppercase tracking-wider text-muted-foreground font-sans">
+                    Jumlah
                   </label>
                   <QuantitySelector
                     quantity={quantity}
                     onQuantityChange={setQuantity}
                     min={1}
                     max={10}
+                    size="lg"
                   />
                 </div>
 
-                <div className="flex-1 flex items-end">
-                  {/* Add to Bag Button */}
+                {/* Buttons: Tambah ke Keranjang & Like */}
+                <div className="flex items-center gap-2.5 flex-1 w-full">
                   <Button
                     onClick={handleAddToCart}
                     size="lg"
                     disabled={!product.isAvailable}
-                    className="w-full gap-2 shadow-xs"
+                    className="flex-1 h-12 gap-2 shadow-xs font-medium text-sm sm:text-base rounded-lg"
                   >
-                    <RiShoppingBag3Line className="size-5" />
-                    <span>{product.isAvailable ? "Tambah ke Keranjang" : "Habis"}</span>
+                    <RiShoppingBag3Line className="size-5 shrink-0" />
+                    <span>{product.isAvailable ? "Tambah ke Keranjang" : "Stok Habis"}</span>
                   </Button>
-                </div>
 
-                {/* Wishlist Button */}
-                <div className="flex items-end">
                   <WishlistButton
                     product={product}
                     size="lg"
-                    className="border border-border shadow-xs"
+                    variant="button"
+                    className="size-12 shrink-0 rounded-lg shadow-xs"
                   />
                 </div>
               </div>
@@ -268,10 +204,10 @@ export default function ProductDetailPage() {
                   asChild
                   variant="outline"
                   size="lg"
-                  className="w-full gap-2 border-primary/40 text-primary hover:bg-primary-50 hover:text-primary-700 shadow-xs"
+                  className="w-full h-12 gap-2 border-primary/40 text-primary hover:bg-primary-50 hover:text-primary-700 shadow-xs font-medium rounded-lg"
                 >
                   <a href={whatsAppUrl} target="_blank" rel="noopener noreferrer">
-                    <RiWhatsappLine className="size-5" />
+                    <RiWhatsappLine className="size-5 shrink-0" />
                     <span>Pesan Langsung via WhatsApp</span>
                   </a>
                 </Button>
@@ -279,14 +215,14 @@ export default function ProductDetailPage() {
 
               {/* Added to Bag Toast Notification */}
               {addedToast && (
-                <div className="flex items-center justify-between rounded-lg bg-primary-50 border border-primary-200 p-3 text-xs text-primary-900 animate-in fade-in slide-in-from-top-1 duration-200">
-                  <div className="flex items-center gap-2">
+                <div className="flex items-center justify-between rounded-lg bg-primary-50 border border-primary-200 p-3.5 text-xs text-primary-900 animate-in fade-in slide-in-from-top-1 duration-200 shadow-xs">
+                  <div className="flex items-center gap-2.5">
                     <RiCheckLine className="size-4 text-primary shrink-0" />
                     <span>
                       <strong>{product.name}</strong> ({quantity} pcs) berhasil ditambahkan ke keranjang belanja!
                     </span>
                   </div>
-                  <Link to="/cart" className="font-semibold text-primary underline ml-2 shrink-0">
+                  <Link to="/cart" className="font-semibold text-primary underline ml-2 shrink-0 hover:text-primary-800">
                     Lihat Keranjang &rarr;
                   </Link>
                 </div>
@@ -303,55 +239,6 @@ export default function ProductDetailPage() {
                 <RiTruckLine className="size-4 text-primary shrink-0" />
                 <span>Pengiriman Aman Langsung dari Bali</span>
               </div>
-            </div>
-
-            {/* Detailed Accordion Sections */}
-            <div className="pt-4">
-              <Accordion type="single" collapsible defaultValue="description">
-                {/* Description */}
-                <AccordionItem value="description">
-                  <AccordionTrigger>Deskripsi Produk</AccordionTrigger>
-                  <AccordionContent>
-                    <p>{product.description}</p>
-                  </AccordionContent>
-                </AccordionItem>
-
-                {/* Materials & Craftsmanship */}
-                <AccordionItem value="craftsmanship">
-                  <AccordionTrigger>Material & Keahlian Tangan</AccordionTrigger>
-                  <AccordionContent>
-                    <div className="space-y-3">
-                      <p>{product.materialDescription}</p>
-                      <p className="border-t border-border/50 pt-2 text-xs italic">
-                        {product.craftsmanshipDetails}
-                      </p>
-                    </div>
-                  </AccordionContent>
-                </AccordionItem>
-
-                {/* Care Instructions */}
-                <AccordionItem value="care">
-                  <AccordionTrigger>Perawatan & Pemeliharaan</AccordionTrigger>
-                  <AccordionContent>
-                    <ul className="list-disc pl-5 space-y-1.5">
-                      {product.careInstructions.map((inst, idx) => (
-                        <li key={idx}>{inst}</li>
-                      ))}
-                    </ul>
-                  </AccordionContent>
-                </AccordionItem>
-
-                {/* Shipping & Orders */}
-                <AccordionItem value="shipping">
-                  <AccordionTrigger>Informasi Pengiriman & Pemesanan</AccordionTrigger>
-                  <AccordionContent>
-                    <p>{product.shippingInfo}</p>
-                    <p className="mt-2 text-xs text-muted-foreground">
-                      Seluruh pemesanan dikonfirmasi melalui WhatsApp untuk memastikan konsultasi personal, pesanan khusus, dan perhitungan ongkos kirim yang akurat ke alamat Anda.
-                    </p>
-                  </AccordionContent>
-                </AccordionItem>
-              </Accordion>
             </div>
           </div>
         </div>

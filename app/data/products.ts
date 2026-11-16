@@ -4,6 +4,8 @@ import jameelaBagImg from "~/assets/tas-selempang-bahu-wanita/jameela-bag-tas-wa
 import basmaBagImg from "~/assets/tas-selempang-bahu-wanita/basma-bag-tas-wanita-endek-bali.webp";
 import benazirBagImg from "~/assets/tas-selempang-bahu-wanita/benazir-bag-tas-wanita-endek-bali.webp";
 import lanyardEndek2SisiImg from "~/assets/aksesoris-fashion/lanyard-endek-2-sisi-handmade-etnik-bali.webp";
+import lanyardEndekDisplayMagentaImg from "~/assets/aksesoris-fashion/lanyard-endek-2-sisi-display-magenta.webp";
+import lanyardEndekDetailBiruImg from "~/assets/aksesoris-fashion/lanyard-endek-2-sisi-detail-biru.webp";
 import lanyardNametagSimcardImg from "~/assets/aksesoris-fashion/lanyard-tenun-endek-nametag-simcard.webp";
 import souvenirLanyardEndekImg from "~/assets/aksesoris-fashion/souvenir-etnik-bali-lanyard-tenun-endek.webp";
 
@@ -16,31 +18,29 @@ export const productsData: Product[] = [
     compareAtPrice: 165000,
     category: "accessories",
     categoryName: "Aksesoris Fashion",
-    materials: ["endek", "leather"],
-    materialNames: ["Tenun Endek Bali", "Kulit Sapi Asli"],
+    materials: ["endek"],
+    materialNames: ["Kain Tenun Endek Khas Bali", "Tali Kulit Sintetis Kuat"],
     materialDescription:
-      "Holder ID card 2 sisi berbahan tenun ikat Endek Bali asli dipadukan tali lanyard leher dari kulit sapi asli warna havana tan yang lembut dan tahan lama.",
-    dimensions: "8 x 12 cm (Tali: 45 cm)",
-    colors: [
-      { name: "Magenta & Havana", hex: "#8E24AA" },
-      { name: "Teal Heritage", hex: "#1D6F6E" },
-    ],
+      "Terbuat dari kain tenun endek khas Bali dengan tali gantung menggunakan bahan kulit sintetis yang kuat.",
+    dimensions: "7 x 12 cm",
+    colors: [],
     images: [
       lanyardEndek2SisiImg,
-      "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80",
+      lanyardEndekDisplayMagentaImg,
+      lanyardEndekDetailBiruImg,
     ],
     shortDescription:
-      "Lanyard ID card holder 2 sisi berbahan tenun ikat Endek Bali asli dengan tali leher kulit sapi asli samak nabati.",
-    description:
-      "Lanyard Endek 2 Sisi Handmade Etnik Bali memadukan kebutuhan profesional harian dengan sentuhan warisan budaya. Dilengkapi 2 slot (sisi depan dengan mika transparan untuk kartu identitas kantor / e-money, sisi belakang untuk kartu akses atau kartu nama). Tali kulit sapi aslinya nyaman di leher dan dilengkapi pengait logam putar antik yang kuat.",
+      "Lanyard ID card 2 sisi bolak-balik dari kain tenun endek khas Bali dengan tali gantung kulit sintetis kuat. Tampilan simple dan fashionable untuk ke kantor, kuliah, ataupun kegiatan organisasi.",
+    description: `❗HARAP BACA SEBELUM ORDER❗\n\nUntuk pemesanan diatas jam 1 WITA maka akan dikirimkan dihari berikutnya.\n\nBahan: Terbuat dari kain tenun endek khas Bali\n\nMemiliki 2 space ruang bolak balik untuk menyimpan kartu tanda pengenal\n\nTali gantung menggunakan bahan kulit sintetis yang kuat.\n\nUkuran: 7×12 cm\n\nTampilan simple dan fashionable\n\nCocok digunakan untuk ke kantor, kuliah, atapun kegiatan organisasi lainnya\n\nCara perawatan : Disikat dengan sikat sepatu untuk menghilangkan debu yang menempel`,
     craftsmanshipDetails:
-      "Kain tenun Endek Bali dipotong presisi dan dijahit rapi dengan bingkai mika berkualitas tinggi serta tali kulit samak nabati yang tidak membuat leher lecet.",
+      "Memiliki 2 space ruang bolak balik untuk menyimpan kartu tanda pengenal dengan jahitan tepi rapi dan mika bening presisi khas pengrajin Bali.",
     careInstructions: [
-      "Lap perlahan bagian mika dan tenun dengan kain microfiber bersih.",
-      "Hindari merendam tali kulit ke dalam air.",
+      "Disikat dengan sikat sepatu untuk menghilangkan debu yang menempel.",
+      "Hindari mencuci dengan merendam ke dalam air.",
+      "Simpan di tempat yang kering dan bersih saat tidak digunakan.",
     ],
     shippingInfo:
-      "Dikirim langsung dari Denpasar, Bali. Termasuk kemasan pelindung eksklusif.",
+      "❗ HARAP BACA SEBELUM ORDER ❗ Untuk pemesanan diatas jam 1 WITA maka akan dikirimkan dihari berikutnya.",
     badge: "bestseller",
     isAvailable: true,
     featured: true,

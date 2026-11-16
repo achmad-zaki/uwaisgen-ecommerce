@@ -8,12 +8,14 @@ import { cn } from "~/lib/utils";
 interface WishlistButtonProps {
   product: Product;
   size?: "sm" | "default" | "lg";
+  variant?: "floating" | "button";
   className?: string;
 }
 
 export function WishlistButton({
   product,
   size = "default",
+  variant = "floating",
   className,
 }: WishlistButtonProps) {
   const toggleItem = useWishlistStore((s) => s.toggleItem);
@@ -38,28 +40,41 @@ export function WishlistButton({
   const iconSizes = {
     sm: "size-4",
     default: "size-5",
-    lg: "size-6",
+    lg: "size-5.5",
+  };
+
+  const baseVariantClasses = {
+    floating:
+      "rounded-full bg-white/90 backdrop-blur-xs text-foreground hover:scale-105 hover:bg-white shadow-xs",
+    button: cn(
+      "rounded-lg border bg-card text-foreground transition-all duration-200 shadow-2xs",
+      isInWishlist
+        ? "border-rose-200 bg-rose-50/60 text-rose-600 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-400"
+        : "border-border hover:bg-muted hover:text-foreground active:bg-muted/80"
+    ),
   };
 
   return (
     <button
       type="button"
       onClick={handleClick}
+      title={isInWishlist ? "Hapus dari Wishlist" : "Tambah ke Wishlist"}
       aria-label={
         isInWishlist
           ? `Hapus ${product.name} dari wishlist`
           : `Tambahkan ${product.name} ke wishlist`
       }
       className={cn(
-        "inline-flex items-center justify-center rounded-full bg-white/90 backdrop-blur-xs text-foreground transition-all duration-200 hover:scale-105 hover:bg-white shadow-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring active:scale-95",
+        "inline-flex items-center justify-center transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring active:scale-95 shrink-0",
         sizeClasses[size],
+        baseVariantClasses[variant],
         className
       )}
     >
       {isInWishlist ? (
-        <RiHeartFill className={cn(iconSizes[size], "text-primary animate-in zoom-in-75 duration-200")} />
+        <RiHeartFill className={cn(iconSizes[size], "text-red-500 animate-in zoom-in-75 duration-200")} />
       ) : (
-        <RiHeartLine className={cn(iconSizes[size], "text-foreground/80 hover:text-primary transition-colors")} />
+        <RiHeartLine className={cn(iconSizes[size], "text-foreground/70 hover:text-red-500 transition-colors")} />
       )}
     </button>
   );
