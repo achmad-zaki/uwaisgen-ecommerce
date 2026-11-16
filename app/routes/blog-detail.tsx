@@ -339,7 +339,7 @@ export default function BlogDetailPage() {
               {post.reasons.map((reason) => (
                 <div
                   key={reason.number}
-                  className="p-6 rounded-xl border border-border bg-card flex flex-col justify-between shadow-2xs hover:border-primary-300 transition-colors"
+                  className="p-6 rounded-xl border border-border bg-card flex flex-col justify-between shadow-2xs"
                 >
                   <div>
                     <div className="flex items-center justify-between mb-4">
@@ -398,45 +398,6 @@ export default function BlogDetailPage() {
               </blockquote>
             )}
           </section>
-
-          {/* UwaisGen Heritage Touchpoint */}
-          <section
-            aria-labelledby="craft-connection-heading"
-            className="rounded-xl border border-border bg-card p-6 sm:p-8 shadow-xs"
-          >
-            <div className="flex flex-col sm:flex-row items-center gap-6">
-              <div className="flex-1 space-y-3">
-                <span className="text-xs font-semibold tracking-[0.2em] uppercase text-primary block">
-                  Harmoni Nilai Budaya
-                </span>
-                <h3
-                  id="craft-connection-heading"
-                  className="font-serif text-xl sm:text-2xl font-medium text-foreground"
-                >
-                  Membawa Kehangatan Bali ke Keseharian Anda
-                </h3>
-                <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
-                  Filosofi yang sama yang menjiwai arsitektur resort tradisional Bali hadir dalam setiap jahitan tas dan dompet UwaisGen. Ditenun dari serat alami, kain tenun Endek Bali, dan kulit asli oleh tangan-tangan terampil pengrajin lokal kami.
-                </p>
-                <div className="pt-2">
-                  <Button asChild size="sm">
-                    <Link to="/products">
-                      <span>Jelajahi Koleksi UwaisGen</span>
-                      <RiArrowRightLine className="size-3.5" />
-                    </Link>
-                  </Button>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          {/* Single Footer Line for Licensing Credits */}
-          <footer className="pt-6 border-t border-border text-[11px] text-muted-foreground/80 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-            <p>
-              Dokumentasi fotografi arsitektur dan suasana resort berlisensi editorial Unsplash (Four Seasons Sayan, Amandari, Alila Uluwatu, The Legian, Bambu Indah).
-            </p>
-            <p className="shrink-0">UwaisGen Bali © 2024</p>
-          </footer>
         </div>
 
         {/* Related Articles Section */}
