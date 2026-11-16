@@ -3,6 +3,7 @@ import { RiArrowRightLine, RiWhatsappLine, RiSparklingLine } from "@remixicon/re
 import { Button } from "~/components/ui/button";
 import { PageContainer } from "~/components/layout/page-container";
 import { getGeneralInquiryWhatsAppUrl } from "~/lib/whatsapp";
+import heroImg from "~/assets/tas-selempang-bahu-wanita/hamira-bag-tas-wanita-etnik-bali.webp";
 
 export function HeroSection() {
   return (
@@ -69,8 +70,8 @@ export function HeroSection() {
               {/* Primary 4:5 Hero Image */}
               <div className="aspect-[4/5] w-full overflow-hidden rounded-2xl border border-border shadow-lg bg-secondary/80">
                 <img
-                  src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=1200&q=85"
-                  alt="Dewi Endek dan Leather Tote buatan tangan di Bali"
+                  src={heroImg}
+                  alt="Koleksi Tas dan Kerajinan Tenun Ikat Bali UwaisGen"
                   className="h-full w-full object-cover object-center"
                   loading="eager"
                 />

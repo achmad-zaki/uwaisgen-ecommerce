@@ -1,9 +1,6 @@
 export type ProductCategory =
   | "shoulder-bags"
-  | "handbags"
-  | "clutches"
   | "wallets"
-  | "pouches"
   | "accessories";
 
 export type ProductMaterial = "endek" | "goni" | "leather";

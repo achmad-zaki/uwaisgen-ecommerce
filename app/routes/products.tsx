@@ -17,7 +17,7 @@ export function meta({ }: Route.MetaArgs) {
     {
       name: "description",
       content:
-        "Jelajahi koleksi lengkap aksesoris fashion, tas selempang & bahu wanita, tas jinjing, clutch, dompet, dan pouch buatan tangan dari tenun ikat Endek Bali, serat goni alami, dan kulit sapi asli.",
+        "Jelajahi koleksi lengkap tas selempang & bahu wanita, aksesoris lanyard, dan dompet buatan tangan dari tenun ikat Endek Bali, serat goni alami, dan kulit asli.",
     },
   ];
 }
@@ -27,12 +27,10 @@ export default function ProductsPage() {
 
   // Read URL search params
   const initialCategory = searchParams.get("category") ?? "all";
-  const initialMaterial = searchParams.get("material") ?? "all";
   const initialSort = (searchParams.get("sort") as SortOption) ?? "featured";
   const initialSearch = searchParams.get("search") ?? "";
 
   const [selectedCategory, setSelectedCategory] = React.useState<string>(initialCategory);
-  const [selectedMaterial, setSelectedMaterial] = React.useState<string>(initialMaterial);
   const [selectedSort, setSelectedSort] = React.useState<SortOption>(initialSort);
   const [searchQuery, setSearchQuery] = React.useState<string>(initialSearch);
   const [filterSheetOpen, setFilterSheetOpen] = React.useState(false);
@@ -40,16 +38,14 @@ export default function ProductsPage() {
   // Sync state if URL search params change externally
   React.useEffect(() => {
     setSelectedCategory(searchParams.get("category") ?? "all");
-    setSelectedMaterial(searchParams.get("material") ?? "all");
     setSelectedSort((searchParams.get("sort") as SortOption) ?? "featured");
     setSearchQuery(searchParams.get("search") ?? "");
   }, [searchParams]);
 
   // Update URL search params cleanly
-  const updateUrlParams = (cat: string, mat: string, sort: SortOption, search: string) => {
+  const updateUrlParams = (cat: string, sort: SortOption, search: string) => {
     const params = new URLSearchParams();
     if (cat !== "all") params.set("category", cat);
-    if (mat !== "all") params.set("material", mat);
     if (sort !== "featured") params.set("sort", sort);
     if (search.trim()) params.set("search", search.trim());
     setSearchParams(params, { replace: true });
@@ -57,27 +53,21 @@ export default function ProductsPage() {
 
   const handleSelectCategory = (cat: string) => {
     setSelectedCategory(cat);
-    updateUrlParams(cat, selectedMaterial, selectedSort, searchQuery);
-  };
-
-  const handleSelectMaterial = (mat: string) => {
-    setSelectedMaterial(mat);
-    updateUrlParams(selectedCategory, mat, selectedSort, searchQuery);
+    updateUrlParams(cat, selectedSort, searchQuery);
   };
 
   const handleSelectSort = (sort: SortOption) => {
     setSelectedSort(sort);
-    updateUrlParams(selectedCategory, selectedMaterial, sort, searchQuery);
+    updateUrlParams(selectedCategory, sort, searchQuery);
   };
 
   const handleSearchChange = (q: string) => {
     setSearchQuery(q);
-    updateUrlParams(selectedCategory, selectedMaterial, selectedSort, q);
+    updateUrlParams(selectedCategory, selectedSort, q);
   };
 
   const handleReset = () => {
     setSelectedCategory("all");
-    setSelectedMaterial("all");
     setSelectedSort("featured");
     setSearchQuery("");
     setSearchParams(new URLSearchParams(), { replace: true });
@@ -85,7 +75,6 @@ export default function ProductsPage() {
 
   const hasActiveFilters =
     selectedCategory !== "all" ||
-    selectedMaterial !== "all" ||
     selectedSort !== "featured" ||
     searchQuery.trim().length > 0;
 
@@ -98,11 +87,6 @@ export default function ProductsPage() {
       list = list.filter((p) => p.category === selectedCategory);
     }
 
-    // Material filter
-    if (selectedMaterial !== "all") {
-      list = list.filter((p) => p.materials.includes(selectedMaterial as any));
-    }
-
     // Search query filter
     if (searchQuery.trim()) {
       const q = searchQuery.toLowerCase().trim();
@@ -110,8 +94,7 @@ export default function ProductsPage() {
         (p) =>
           p.name.toLowerCase().includes(q) ||
           p.shortDescription.toLowerCase().includes(q) ||
-          p.materialDescription.toLowerCase().includes(q) ||
-          p.materials.some((m) => m.toLowerCase().includes(q))
+          p.description.toLowerCase().includes(q)
       );
     }
 
@@ -136,7 +119,7 @@ export default function ProductsPage() {
     }
 
     return list;
-  }, [selectedCategory, selectedMaterial, selectedSort, searchQuery]);
+  }, [selectedCategory, selectedSort, searchQuery]);
 
   return (
     <div className="py-8 sm:py-12 bg-background min-h-[70vh]">
@@ -177,8 +160,6 @@ export default function ProductsPage() {
             onOpenChange={setFilterSheetOpen}
             selectedCategory={selectedCategory}
             onSelectCategory={handleSelectCategory}
-            selectedMaterial={selectedMaterial}
-            onSelectMaterial={handleSelectMaterial}
             selectedSort={selectedSort}
             onSelectSort={handleSelectSort}
             searchQuery={searchQuery}
@@ -199,8 +180,6 @@ export default function ProductsPage() {
             <ProductFilters
               selectedCategory={selectedCategory}
               onSelectCategory={handleSelectCategory}
-              selectedMaterial={selectedMaterial}
-              onSelectMaterial={handleSelectMaterial}
               selectedSort={selectedSort}
               onSelectSort={handleSelectSort}
               searchQuery={searchQuery}

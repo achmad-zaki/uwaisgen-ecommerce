@@ -31,40 +31,22 @@ export const siteConfig = {
   ],
   categories: [
     {
-      id: "accessories",
-      name: "Aksesoris Fashion",
-      href: "/products?category=accessories",
-      description: "Lanyard ID card dan aksesoris etnik buatan tangan memadukan tenun ikat Endek Bali dan tali kulit asli.",
-    },
-    {
       id: "shoulder-bags",
       name: "Tas Selempang & Bahu Wanita",
       href: "/products?category=shoulder-bags",
       description: "Koleksi tas selempang dan tas bahu wanita memadukan motif tenun ikat Endek Bali, serat goni, dan kulit sapi asli.",
     },
     {
-      id: "handbags",
-      name: "Tas Jinjing & Bahu",
-      href: "/products?category=handbags",
-      description: "Tote bag dan tas bahu elegan untuk harian yang memadukan tenun Endek Bali dan aksen kulit asli.",
-    },
-    {
-      id: "clutches",
-      name: "Clutch",
-      href: "/products?category=clutches",
-      description: "Clutch genggam anggun untuk pesta, resepsi, dan acara istimewa.",
+      id: "accessories",
+      name: "Aksesoris Fashion",
+      href: "/products?category=accessories",
+      description: "Lanyard ID card dan aksesoris etnik buatan tangan memadukan tenun ikat Endek Bali dan tali kulit asli.",
     },
     {
       id: "wallets",
       name: "Dompet",
       href: "/products?category=wallets",
-      description: "Dompet lipat, zip-around, dan dompet kartu ringkas berhias tenun Endek autentik.",
-    },
-    {
-      id: "pouches",
-      name: "Pouch Serbaguna",
-      href: "/products?category=pouches",
-      description: "Pouch goni alami dan tenun multifungsi untuk merapikan perlengkapan harian Anda.",
+      description: "Dompet lipat bifold dan dompet paspor etnik berhias tenun ikat Endek Bali autentik.",
     },
   ],
 };

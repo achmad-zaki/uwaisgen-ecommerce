@@ -14,14 +14,6 @@ export interface CategoryDetail {
 
 export const categoriesData: CategoryDetail[] = [
   {
-    id: "accessories",
-    name: "Aksesoris Fashion",
-    tagline: "Lanyard & Nametag Etnik",
-    description: "Koleksi aksesoris lanyard dan nametag handmade berbahan tenun ikat Endek Bali asli dipadukan tali kulit premium.",
-    image: lanyardEndekImg,
-    itemCount: 3,
-  },
-  {
     id: "shoulder-bags",
     name: "Tas Selempang & Bahu Wanita",
     tagline: "Sling & Shoulder Bag Elegan",
@@ -30,35 +22,19 @@ export const categoriesData: CategoryDetail[] = [
     itemCount: 4,
   },
   {
-    id: "handbags",
-    name: "Tas Jinjing & Bahu",
-    tagline: "Tote Bag & Tas Bahu Elegan",
-    description: "Didesain untuk keanggunan sehari-hari, memadukan motif tenun Endek Bali dengan pegangan kulit asli yang kokoh.",
-    image: "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80",
-    itemCount: 4,
-  },
-  {
-    id: "clutches",
-    name: "Clutch",
-    tagline: "Aksen Anggun untuk Pesta & Acara",
-    description: "Clutch genggam handmade dengan motif tenun Endek khas dan kancing penutup magnetik dari kulit asli.",
-    image: "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=800&q=80",
+    id: "accessories",
+    name: "Aksesoris Fashion",
+    tagline: "Lanyard & Nametag Etnik",
+    description: "Koleksi aksesoris lanyard dan nametag handmade berbahan tenun ikat Endek Bali asli dipadukan tali kulit premium.",
+    image: lanyardEndekImg,
     itemCount: 3,
   },
   {
     id: "wallets",
     name: "Dompet",
     tagline: "Sentuhan Tradisi di Saku Anda",
-    description: "Dompet lipat, zip-around, dan dompet paspor etnik dari kulit sapi asli berhias tenun ikat Endek Bali.",
+    description: "Dompet lipat bifold dan dompet paspor etnik dari kulit asli berhias tenun ikat Endek Bali.",
     image: dompetPasporImg,
-    itemCount: 5,
-  },
-  {
-    id: "pouches",
-    name: "Pouch Serbaguna",
-    tagline: "Pouch & Pengatur Harian",
-    description: "Pouch serat goni alami dan tenun berkesan etnik untuk merapikan barang bawaan esensial Anda.",
-    image: "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80",
     itemCount: 2,
   },
 ];

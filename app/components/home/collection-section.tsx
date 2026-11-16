@@ -15,7 +15,7 @@ export function CollectionSection() {
         <SectionHeading
           eyebrow="Koleksi Pilihan"
           title="Koleksi Kerajinan Tangan"
-          subtitle="Pilihan tas jinjing, clutch, dan dompet buatan tangan yang memadukan tenun ikat Endek Bali, serat goni alami, dan sentuhan kulit asli."
+          subtitle="Pilihan tas wanita, aksesoris lanyard, dan dompet buatan tangan yang memadukan keindahan tenun ikat Endek Bali, serat goni alami, dan sentuhan kulit asli."
           align="center"
         />
 

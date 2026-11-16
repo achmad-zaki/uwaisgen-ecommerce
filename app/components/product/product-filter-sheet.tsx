@@ -16,8 +16,6 @@ interface ProductFilterSheetProps {
   onOpenChange: (open: boolean) => void;
   selectedCategory: string;
   onSelectCategory: (cat: string) => void;
-  selectedMaterial: string;
-  onSelectMaterial: (mat: string) => void;
   selectedSort: SortOption;
   onSelectSort: (sort: SortOption) => void;
   searchQuery: string;
@@ -32,8 +30,6 @@ export function ProductFilterSheet({
   onOpenChange,
   selectedCategory,
   onSelectCategory,
-  selectedMaterial,
-  onSelectMaterial,
   selectedSort,
   onSelectSort,
   searchQuery,
@@ -69,8 +65,6 @@ export function ProductFilterSheet({
           <ProductFilters
             selectedCategory={selectedCategory}
             onSelectCategory={onSelectCategory}
-            selectedMaterial={selectedMaterial}
-            onSelectMaterial={onSelectMaterial}
             selectedSort={selectedSort}
             onSelectSort={onSelectSort}
             searchQuery={searchQuery}

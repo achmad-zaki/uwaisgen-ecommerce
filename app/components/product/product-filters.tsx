@@ -1,5 +1,5 @@
 import { RiSearchLine, RiCloseLine } from "@remixicon/react";
-import type { ProductCategory, ProductMaterial, SortOption } from "~/types/product";
+import type { ProductCategory, SortOption } from "~/types/product";
 import { Input } from "~/components/ui/input";
 import { NativeSelect, NativeSelectOption } from "~/components/ui/native-select";
 import { cn } from "~/lib/utils";
@@ -7,8 +7,6 @@ import { cn } from "~/lib/utils";
 interface ProductFiltersProps {
   selectedCategory: string;
   onSelectCategory: (cat: string) => void;
-  selectedMaterial: string;
-  onSelectMaterial: (mat: string) => void;
   selectedSort: SortOption;
   onSelectSort: (sort: SortOption) => void;
   searchQuery: string;
@@ -21,8 +19,6 @@ interface ProductFiltersProps {
 export function ProductFilters({
   selectedCategory,
   onSelectCategory,
-  selectedMaterial,
-  onSelectMaterial,
   selectedSort,
   onSelectSort,
   searchQuery,
@@ -34,18 +30,8 @@ export function ProductFilters({
   const categories: { id: string; label: string }[] = [
     { id: "all", label: "Semua Kategori" },
     { id: "shoulder-bags", label: "Tas Selempang & Bahu Wanita" },
-    { id: "handbags", label: "Tas Jinjing & Bahu" },
-    { id: "clutches", label: "Clutch" },
-    { id: "wallets", label: "Dompet" },
-    { id: "pouches", label: "Pouch Serbaguna" },
     { id: "accessories", label: "Aksesoris Fashion" },
-  ];
-
-  const materials: { id: string; label: string }[] = [
-    { id: "all", label: "Semua Material" },
-    { id: "endek", label: "Tenun Endek Bali" },
-    { id: "goni", label: "Serat Goni Alami" },
-    { id: "leather", label: "Kulit Sapi Asli" },
+    { id: "wallets", label: "Dompet" },
   ];
 
   const sortOptions: { id: SortOption; label: string }[] = [
@@ -101,33 +87,6 @@ export function ProductFilters({
                 )}
               >
                 {cat.label}
-              </button>
-            );
-          })}
-        </div>
-      </div>
-
-      {/* Material Filter Pills */}
-      <div>
-        <label className="text-xs font-semibold uppercase tracking-wider text-muted-foreground font-sans block mb-2">
-          Material
-        </label>
-        <div className="flex flex-wrap gap-1.5 sm:gap-2">
-          {materials.map((mat) => {
-            const isSelected = selectedMaterial === mat.id;
-            return (
-              <button
-                key={mat.id}
-                type="button"
-                onClick={() => onSelectMaterial(mat.id)}
-                className={cn(
-                  "px-3.5 py-1.5 rounded-full text-xs font-medium transition-all min-h-[36px]",
-                  isSelected
-                    ? "bg-primary text-primary-foreground shadow-2xs font-semibold"
-                    : "bg-secondary text-foreground/80 hover:bg-muted hover:text-foreground border border-border/50"
-                )}
-              >
-                {mat.label}
               </button>
             );
           })}

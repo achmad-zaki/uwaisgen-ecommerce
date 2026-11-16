@@ -53,14 +53,9 @@ export function ProductCard({ product, className }: ProductCardProps) {
 
         {/* Product Information */}
         <div className="pt-3 pb-1 space-y-1">
-          {/* Material / Category Label */}
-          <div className="flex items-center justify-between text-[11px] text-muted-foreground uppercase tracking-wider font-medium">
+          {/* Category Label */}
+          <div className="flex items-center text-[11px] text-muted-foreground uppercase tracking-wider font-medium">
             <span>{product.categoryName}</span>
-            {product.materials.length > 0 && (
-              <span className="capitalize text-muted-foreground/80 truncate max-w-[100px] text-right">
-                {product.materials[0]}
-              </span>
-            )}
           </div>
 
           {/* Product Title */}
