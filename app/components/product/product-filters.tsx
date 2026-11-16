@@ -1,7 +1,13 @@
 import { RiSearchLine, RiCloseLine } from "@remixicon/react";
 import type { ProductCategory, SortOption } from "~/types/product";
 import { Input } from "~/components/ui/input";
-import { NativeSelect, NativeSelectOption } from "~/components/ui/native-select";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "~/components/ui/select";
 import { cn } from "~/lib/utils";
 
 interface ProductFiltersProps {
@@ -95,22 +101,25 @@ export function ProductFilters({
 
       {/* Sorting Select */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2 border-t border-border/60">
-        <div className="flex items-center gap-2">
-          <label htmlFor="shop-sort" className="text-xs font-medium text-muted-foreground shrink-0">
+        <div className="flex items-center gap-2.5">
+          <span className="text-xs font-medium text-muted-foreground shrink-0">
             Urutkan:
-          </label>
-          <NativeSelect
-            id="shop-sort"
+          </span>
+          <Select
             value={selectedSort}
-            onChange={(e) => onSelectSort(e.target.value as SortOption)}
-            className="bg-card"
+            onValueChange={(val) => onSelectSort(val as SortOption)}
           >
-            {sortOptions.map((opt) => (
-              <NativeSelectOption key={opt.id} value={opt.id}>
-                {opt.label}
-              </NativeSelectOption>
-            ))}
-          </NativeSelect>
+            <SelectTrigger className="w-[185px] sm:w-[195px] h-9 bg-card text-xs">
+              <SelectValue placeholder="Pilih urutan" />
+            </SelectTrigger>
+            <SelectContent align="start">
+              {sortOptions.map((opt) => (
+                <SelectItem key={opt.id} value={opt.id} className="text-xs">
+                  {opt.label}
+                </SelectItem>
+              ))}
+            </SelectContent>
+          </Select>
         </div>
 
         {/* Reset Action */}
