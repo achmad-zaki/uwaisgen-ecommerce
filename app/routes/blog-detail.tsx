@@ -374,17 +374,14 @@ export default function BlogDetailPage() {
           <section
             id="penutup"
             aria-labelledby="conclusion-heading"
-            className="scroll-mt-24 rounded-2xl border border-primary-200 bg-gradient-to-br from-primary-50/70 via-warm-bg to-sand-beige/40 p-6 sm:p-9 space-y-6"
+            className="scroll-mt-24 rounded-2xl border border-border bg-card p-6 sm:p-9 space-y-6"
           >
-            <div className="flex items-center gap-2">
-              <span className="size-2 rounded-full bg-primary" />
-              <h2
-                id="conclusion-heading"
-                className="font-serif text-2xl sm:text-3xl font-medium text-foreground tracking-tight"
-              >
-                Penutup
-              </h2>
-            </div>
+            <h2
+              id="conclusion-heading"
+              className="font-serif text-2xl sm:text-3xl font-medium text-foreground tracking-tight"
+            >
+              Penutup
+            </h2>
 
             <div className="space-y-4 text-sm sm:text-base text-foreground/90 leading-relaxed">
               {post.conclusion.paragraphs.map((para, idx) => (
