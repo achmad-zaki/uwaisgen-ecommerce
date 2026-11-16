@@ -26,6 +26,7 @@ export const siteConfig = {
     { label: "Koleksi", href: "/products" },
     { label: "Testimoni", href: "/testimony" },
     { label: "Tentang Kami", href: "/about" },
+    { label: "Blog", href: "/blog" },
     { label: "Kontak", href: "/contact" },
   ],
   categories: [
