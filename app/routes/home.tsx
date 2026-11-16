@@ -1,8 +1,6 @@
 import type { Route } from "./+types/home";
 import { siteConfig } from "~/config/site";
 import { HeroSection } from "~/components/home/hero-section";
-import { CategoryGrid } from "~/components/home/category-grid";
-import { BestSellers } from "~/components/home/best-sellers";
 import { BrandStorySection } from "~/components/home/brand-story-section";
 import { MaterialsSection } from "~/components/home/materials-section";
 import { SustainabilitySection } from "~/components/home/sustainability-section";
@@ -32,8 +30,6 @@ export default function Home() {
   return (
     <div className="flex flex-col">
       <HeroSection />
-      <CategoryGrid />
-      <BestSellers />
       <BrandStorySection />
       <MaterialsSection />
       <SustainabilitySection />

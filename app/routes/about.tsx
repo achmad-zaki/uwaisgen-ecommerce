@@ -16,6 +16,7 @@ import {
 } from "@remixicon/react";
 import { Link } from "react-router";
 import aboutImg from "~/assets/about-img.webp";
+import brandStoryImg from "~/assets/brand-story.webp";
 import uwaisScaledImg from "~/assets/uwais-scaled.webp";
 import { SectionHeading } from "~/components/common/section-heading";
 import { PageContainer } from "~/components/layout/page-container";
@@ -84,27 +85,6 @@ const missionList = [
     description:
       "Membangun brand yang dipercaya secara nasional dan internasional dengan mengedepankan kualitas, etika, dan nilai budaya.",
     icon: <RiGlobalLine className="size-5 text-primary" />,
-  },
-];
-
-const keyMaterials = [
-  {
-    title: "Kain Tenun Endek Khas Bali",
-    description:
-      "Kain tenun ikat tradisional Bali yang sarat nilai filosofis leluhur, ditenun secara manual dengan ketelitian tinggi oleh penenun lokal.",
-    badge: "Warisan Budaya",
-  },
-  {
-    title: "Serat Goni Alami (Jute)",
-    description:
-      "Material serat nabati ramah lingkungan dan terbarukan yang kuat, memberikan tekstur natural alami yang berkarakter serta tahan lama.",
-    badge: "Ramah Lingkungan",
-  },
-  {
-    title: "Kulit Asli Berkualitas",
-    description:
-      "Kulit sapi asli pilihan yang dipotong dan dihaluskan secara manual oleh pengrajin kulit Bali, menghasilkan sentuhan mewah dan awet bertahun-tahun.",
-    badge: "Kualitas Premium",
   },
 ];
 
@@ -225,6 +205,106 @@ export default function AboutPage() {
                   <span>Chat via WhatsApp</span>
                 </a>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* Cerita Brand Ini Dibuat (Brand Origin Story) */}
+        <section
+          aria-labelledby="brand-origin-heading"
+          className="my-14 md:my-24 py-10 sm:py-14 md:py-16 px-6 sm:px-10 lg:px-12 rounded-3xl bg-card border border-border relative overflow-hidden"
+        >
+          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Story Text Column */}
+            <div className="lg:col-span-7 space-y-6">
+              <div className="space-y-2">
+                <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-primary font-sans">
+                  <RiCompass3Line className="size-3.5" />
+                  <span>Kisah di Balik Layar</span>
+                </span>
+                <h2
+                  id="brand-origin-heading"
+                  className="font-serif text-2xl sm:text-3xl md:text-4xl font-medium tracking-tight text-foreground leading-snug"
+                >
+                  Cerita Brand Ini Dibuat
+                </h2>
+              </div>
+
+              <div className="space-y-4 text-sm sm:text-base text-muted-foreground leading-relaxed">
+                <p>
+                  Usaha ini berawal dari mimpi kami yang ingin membuka peluang usaha
+                  bagi lingkungan sekitar. Dengan latar belakang kami sebagai
+                  penjahit profesional khususnya pakaian endek, kami melihat ada
+                  banyak sisa potongan kain tak terpakai yang sering dianggap
+                  sebagai limbah. Melihat hal tersebut kami mencoba mengubah sisa
+                  potongan kain tenun endek menjadi sesuatu yang lebih bernilai.
+                </p>
+                <p>
+                  Setelah melakukan trial error selama 1 tahun, akhirnya kami
+                  menemukan satu bahan yang sangat unik yang saat dipasangkan
+                  dengan kain endek menciptakan aura yang berbeda dibandingkan
+                  bahan lainnya yaitu kain goni. Sejak saat itu kami fokus untuk
+                  memproduksi tas etnik yang menggunakan material utama Kain
+                  Tenun Endek dengan kombinasi kain goni yang dimana prosesnya
+                  dilakukan secara handmade.
+                </p>
+              </div>
+
+              {/* Mengapa Memilih Kain Endek Callout */}
+              <div className="rounded-2xl border border-primary/25 bg-card/90 p-5 sm:p-6 shadow-xs space-y-2.5">
+                <div className="flex items-center gap-2 text-primary font-serif font-semibold text-base sm:text-lg">
+                  <RiFlowerLine className="size-5 shrink-0 text-primary" />
+                  <h3>Mengapa kami memilih kain endek?</h3>
+                </div>
+                <p className="text-xs sm:text-sm text-foreground/85 leading-relaxed font-sans pl-7">
+                  Salah satunya yaitu karena kami ingin melestarikan tekstil dan
+                  budaya lokal Bali dengan harapan siapapun yang menggunakan produk
+                  kami otomatis juga ikut melestarikannya.
+                </p>
+              </div>
+
+              {/* Highlight Pillars */}
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+                <div className="rounded-xl border border-border/70 bg-card/70 p-3.5 text-left">
+                  <span className="block font-serif text-lg font-semibold text-primary">
+                    1 Tahun
+                  </span>
+                  <span className="text-xs text-muted-foreground leading-snug">
+                    Trial error eksplorasi material kain & goni
+                  </span>
+                </div>
+                <div className="rounded-xl border border-border/70 bg-card/70 p-3.5 text-left">
+                  <span className="block font-serif text-lg font-semibold text-primary">
+                    Endek & Goni
+                  </span>
+                  <span className="text-xs text-muted-foreground leading-snug">
+                    Perpaduan tekstur unik & aura berbeda
+                  </span>
+                </div>
+                <div className="rounded-xl border border-border/70 bg-card/70 p-3.5 text-left">
+                  <span className="block font-serif text-lg font-semibold text-primary">
+                    100% Handmade
+                  </span>
+                  <span className="text-xs text-muted-foreground leading-snug">
+                    Sentuhan tangan penjahit profesional
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            {/* Image Column */}
+            <div className="lg:col-span-5 relative flex justify-center">
+              <div className="w-full max-w-sm lg:max-w-none">
+                <div className="aspect-[2/3] w-full overflow-hidden rounded-2xl border border-border shadow-md bg-secondary/80 relative group">
+                  <img
+                    src={brandStoryImg}
+                    alt="Kisah pembuatan produk tas etnik UwaisGen dengan kain endek Bali dan goni"
+                    loading="lazy"
+                    className="h-full w-full object-cover object-center group-hover:scale-102 transition-transform duration-700 ease-out"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent pointer-events-none" />
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -358,38 +438,6 @@ export default function AboutPage() {
                 </div>
               );
             })}
-          </div>
-        </section>
-
-        {/* Bahan Baku Terbaik (Materials Feature) */}
-        <section
-          aria-labelledby="materials-heading"
-          className="my-14 md:my-24 py-12 px-6 sm:px-10 rounded-2xl bg-secondary/50 border border-border"
-        >
-          <SectionHeading
-            eyebrow="Bahan Baku Pilihan"
-            title="Kombinasi Material Terbaik"
-            subtitle="Setiap tas dan dompet UwaisGen memadukan tiga elemen material unggulan yang dipilih secara bertanggung jawab."
-            align="center"
-          />
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
-            {keyMaterials.map((mat, idx) => (
-              <div
-                key={idx}
-                className="bg-card rounded-xl p-6 border border-border shadow-xs hover:border-primary/40 transition-colors space-y-3"
-              >
-                <span className="inline-block text-[10px] uppercase tracking-wider text-primary font-semibold font-sans bg-primary-50 px-2.5 py-1 rounded-md border border-primary-200/50">
-                  {mat.badge}
-                </span>
-                <h3 className="font-serif text-xl font-medium text-foreground">
-                  {mat.title}
-                </h3>
-                <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed font-sans">
-                  {mat.description}
-                </p>
-              </div>
-            ))}
           </div>
         </section>
 
