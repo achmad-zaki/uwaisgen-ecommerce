@@ -4,10 +4,12 @@ import jameelaBagImg from "~/assets/tas-selempang-bahu-wanita/jameela-bag-tas-wa
 import basmaBagImg from "~/assets/tas-selempang-bahu-wanita/basma-bag-tas-wanita-endek-bali.webp";
 import benazirBagImg from "~/assets/tas-selempang-bahu-wanita/benazir-bag-tas-wanita-endek-bali.webp";
 import lanyardEndek2SisiImg from "~/assets/aksesoris-fashion/lanyard-endek-2-sisi-handmade-etnik-bali.webp";
-import lanyardEndekDisplayMagentaImg from "~/assets/aksesoris-fashion/lanyard-endek-2-sisi-display-magenta.webp";
-import lanyardEndekDetailBiruImg from "~/assets/aksesoris-fashion/lanyard-endek-2-sisi-detail-biru.webp";
 import lanyardNametagSimcardImg from "~/assets/aksesoris-fashion/lanyard-tenun-endek-nametag-simcard.webp";
+import lanyardNametagSimcardMagentaImg from "~/assets/aksesoris-fashion/lanyard-tenun-endek-nametag-simcard-display-magenta.webp";
+import lanyardNametagSimcardBiruImg from "~/assets/aksesoris-fashion/lanyard-tenun-endek-nametag-simcard-detail-biru.webp";
 import souvenirLanyardEndekImg from "~/assets/aksesoris-fashion/souvenir-etnik-bali-lanyard-tenun-endek.webp";
+import dompetPasporImg from "~/assets/dompet/dompet-etnik-bali-dompet-paspor-tenun-endek.webp";
+import dompetKaidenImg from "~/assets/dompet/dompet-pria-etnik-bali-dompet-kaiden.webp";
 
 export const productsData: Product[] = [
   {
@@ -26,8 +28,6 @@ export const productsData: Product[] = [
     colors: [],
     images: [
       lanyardEndek2SisiImg,
-      lanyardEndekDisplayMagentaImg,
-      lanyardEndekDetailBiruImg,
     ],
     shortDescription:
       "Lanyard ID card 2 sisi bolak-balik dari kain tenun endek khas Bali dengan tali gantung kulit sintetis kuat. Tampilan simple dan fashionable untuk ke kantor, kuliah, ataupun kegiatan organisasi.",
@@ -55,9 +55,9 @@ export const productsData: Product[] = [
     category: "accessories",
     categoryName: "Aksesoris Fashion",
     materials: ["endek", "leather"],
-    materialNames: ["Tenun Endek Bali", "Kulit Sapi Asli"],
+    materialNames: ["Kain Tenun Endek Khas Bali", "Kulit Sintetis Kuat"],
     materialDescription:
-      "Holder nametag multifungsi berbahan tenun ikat Endek Bali warna royal blue dengan slot khusus kartu identitas, e-toll, serta saku kartu cadangan / simcard.",
+      "Terbuat dari kain tenun endek khas Bali dengan tali gantung menggunakan bahan kulit yang kuat serta kompartemen khusus kartu identitas dan slot simcard.",
     dimensions: "8 x 12.5 cm (Tali: 45 cm)",
     colors: [
       { name: "Royal Blue Endek", hex: "#1A365D" },
@@ -65,12 +65,13 @@ export const productsData: Product[] = [
     ],
     images: [
       lanyardNametagSimcardImg,
-      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80",
+      lanyardNametagSimcardMagentaImg,
+      lanyardNametagSimcardBiruImg,
     ],
     shortDescription:
       "Lanyard nametag multifungsi bermotif tenun ikat Endek Bali dengan slot ID card transparan dan saku ekstra kartu / simcard.",
     description:
-      "Tampil percaya diri di kantor atau seminar dengan Lanyard Tenun Endek Nametag Simcard. Menghadirkan kompartemen fungsional untuk menyimpan kartu identitas, kartu nama, simcard cadangan, maupun kartu transportasi Anda dengan aman. Tali gantungan leher ergonomis berwarna hitam elegan melengkapi tampilan profesional yang berkelas.",
+      "Tampil percaya diri di kantor atau seminar dengan Lanyard Tenun Endek Nametag Simcard. Menghadirkan kompartemen fungsional untuk menyimpan kartu identitas, kartu nama, simcard cadangan, maupun kartu transportasi Anda dengan aman. Tali gantungan leher ergonomis berbahan kulit yang kuat melengkapi tampilan profesional yang berkelas.",
     craftsmanshipDetails:
       "Dibuat dengan teknik pelipatan presisi dan jahitan tepi yang kuat. Dilengkapi gantungan logam kait putar anti-karat.",
     careInstructions: [
@@ -120,6 +121,93 @@ export const productsData: Product[] = [
     isAvailable: true,
     featured: true,
     sku: "UWG-ACC-019",
+  },
+  {
+    id: "uw-020",
+    slug: "dompet-etnik-bali-dompet-paspor-tenun-endek",
+    name: "Dompet Etnik Bali Dompet Paspor Tenun Endek",
+    price: 285000,
+    compareAtPrice: 330000,
+    category: "wallets",
+    categoryName: "Dompet",
+    materials: ["endek", "leather"],
+    materialNames: ["Kain Tenun Endek Khas Bali", "Kulit Sintetis Kuat"],
+    materialDescription:
+      "Perpaduan kain tenun Endek khas Bali dengan kompartemen fungsional untuk paspor, boarding pass, dan kartu penting.",
+    dimensions: "14 x 10 cm (tertutup) / 14 x 20 cm (terbuka)",
+    colors: [],
+    images: [dompetPasporImg],
+    shortDescription:
+      "Dompet paspor etnik Bali berbahan tenun ikat Endek premium. Pilihan fungsional dan modis untuk traveling serta perjalanan dinas.",
+    description: `Dompet Etnik Bali Dompet Paspor Tenun Endek dirancang khusus untuk Anda yang menyukai traveling dengan sentuhan warisan budaya Nusantara yang berkelas.
+
+Terbuat dari paduan kain tenun Endek Bali autentik dan material pelindung berkualitas tinggi yang menjaga paspor, tiket pesawat, kartu identitas, dan uang tunai Anda tersimpan dengan aman dan rapi.
+
+Spesifikasi Produk:
+• Bahan: Kain tenun Endek khas Bali & furing pelindung
+• Dimensi: 14 x 10 cm (tertutup) / 14 x 20 cm (terbuka)
+• Kapasitas: Slot paspor utama, slot kartu identitas/ATM, dan kompartemen tiket perjalanan
+• Desain ramping, modis, dan ringan dibawa bepergian
+
+Cara perawatan:
+Disikat secara perlahan menggunakan sikat berbulu halus atau dilap dengan kain microfiber kering untuk membersihkan debu.`,
+    craftsmanshipDetails:
+      "Ditenun oleh pengrajin lokal Bali dengan motif geometris khas Endek yang presisi, dirangkai dengan jahitan tepi yang rapi dan kuat.",
+    careInstructions: [
+      "Bersihkan debu dengan lap microfiber atau sikat halus.",
+      "Hindari kontak langsung dengan air secara berlebihan.",
+      "Simpan di tempat yang sejuk dan kering saat tidak digunakan.",
+    ],
+    shippingInfo:
+      "Dikirim langsung dari Denpasar, Bali. Dikemas rapi dengan kotak kemasan pelindung.",
+    badge: "new",
+    isAvailable: true,
+    featured: true,
+    sku: "UWG-WLT-020",
+  },
+  {
+    id: "uw-021",
+    slug: "dompet-pria-etnik-bali-dompet-kaiden",
+    name: "Dompet Pria Etnik Bali Dompet Kaiden",
+    price: 265000,
+    compareAtPrice: 310000,
+    category: "wallets",
+    categoryName: "Dompet",
+    materials: ["endek", "leather"],
+    materialNames: ["Tenun Endek Bali", "Kulit Sapi Asli"],
+    materialDescription:
+      "Dompet lipat bifold pria yang mengombinasikan kain tenun ikat Endek Bali bernuansa maskulin dengan lis kulit sapi asli berkualitas.",
+    dimensions: "11 x 9 x 1.5 cm",
+    colors: [],
+    images: [dompetKaidenImg],
+    shortDescription:
+      "Dompet pria bifold Kaiden dengan perpaduan motif tenun ikat Endek Bali maskulin dan kulit sapi asli.",
+    description: `Dompet Pria Etnik Bali Dompet Kaiden menghadirkan karakter maskulin berkelas yang memadukan keindahan wastra tradisional tenun ikat Endek Bali dengan ketangguhan kulit asli.
+
+Desain bifold ramping yang nyaman masuk ke saku celana maupun saku jas tanpa terasa menggembung.
+
+Spesifikasi Produk:
+• Bahan: Kain tenun ikat Endek Bali & kulit asli
+• Model: Dompet bifold pria (lipat dua)
+• Dimensi: 11 x 9 x 1.5 cm
+• Kapasitas: 6 slot kartu, 2 kompartemen uang tunai, dan slot kartu tersembunyi
+• Aksen emblem logo etnik pada bagian depan
+
+Cara perawatan:
+Bersihkan secara berkala dengan kain mikrofiber lembut. Gunakan leather conditioner khusus pada bagian kulit untuk menjaga kelenturan bahan.`,
+    craftsmanshipDetails:
+      "Konstruksi lipatan presisi dengan jahitan ganda di sudut-sudut krusial untuk durabilitas maksimal penggunaan harian.",
+    careInstructions: [
+      "Lap perlahan menggunakan kain lembut kering.",
+      "Jauhkan dari paparan sinar matahari terik dalam waktu lama.",
+      "Gunakan pelembap kulit secara berkala untuk menjaga keawetan.",
+    ],
+    shippingInfo:
+      "Produk asli Bali, dikemas dalam kotak eksklusif siap kirim ke seluruh nusantara.",
+    badge: "bestseller",
+    isAvailable: true,
+    featured: true,
+    sku: "UWG-WLT-021",
   },
   {
     id: "uw-013",

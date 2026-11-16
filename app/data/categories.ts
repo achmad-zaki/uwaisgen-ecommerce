@@ -1,6 +1,7 @@
 import type { ProductCategory } from "~/types/product";
 import hamiraBagImg from "~/assets/tas-selempang-bahu-wanita/hamira-bag-tas-wanita-etnik-bali.webp";
 import lanyardEndekImg from "~/assets/aksesoris-fashion/lanyard-endek-2-sisi-handmade-etnik-bali.webp";
+import dompetPasporImg from "~/assets/dompet/dompet-etnik-bali-dompet-paspor-tenun-endek.webp";
 
 export interface CategoryDetail {
   id: ProductCategory;
@@ -48,9 +49,9 @@ export const categoriesData: CategoryDetail[] = [
     id: "wallets",
     name: "Dompet",
     tagline: "Sentuhan Tradisi di Saku Anda",
-    description: "Dompet lipat, zip-around, dan dompet kartu ringkas dari kulit sapi asli berhias tenun ikat Endek.",
-    image: "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=800&q=80",
-    itemCount: 3,
+    description: "Dompet lipat, zip-around, dan dompet paspor etnik dari kulit sapi asli berhias tenun ikat Endek Bali.",
+    image: dompetPasporImg,
+    itemCount: 5,
   },
   {
     id: "pouches",
