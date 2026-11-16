@@ -31,6 +31,12 @@ export const siteConfig = {
   ],
   categories: [
     {
+      id: "shoulder-bags",
+      name: "Tas Selempang & Bahu Wanita",
+      href: "/products?category=shoulder-bags",
+      description: "Koleksi tas selempang dan tas bahu wanita memadukan motif tenun ikat Endek Bali, serat goni, dan kulit sapi asli.",
+    },
+    {
       id: "handbags",
       name: "Tas Jinjing & Bahu",
       href: "/products?category=handbags",

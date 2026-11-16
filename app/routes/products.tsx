@@ -1,23 +1,23 @@
+import { RiArrowRightSLine, RiShoppingBag3Line } from "@remixicon/react";
 import * as React from "react";
-import { useSearchParams, Link } from "react-router";
-import type { Route } from "./+types/products";
-import { RiShoppingBag3Line, RiArrowRightSLine } from "@remixicon/react";
+import { Link, useSearchParams } from "react-router";
+import { EmptyState } from "~/components/common/empty-state";
+import { PageContainer } from "~/components/layout/page-container";
+import { ProductFilterSheet } from "~/components/product/product-filter-sheet";
+import { ProductFilters } from "~/components/product/product-filters";
+import { ProductGrid } from "~/components/product/product-grid";
+import { siteConfig } from "~/config/site";
 import { productsData } from "~/data/products";
 import type { SortOption } from "~/types/product";
-import { PageContainer } from "~/components/layout/page-container";
-import { ProductGrid } from "~/components/product/product-grid";
-import { ProductFilters } from "~/components/product/product-filters";
-import { ProductFilterSheet } from "~/components/product/product-filter-sheet";
-import { EmptyState } from "~/components/common/empty-state";
-import { siteConfig } from "~/config/site";
+import type { Route } from "./+types/products";
 
-export function meta({}: Route.MetaArgs) {
+export function meta({ }: Route.MetaArgs) {
   return [
     { title: `Koleksi Kami — ${siteConfig.name}` },
     {
       name: "description",
       content:
-        "Jelajahi koleksi lengkap tas jinjing, clutch, dompet, dan pouch buatan tangan dari tenun ikat Endek Bali, serat goni alami, dan kulit sapi asli.",
+        "Jelajahi koleksi lengkap tas selempang & bahu wanita, tas jinjing, clutch, dompet, dan pouch buatan tangan dari tenun ikat Endek Bali, serat goni alami, dan kulit sapi asli.",
     },
   ];
 }

@@ -1,4 +1,9 @@
-export type ProductCategory = "handbags" | "clutches" | "wallets" | "pouches";
+export type ProductCategory =
+  | "shoulder-bags"
+  | "handbags"
+  | "clutches"
+  | "wallets"
+  | "pouches";
 
 export type ProductMaterial = "endek" | "goni" | "leather";
 

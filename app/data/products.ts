@@ -1,6 +1,165 @@
 import type { Product } from "~/types/product";
+import hamiraBagImg from "~/assets/tas-selempang-bahu-wanita/hamira-bag-tas-wanita-etnik-bali.webp";
+import jameelaBagImg from "~/assets/tas-selempang-bahu-wanita/jameela-bag-tas-wanita-etnik-bali.webp";
+import basmaBagImg from "~/assets/tas-selempang-bahu-wanita/basma-bag-tas-wanita-endek-bali.webp";
+import benazirBagImg from "~/assets/tas-selempang-bahu-wanita/benazir-bag-tas-wanita-endek-bali.webp";
 
 export const productsData: Product[] = [
+  {
+    id: "uw-013",
+    slug: "hamira-bag-tas-wanita-etnik-bali",
+    name: "Hamira Bag Tas Wanita Etnik Bali Premium",
+    price: 720000,
+    compareAtPrice: 790000,
+    category: "shoulder-bags",
+    categoryName: "Tas Selempang & Bahu Wanita",
+    materials: ["endek", "goni", "leather"],
+    materialNames: ["Tenun Endek Bali", "Serat Goni Alami", "Kulit Sapi Asli"],
+    materialDescription:
+      "Perpaduan anggun siluet setengah lingkaran dome antara serat goni alami berbobot mantap dan panel aksen tenun ikat Endek Bali warna violet.",
+    dimensions: "26 x 10 x 22 cm",
+    colors: [
+      { name: "Violet & Natural Sand", hex: "#7B4B94" },
+      { name: "Teal Heritage", hex: "#1D6F6E" },
+    ],
+    images: [
+      hamiraBagImg,
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80",
+    ],
+    shortDescription:
+      "Hamira Bag: Tas wanita etnik Bali premium siluet dome yang memadukan serat goni bertekstur hangat dengan motif tenun ikat Endek warna ungu violet.",
+    description:
+      "Hamira Bag dirancang untuk wanita yang menyukai siluet feminin dengan sentuhan kerajinan wastra nusantara. Bentuk kubah setengah lingkaran yang anggun memberikan ruang penyimpanan optimal untuk kebutuhan harian, dompet, ponsel, dan kosmetik. Bagian dasar dilapisi penguat agar tas dapat berdiri tegak, sementara tali bahunya nyaman dikenakan sepanjang hari.",
+    craftsmanshipDetails:
+      "Panel tenun ikat Endek Bali ditenun oleh pengrajin lokal menggunakan benang pilihan. Bagian bodi goni dilaminasi secara khusus sehingga tidak berbulu dan tetap lembut saat bersentuhan dengan pakaian.",
+    careInstructions: [
+      "Bersihkan permukaan kain secara lembut menggunakan kain mikrofiber lembap.",
+      "Hindari mencuci dengan merendam ke dalam air.",
+      "Simpan dalam dustbag berbahan katun di tempat yang sejuk dan kering.",
+    ],
+    shippingInfo:
+      "Dikirim langsung dari Denpasar, Bali. Gratis kantong debu (dustbag) pelindung dan bubble wrap tebal.",
+    badge: "new",
+    isAvailable: true,
+    featured: true,
+    sku: "UWG-HMR-013",
+  },
+  {
+    id: "uw-014",
+    slug: "jameela-bag-tas-wanita-etnik-bali",
+    name: "Jameela Bag Tas Wanita Etnik Bali Premium",
+    price: 780000,
+    compareAtPrice: 850000,
+    category: "shoulder-bags",
+    categoryName: "Tas Selempang & Bahu Wanita",
+    materials: ["endek", "goni", "leather"],
+    materialNames: ["Tenun Endek Bali", "Serat Goni Alami", "Kulit Sapi Asli"],
+    materialDescription:
+      "Bodi trapezoid kokoh berbahan goni premium dipadukan dengan tutup flap tenun Endek Bali bernuansa magenta eksotis dan kunci putar kuningan.",
+    dimensions: "25 x 11 x 21 cm",
+    colors: [
+      { name: "Magenta & Goni Earth", hex: "#C2185B" },
+      { name: "Heritage Terracotta", hex: "#B58A62" },
+    ],
+    images: [
+      jameelaBagImg,
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80",
+    ],
+    shortDescription:
+      "Jameela Bag: Tas wanita etnik Bali premium berstruktur trapezoid rapi dengan tutup flap tenun ikat Endek magenta dan pengunci putar emas antik.",
+    description:
+      "Jameela Bag menghadirkan pesona formal dan kasual sekaligus. Tutup flap berbalut kain tenun Endek Bali warna magenta cerah menjadi pusat perhatian, diamankan dengan kunci putar (turn-lock) bernuansa emas antik. Dilengkapi pegangan atas (top handle) yang manis dan tali panjang yang dapat dilepas pasang sesuai kebutuhan gaya Anda.",
+    craftsmanshipDetails:
+      "Struktur tas dirancang dengan interlining kokoh agar tidak mudah berubah bentuk. Setiap tepian jahitan dikerjakan manual oleh pengrajin berpengalaman di Bali.",
+    careInstructions: [
+      "Lap bagian kunci logam dengan kain kering setelah pemakaian di area lembap.",
+      "Gunakan spons sedikit basah untuk membersihkan debu pada bagian kain goni.",
+      "Hindarkan paparan sinar matahari terik langsung dalam waktu lama.",
+    ],
+    shippingInfo:
+      "Pengiriman aman ke seluruh Nusantara dengan kardus boks tebal berlogo UwaisGen.",
+    badge: "bestseller",
+    isAvailable: true,
+    featured: true,
+    sku: "UWG-JML-014",
+  },
+  {
+    id: "uw-015",
+    slug: "basma-bag-tas-wanita-endek-bali",
+    name: "Tas Etnik Bali Basma Bag Tas Wanita Endek Handmade",
+    price: 820000,
+    compareAtPrice: 890000,
+    category: "shoulder-bags",
+    categoryName: "Tas Selempang & Bahu Wanita",
+    materials: ["endek", "goni", "leather"],
+    materialNames: ["Tenun Endek Bali", "Serat Goni Alami", "Kulit Sapi Asli"],
+    materialDescription:
+      "Siluet unik menyerupai kelopak artistik dengan handle kayu ukir Bali, bodi serat goni alami, dan panel tengah tenun ikat Endek biru safir.",
+    dimensions: "28 x 9 x 24 cm",
+    colors: [
+      { name: "Sapphire Endek & Natural", hex: "#1A365D" },
+      { name: "Ochre & Cream", hex: "#B58A62" },
+    ],
+    images: [
+      basmaBagImg,
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80",
+    ],
+    shortDescription:
+      "Basma Bag: Tas wanita etnik Bali handmade istimewa dengan pegangan kayu ukir khas seniman Bali serta aksen tenun ikat Endek safir berkelas.",
+    description:
+      "Basma Bag adalah perwujudan keindahan estetika seni rupa Bali dalam bentuk tas wanita. Pegangan melengkung dari kayu alami yang diukir halus memberikan kenyamanan dan aksen prestisius saat digenggam maupun diselipkan di bahu. Panel segitiga tenun ikat Endek biru navy di bagian tengah mempertegas karakter etnik kontemporer yang elegan.",
+    craftsmanshipDetails:
+      "Handle kayu dipahat dan dihaluskan secara individual oleh pengrajin kayu di Gianyar, Bali, lalu diberi lapisan pernis matte ramah lingkungan. Ditempelkan dengan kuat pada kerangka bodi goni dan tenun berkekuatan tinggi.",
+    careInstructions: [
+      "Jaga kehalusan kayu dengan mengoleskan minyak kayu alami atau baby oil setahun sekali.",
+      "Jangan menaruh beban melebihi kapasitas 3 kg.",
+      "Simpan dalam posisi berdiri di ruangan yang berpenyejuk atau berventilasi baik.",
+    ],
+    shippingInfo:
+      "Kemasan ekstra aman dengan pelindung busa khusus pada bagian pegangan kayu untuk menjamin produk tiba sempurna.",
+    badge: "limited",
+    isAvailable: true,
+    featured: true,
+    sku: "UWG-BSM-015",
+  },
+  {
+    id: "uw-016",
+    slug: "benazir-bag-tas-wanita-endek-bali",
+    name: "Tas Etnik Bali Benazir Bag Tas Wanita Handmade",
+    price: 750000,
+    category: "shoulder-bags",
+    categoryName: "Tas Selempang & Bahu Wanita",
+    materials: ["endek", "leather"],
+    materialNames: ["Tenun Endek Bali", "Kulit Sapi Asli"],
+    materialDescription:
+      "Bodi siluet bulan sabit berbalut kain tenun ikat Endek Bali asli secara menyeluruh dengan lis pinggiran dan tali bahu dari kulit sapi halus.",
+    dimensions: "27 x 7 x 18 cm",
+    colors: [
+      { name: "Royal Purple & Coral", hex: "#4A148C" },
+      { name: "Teal Sunset", hex: "#1D6F6E" },
+    ],
+    images: [
+      benazirBagImg,
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=800&q=80",
+    ],
+    shortDescription:
+      "Benazir Bag: Tas wanita handmade etnik Bali siluet bulan sabit (crescent) berbalut tenun ikat Endek warna violet-koral mewah.",
+    description:
+      "Benazir Bag menghadirkan tren siluet bahu modern yang pas di bawah lengan dengan kenyamanan maksimal. Seluruh permukaan tas dihiasi kain tenun ikat Endek Bali bermotif floral dan geometris yang penuh filosofi. Tali bahu berkontur lembut dan ritsleting atas memastikan seluruh barang berharga Anda tersimpan aman dan mudah dijangkau.",
+    craftsmanshipDetails:
+      "Pola motif kain tenun diposisikan secara simetris di kedua sisi tas. Menggunakan ritsleting premium dan aksen kepala ritsleting berbahan kulit samak nabati.",
+    careInstructions: [
+      "Bersihkan bagian tenun dengan kain kering atau sikat berbulu halus.",
+      "Hindari kontak langsung dengan bahan pemutih atau cairan beralkohol tinggi seperti parfum.",
+      "Selalu gunakan kantong pelindung debu saat tidak digunakan.",
+    ],
+    shippingInfo:
+      "Dibuat di Bali dengan cinta. Pengiriman reguler dan kilat ke seluruh wilayah Indonesia.",
+    badge: "new",
+    isAvailable: true,
+    featured: true,
+    sku: "UWG-BNZ-016",
+  },
   {
     id: "uw-001",
     slug: "dewi-endek-leather-tote",

@@ -1,4 +1,5 @@
 import type { ProductCategory } from "~/types/product";
+import hamiraBagImg from "~/assets/tas-selempang-bahu-wanita/hamira-bag-tas-wanita-etnik-bali.webp";
 
 export interface CategoryDetail {
   id: ProductCategory;
@@ -10,6 +11,14 @@ export interface CategoryDetail {
 }
 
 export const categoriesData: CategoryDetail[] = [
+  {
+    id: "shoulder-bags",
+    name: "Tas Selempang & Bahu Wanita",
+    tagline: "Sling & Shoulder Bag Elegan",
+    description: "Koleksi tas selempang dan bahu wanita handmade dengan paduan motif tenun ikat Endek Bali, serat goni, dan kulit asli.",
+    image: hamiraBagImg,
+    itemCount: 4,
+  },
   {
     id: "handbags",
     name: "Tas Jinjing & Bahu",

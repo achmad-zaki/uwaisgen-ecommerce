@@ -1,4 +1,5 @@
 import { BrandStorySection } from "~/components/home/brand-story-section";
+import { CollectionSection } from "~/components/home/collection-section";
 import { HeroSection } from "~/components/home/hero-section";
 import { SustainabilitySection } from "~/components/home/sustainability-section";
 import { TestimonialsSection } from "~/components/home/testimonials-section";
@@ -29,6 +30,7 @@ export default function Home() {
     <div className="flex flex-col">
       <HeroSection />
       <BrandStorySection />
+      <CollectionSection />
       <SustainabilitySection />
       <TestimonialsSection />
       <WhatsAppCTASection />

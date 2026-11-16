@@ -33,6 +33,7 @@ export function ProductFilters({
 }: ProductFiltersProps) {
   const categories: { id: string; label: string }[] = [
     { id: "all", label: "Semua Kategori" },
+    { id: "shoulder-bags", label: "Tas Selempang & Bahu Wanita" },
     { id: "handbags", label: "Tas Jinjing & Bahu" },
     { id: "clutches", label: "Clutch" },
     { id: "wallets", label: "Dompet" },
