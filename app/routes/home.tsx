@@ -1,14 +1,12 @@
-import type { Route } from "./+types/home";
-import { siteConfig } from "~/config/site";
-import { HeroSection } from "~/components/home/hero-section";
 import { BrandStorySection } from "~/components/home/brand-story-section";
-import { MaterialsSection } from "~/components/home/materials-section";
+import { HeroSection } from "~/components/home/hero-section";
 import { SustainabilitySection } from "~/components/home/sustainability-section";
 import { TestimonialsSection } from "~/components/home/testimonials-section";
-import { GalleryPreviewSection } from "~/components/home/gallery-preview-section";
 import { WhatsAppCTASection } from "~/components/home/whatsapp-cta-section";
+import { siteConfig } from "~/config/site";
+import type { Route } from "./+types/home";
 
-export function meta({}: Route.MetaArgs) {
+export function meta({ }: Route.MetaArgs) {
   return [
     { title: `${siteConfig.name} — ${siteConfig.tagline}` },
     {
@@ -31,10 +29,8 @@ export default function Home() {
     <div className="flex flex-col">
       <HeroSection />
       <BrandStorySection />
-      <MaterialsSection />
       <SustainabilitySection />
       <TestimonialsSection />
-      <GalleryPreviewSection />
       <WhatsAppCTASection />
     </div>
   );

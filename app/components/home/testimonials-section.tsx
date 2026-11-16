@@ -1,17 +1,11 @@
 import {
-  RiArrowRightLine,
   RiDoubleQuotesL,
-  RiSparklingLine,
   RiStarFill,
   RiVerifiedBadgeFill,
-  RiWhatsappLine,
 } from "@remixicon/react";
-import { Link } from "react-router";
 import { SectionHeading } from "~/components/common/section-heading";
 import { PageContainer } from "~/components/layout/page-container";
-import { Button } from "~/components/ui/button";
 import { testimonialsData } from "~/data/testimonials";
-import { getGeneralInquiryWhatsAppUrl } from "~/lib/whatsapp";
 
 export function TestimonialsSection() {
   return (
@@ -84,48 +78,6 @@ export function TestimonialsSection() {
               </div>
             </div>
           ))}
-        </div>
-
-        {/* Bottom CTA Banner */}
-        <div className="mt-16 text-center max-w-3xl mx-auto py-12 px-6 sm:px-10 rounded-2xl bg-primary-900 text-primary-50 space-y-5 shadow-lg">
-          <span className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.2em] font-semibold text-primary-200 font-sans">
-            <RiSparklingLine className="size-3.5" />
-            KARYA DARI BALI UNTUK ANDA
-          </span>
-          <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-medium text-white leading-tight">
-            Bawa Sentuhan Jiwa Budaya Bali Kemanapun Anda Melangkah
-          </h2>
-          <p className="text-xs sm:text-sm md:text-base text-primary-100 max-w-xl mx-auto leading-relaxed">
-            Dukung pengrajin lokal dan miliki koleksi tas tenun Endek, clutch,
-            serta dompet kulit asli berkualitas tinggi buatan tangan hari ini.
-          </p>
-          <div className="pt-3 flex flex-wrap justify-center gap-3">
-            <Button
-              asChild
-              size="lg"
-              className="bg-white text-primary-900 hover:bg-primary-50 font-medium"
-            >
-              <Link to="/products">
-                <span>Jelajahi Katalog Produk</span>
-                <RiArrowRightLine className="size-4 ml-1.5" />
-              </Link>
-            </Button>
-            <Button
-              asChild
-              variant="outline"
-              size="lg"
-              className="bg-transparent border-primary-300 text-white hover:bg-white/10"
-            >
-              <a
-                href={getGeneralInquiryWhatsAppUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <RiWhatsappLine className="size-4 mr-1.5 text-primary-200" />
-                <span>Konsultasi WhatsApp</span>
-              </a>
-            </Button>
-          </div>
         </div>
       </PageContainer>
     </section>
