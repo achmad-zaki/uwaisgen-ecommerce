@@ -6,6 +6,7 @@ export interface BalineseHotelFeature {
   location: string;
   categoryTag: string;
   summary: string;
+  featuresTitle: string;
   features: string[];
   worldRecognition: string;
   image: string;
@@ -39,6 +40,7 @@ export interface BlogPost {
     avatar: string;
   };
   tags: string[];
+  introParagraphs: string[];
   leadParagraph: string;
   hotels: BalineseHotelFeature[];
   reasonsTitle: string;
@@ -46,7 +48,7 @@ export interface BlogPost {
   reasons: BalineseArchitectureReason[];
   conclusion: {
     paragraphs: string[];
-    quote: string;
+    quote?: string;
   };
   relatedArticleSlugs: string[];
 }
@@ -60,7 +62,7 @@ export const blogPosts: BlogPost[] = [
     subtitle:
       "Menyelami perpaduan mahakarya arsitektur vernakular Bali, filosofi Tri Hita Karana, dan kemewahan perhotelan kelas dunia yang memikat wisatawan mancanegara.",
     excerpt:
-      "Pulau Bali tidak hanya terkenal karena pantainya yang indah dan budayanya yang kaya, tetapi juga karena konsep akomodasi unik yang memadukan kemewahan dengan arsitektur tradisional. Banyak hotel dan resort di Bali yang mengusung desain khas Bali dengan sentuhan alam, ukiran kayu, serta tata ruang yang mengikuti filosofi budaya lokal. Konsep ini sangat disukai wisatawan internasional",
+      "Pulau Bali tidak hanya terkenal karena pantainya yang indah dan budayanya yang kaya, tetapi juga karena konsep akomodasi unik yang memadukan kemewahan dengan arsitektur tradisional. Banyak hotel dan resort di Bali yang mengusung desain khas Bali dengan sentuhan alam, ukiran kayu, serta tata ruang yang mengikuti filosofi budaya lokal. Konsep ini sangat disukai wisatawan internasional karena memberikan pengalaman menginap yang tidak hanya nyaman, tetapi juga menghadirkan nuansa budaya yang autentik.",
     readTime: "6 menit baca",
     publishedDate: "14 November 2024",
     updatedDate: "14 November 2024",
@@ -74,8 +76,13 @@ export const blogPosts: BlogPost[] = [
       "Ubud & Uluwatu",
       "Eco-Luxury",
     ],
+    introParagraphs: [
+      "Pulau Bali tidak hanya terkenal karena pantainya yang indah dan budayanya yang kaya, tetapi juga karena konsep akomodasi unik yang memadukan kemewahan dengan arsitektur tradisional. Banyak hotel dan resort di Bali yang mengusung desain khas Bali dengan sentuhan alam, ukiran kayu, serta tata ruang yang mengikuti filosofi budaya lokal.",
+      "Konsep ini sangat disukai wisatawan internasional karena memberikan pengalaman menginap yang tidak hanya nyaman, tetapi juga menghadirkan nuansa budaya yang autentik.",
+      "Berikut beberapa hotel dan resort di Bali yang terkenal dengan arsitektur tradisional yang memukau dan menjadi favorit turis global.",
+    ],
     leadParagraph:
-      "Pulau Bali tidak hanya terkenal karena pantainya yang indah dan budayanya yang kaya, tetapi juga karena konsep akomodasi unik yang memadukan kemewahan dengan arsitektur tradisional. Banyak hotel dan resort di Bali yang mengusung desain khas Bali dengan sentuhan alam, ukiran kayu, serta tata ruang yang mengikuti filosofi budaya lokal. Konsep ini sangat disukai wisatawan internasional",
+      "Pulau Bali tidak hanya terkenal karena pantainya yang indah dan budayanya yang kaya, tetapi juga karena konsep akomodasi unik yang memadukan kemewahan dengan arsitektur tradisional. Banyak hotel dan resort di Bali yang mengusung desain khas Bali dengan sentuhan alam, ukiran kayu, serta tata ruang yang mengikuti filosofi budaya lokal.",
     hotels: [
       {
         name: "Four Seasons Resort Bali at Sayan",
@@ -84,6 +91,7 @@ export const blogPosts: BlogPost[] = [
         categoryTag: "Lembah Sungai Ayung · Ubud",
         summary:
           "Terletak di kawasan hijau Ubud, resort ini dikenal dengan desain arsitektur yang menyatu dengan alam. Bangunan resort dibuat mengikuti kontur lembah Sungai Ayung sehingga memberikan suasana yang tenang dan eksklusif.",
+        featuresTitle: "Ciri khas arsitekturnya antara lain:",
         features: [
           "Atap alang-alang tradisional",
           "Struktur kayu dan batu alam",
@@ -104,6 +112,7 @@ export const blogPosts: BlogPost[] = [
         categoryTag: "Pola Desa Adat · Ubud",
         summary:
           "Resort mewah ini dirancang menyerupai desa tradisional Bali. Bangunannya mengikuti pola arsitektur desa dengan jalan kecil, pura, serta rumah-rumah dengan halaman pribadi.",
+        featuresTitle: "Beberapa elemen arsitektur khas Bali yang terlihat di Amandari:",
         features: [
           "Gerbang batu tradisional",
           "Bale-bale terbuka",
@@ -124,6 +133,7 @@ export const blogPosts: BlogPost[] = [
         categoryTag: "Tebing Samudra · Uluwatu",
         summary:
           "Berbeda dengan resort tradisional klasik, hotel ini memadukan arsitektur modern dengan filosofi desain Bali. Terletak di tebing Uluwatu, resort ini menawarkan pemandangan laut yang spektakuler.",
+        featuresTitle: "Ciri desainnya meliputi:",
         features: [
           "Material batu kapur dan kayu lokal",
           "Konsep ruang terbuka",
@@ -144,6 +154,7 @@ export const blogPosts: BlogPost[] = [
         categoryTag: "Karya Seni Lokal · Seminyak",
         summary:
           "Terletak di kawasan wisata populer Seminyak, hotel ini menggabungkan kemewahan modern dengan unsur seni Bali.",
+        featuresTitle: "Keunikan desainnya antara lain:",
         features: [
           "Ornamen ukiran tradisional",
           "Patung seni Bali di berbagai sudut hotel",
@@ -164,6 +175,7 @@ export const blogPosts: BlogPost[] = [
         categoryTag: "Eco-Luxury Bambu · Ubud",
         summary:
           "Resort unik ini terkenal karena bangunannya yang sebagian besar terbuat dari bambu dan material alami. Konsepnya mengedepankan eco-luxury dan keberlanjutan lingkungan.",
+        featuresTitle: "Beberapa keunikan Bambu Indah:",
         features: [
           "Rumah bambu dengan desain artistik",
           "Kolam alami dari mata air",
@@ -183,7 +195,7 @@ export const blogPosts: BlogPost[] = [
       "Ada beberapa alasan mengapa hotel bergaya tradisional Bali sangat diminati wisatawan mancanegara:",
     reasons: [
       {
-        number: "01",
+        number: "1",
         title: "Pengalaman budaya yang autentik",
         description:
           "Wisatawan ingin merasakan budaya lokal secara langsung melalui desain bangunan.",
@@ -192,7 +204,7 @@ export const blogPosts: BlogPost[] = [
         principle: "Autentisitas & Identitas Lokal",
       },
       {
-        number: "02",
+        number: "2",
         title: "Desain yang menyatu dengan alam",
         description:
           "Arsitektur Bali menekankan keseimbangan antara manusia, alam, dan spiritualitas.",
@@ -201,7 +213,7 @@ export const blogPosts: BlogPost[] = [
         principle: "Integrasi Ekologis Tropis",
       },
       {
-        number: "03",
+        number: "3",
         title: "Estetika yang unik",
         description:
           "Ukiran, taman tropis, dan material alami menciptakan suasana yang berbeda dari hotel modern di kota besar.",
@@ -210,7 +222,7 @@ export const blogPosts: BlogPost[] = [
         principle: "Kekayaan Tekstur Vernakular",
       },
       {
-        number: "04",
+        number: "4",
         title: "Filosofi arsitektur yang mendalam",
         description:
           "Banyak bangunan mengikuti konsep tata ruang tradisional Bali yang disebut Tri Hita Karana, yaitu keseimbangan antara manusia, alam, dan Tuhan.",
@@ -224,8 +236,6 @@ export const blogPosts: BlogPost[] = [
         "Hotel dan resort di Bali tidak hanya menawarkan kemewahan, tetapi juga menghadirkan pengalaman budaya yang unik melalui arsitektur tradisional. Kombinasi antara desain lokal, alam tropis, dan layanan kelas dunia menjadikan Bali sebagai salah satu destinasi wisata paling menarik di dunia.",
         "Bagi wisatawan internasional, menginap di resort bergaya tradisional Bali bukan sekadar liburan, tetapi juga kesempatan untuk merasakan filosofi hidup masyarakat Bali yang harmonis dengan alam.",
       ],
-      quote:
-        "Arsitektur Bali bukan sekadar tentang bentuk fisik bangunan, melainkan sebuah doa visual yang merayakan keharmonisan abadi antara manusia, alam semesta, dan Sang Pencipta.",
     },
     relatedArticleSlugs: [],
   },
