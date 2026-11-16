@@ -17,7 +17,7 @@ export function meta({ }: Route.MetaArgs) {
     {
       name: "description",
       content:
-        "Jelajahi koleksi lengkap tas selempang & bahu wanita, tas jinjing, clutch, dompet, dan pouch buatan tangan dari tenun ikat Endek Bali, serat goni alami, dan kulit sapi asli.",
+        "Jelajahi koleksi lengkap aksesoris fashion, tas selempang & bahu wanita, tas jinjing, clutch, dompet, dan pouch buatan tangan dari tenun ikat Endek Bali, serat goni alami, dan kulit sapi asli.",
     },
   ];
 }

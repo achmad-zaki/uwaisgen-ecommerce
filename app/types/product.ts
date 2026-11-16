@@ -3,7 +3,8 @@ export type ProductCategory =
   | "handbags"
   | "clutches"
   | "wallets"
-  | "pouches";
+  | "pouches"
+  | "accessories";
 
 export type ProductMaterial = "endek" | "goni" | "leather";
 

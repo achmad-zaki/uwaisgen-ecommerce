@@ -1,5 +1,6 @@
 import type { ProductCategory } from "~/types/product";
 import hamiraBagImg from "~/assets/tas-selempang-bahu-wanita/hamira-bag-tas-wanita-etnik-bali.webp";
+import lanyardEndekImg from "~/assets/aksesoris-fashion/lanyard-endek-2-sisi-handmade-etnik-bali.webp";
 
 export interface CategoryDetail {
   id: ProductCategory;
@@ -11,6 +12,14 @@ export interface CategoryDetail {
 }
 
 export const categoriesData: CategoryDetail[] = [
+  {
+    id: "accessories",
+    name: "Aksesoris Fashion",
+    tagline: "Lanyard & Nametag Etnik",
+    description: "Koleksi aksesoris lanyard dan nametag handmade berbahan tenun ikat Endek Bali asli dipadukan tali kulit premium.",
+    image: lanyardEndekImg,
+    itemCount: 3,
+  },
   {
     id: "shoulder-bags",
     name: "Tas Selempang & Bahu Wanita",

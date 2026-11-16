@@ -38,6 +38,7 @@ export function ProductFilters({
     { id: "clutches", label: "Clutch" },
     { id: "wallets", label: "Dompet" },
     { id: "pouches", label: "Pouch Serbaguna" },
+    { id: "accessories", label: "Aksesoris Fashion" },
   ];
 
   const materials: { id: string; label: string }[] = [

@@ -31,6 +31,12 @@ export const siteConfig = {
   ],
   categories: [
     {
+      id: "accessories",
+      name: "Aksesoris Fashion",
+      href: "/products?category=accessories",
+      description: "Lanyard ID card dan aksesoris etnik buatan tangan memadukan tenun ikat Endek Bali dan tali kulit asli.",
+    },
+    {
       id: "shoulder-bags",
       name: "Tas Selempang & Bahu Wanita",
       href: "/products?category=shoulder-bags",

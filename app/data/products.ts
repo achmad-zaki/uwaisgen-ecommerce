@@ -3,8 +3,124 @@ import hamiraBagImg from "~/assets/tas-selempang-bahu-wanita/hamira-bag-tas-wani
 import jameelaBagImg from "~/assets/tas-selempang-bahu-wanita/jameela-bag-tas-wanita-etnik-bali.webp";
 import basmaBagImg from "~/assets/tas-selempang-bahu-wanita/basma-bag-tas-wanita-endek-bali.webp";
 import benazirBagImg from "~/assets/tas-selempang-bahu-wanita/benazir-bag-tas-wanita-endek-bali.webp";
+import lanyardEndek2SisiImg from "~/assets/aksesoris-fashion/lanyard-endek-2-sisi-handmade-etnik-bali.webp";
+import lanyardNametagSimcardImg from "~/assets/aksesoris-fashion/lanyard-tenun-endek-nametag-simcard.webp";
+import souvenirLanyardEndekImg from "~/assets/aksesoris-fashion/souvenir-etnik-bali-lanyard-tenun-endek.webp";
 
 export const productsData: Product[] = [
+  {
+    id: "uw-017",
+    slug: "lanyard-endek-2-sisi-handmade-etnik-bali",
+    name: "Lanyard Endek 2 Sisi Handmade Etnik Bali",
+    price: 135000,
+    compareAtPrice: 165000,
+    category: "accessories",
+    categoryName: "Aksesoris Fashion",
+    materials: ["endek", "leather"],
+    materialNames: ["Tenun Endek Bali", "Kulit Sapi Asli"],
+    materialDescription:
+      "Holder ID card 2 sisi berbahan tenun ikat Endek Bali asli dipadukan tali lanyard leher dari kulit sapi asli warna havana tan yang lembut dan tahan lama.",
+    dimensions: "8 x 12 cm (Tali: 45 cm)",
+    colors: [
+      { name: "Magenta & Havana", hex: "#8E24AA" },
+      { name: "Teal Heritage", hex: "#1D6F6E" },
+    ],
+    images: [
+      lanyardEndek2SisiImg,
+      "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80",
+    ],
+    shortDescription:
+      "Lanyard ID card holder 2 sisi berbahan tenun ikat Endek Bali asli dengan tali leher kulit sapi asli samak nabati.",
+    description:
+      "Lanyard Endek 2 Sisi Handmade Etnik Bali memadukan kebutuhan profesional harian dengan sentuhan warisan budaya. Dilengkapi 2 slot (sisi depan dengan mika transparan untuk kartu identitas kantor / e-money, sisi belakang untuk kartu akses atau kartu nama). Tali kulit sapi aslinya nyaman di leher dan dilengkapi pengait logam putar antik yang kuat.",
+    craftsmanshipDetails:
+      "Kain tenun Endek Bali dipotong presisi dan dijahit rapi dengan bingkai mika berkualitas tinggi serta tali kulit samak nabati yang tidak membuat leher lecet.",
+    careInstructions: [
+      "Lap perlahan bagian mika dan tenun dengan kain microfiber bersih.",
+      "Hindari merendam tali kulit ke dalam air.",
+    ],
+    shippingInfo:
+      "Dikirim langsung dari Denpasar, Bali. Termasuk kemasan pelindung eksklusif.",
+    badge: "bestseller",
+    isAvailable: true,
+    featured: true,
+    sku: "UWG-ACC-017",
+  },
+  {
+    id: "uw-018",
+    slug: "lanyard-tenun-endek-nametag-simcard",
+    name: "Lanyard Tenun Endek Nametag Simcard",
+    price: 145000,
+    compareAtPrice: 175000,
+    category: "accessories",
+    categoryName: "Aksesoris Fashion",
+    materials: ["endek", "leather"],
+    materialNames: ["Tenun Endek Bali", "Kulit Sapi Asli"],
+    materialDescription:
+      "Holder nametag multifungsi berbahan tenun ikat Endek Bali warna royal blue dengan slot khusus kartu identitas, e-toll, serta saku kartu cadangan / simcard.",
+    dimensions: "8 x 12.5 cm (Tali: 45 cm)",
+    colors: [
+      { name: "Royal Blue Endek", hex: "#1A365D" },
+      { name: "Magenta Floral", hex: "#C2185B" },
+    ],
+    images: [
+      lanyardNametagSimcardImg,
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80",
+    ],
+    shortDescription:
+      "Lanyard nametag multifungsi bermotif tenun ikat Endek Bali dengan slot ID card transparan dan saku ekstra kartu / simcard.",
+    description:
+      "Tampil percaya diri di kantor atau seminar dengan Lanyard Tenun Endek Nametag Simcard. Menghadirkan kompartemen fungsional untuk menyimpan kartu identitas, kartu nama, simcard cadangan, maupun kartu transportasi Anda dengan aman. Tali gantungan leher ergonomis berwarna hitam elegan melengkapi tampilan profesional yang berkelas.",
+    craftsmanshipDetails:
+      "Dibuat dengan teknik pelipatan presisi dan jahitan tepi yang kuat. Dilengkapi gantungan logam kait putar anti-karat.",
+    careInstructions: [
+      "Gunakan lap kering untuk membersihkan debu.",
+      "Simpan di tempat yang kering saat tidak digunakan.",
+    ],
+    shippingInfo:
+      "Kemasan rapi dan aman, siap dikirim ke seluruh Indonesia.",
+    badge: "new",
+    isAvailable: true,
+    featured: true,
+    sku: "UWG-ACC-018",
+  },
+  {
+    id: "uw-019",
+    slug: "souvenir-etnik-bali-lanyard-tenun-endek",
+    name: "Souvenir Etnik Bali Lanyard Tenun Endek",
+    price: 125000,
+    category: "accessories",
+    categoryName: "Aksesoris Fashion",
+    materials: ["endek", "leather"],
+    materialNames: ["Tenun Endek Bali", "Kulit Sapi Asli"],
+    materialDescription:
+      "Lanyard nametag etnik bernuansa hijau toska / teal dengan tenun ikat Endek Bali asli, sangat cocok untuk koleksi pribadi maupun cinderamata eksklusif instansi.",
+    dimensions: "7.5 x 11.5 cm (Tali: 45 cm)",
+    colors: [
+      { name: "Teal Emerald", hex: "#1D6F6E" },
+      { name: "Ochre Sand", hex: "#B58A62" },
+    ],
+    images: [
+      souvenirLanyardEndekImg,
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80",
+    ],
+    shortDescription:
+      "Souvenir eksklusif lanyard ID card dari tenun ikat Endek Bali bernuansa teal toska elegan dengan tali leher kokoh.",
+    description:
+      "Souvenir Etnik Bali Lanyard Tenun Endek menghadirkan cenderamata otentik khas Pulau Dewata yang sangat praktis dan bernilai guna tinggi. Populer sebagai cinderamata seminar, corporate gift, maupun aksesoris harian para profesional yang bangga mengenakan produk lokal bermutu tinggi.",
+    craftsmanshipDetails:
+      "Kain tenun Endek Bali hasil karya penenun lokal dengan finishing halus dan lapisan penguat agar tetap tegak dan rapi.",
+    careInstructions: [
+      "Bersihkan secara berkala menggunakan kain lembut.",
+      "Jauhkan dari benda tajam agar tenun tidak tergores.",
+    ],
+    shippingInfo:
+      "Tersedia untuk pesanan satuan maupun partai besar (souvenir/cinderamata instansi).",
+    badge: "limited",
+    isAvailable: true,
+    featured: true,
+    sku: "UWG-ACC-019",
+  },
   {
     id: "uw-013",
     slug: "hamira-bag-tas-wanita-etnik-bali",
