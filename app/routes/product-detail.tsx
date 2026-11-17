@@ -8,7 +8,6 @@ import {
   RiShieldCheckLine,
   RiTruckLine,
   RiCheckLine,
-  RiSparklingLine,
 } from "@remixicon/react";
 import { getProductBySlug, getRelatedProducts, productsData } from "~/data/products";
 import { PageContainer } from "~/components/layout/page-container";

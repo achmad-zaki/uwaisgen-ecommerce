@@ -12,13 +12,6 @@ export interface ProductColor {
   hex: string;
 }
 
-export interface ProductDimensions {
-  length: number;
-  width: number;
-  height: number;
-  unit: "cm" | "mm";
-}
-
 export interface Product {
   id: string;
   slug: string;
@@ -50,14 +43,4 @@ export type SortOption =
   | "price-low"
   | "price-high"
   | "name-asc";
-
-export interface ProductFilterState {
-  category?: ProductCategory | "all";
-  material?: ProductMaterial | "all";
-  search?: string;
-  sort?: SortOption;
-  minPrice?: number;
-  maxPrice?: number;
-  inStockOnly?: boolean;
-}
 

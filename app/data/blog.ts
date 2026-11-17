@@ -245,10 +245,6 @@ export function getBlogPostBySlug(slug: string): BlogPost | undefined {
   return blogPosts.find((post) => post.slug === slug);
 }
 
-export function getFeaturedBlogPost(): BlogPost {
-  return blogPosts[0];
-}
-
 export function getRelatedBlogPosts(slug: string): BlogPost[] {
   return blogPosts.filter((post) => post.slug !== slug);
 }

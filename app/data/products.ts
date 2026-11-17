@@ -376,13 +376,6 @@ export function getFeaturedProducts(limit = 4): Product[] {
 }
 
 /**
- * Helper to get products by category
- */
-export function getProductsByCategory(category: string): Product[] {
-  return productsData.filter((p) => p.category === category);
-}
-
-/**
  * Helper to get related products
  */
 export function getRelatedProducts(currentSlug: string, limit = 4): Product[] {

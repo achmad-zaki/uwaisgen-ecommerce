@@ -1,4 +1,4 @@
-import type { GalleryCategoryTab, GalleryItem } from "~/types/gallery";
+import type { GalleryItem } from "~/types/gallery";
 
 import kunjunganTitiekSoehartoImg from "~/assets/galleries/kunjungan-titiek-soeharto-inacraft.webp";
 import founderBersamaPelangganImg from "~/assets/galleries/founder-rosilawati-bersama-pelanggan.webp";
@@ -6,13 +6,6 @@ import showcaseTenunImg from "~/assets/galleries/showcase-tas-dan-koleksi-tenun.
 import testimoniSelempangImg from "~/assets/galleries/testimoni-tas-selempang-kerja.webp";
 import pelangganPouchImg from "~/assets/galleries/pelanggan-pouch-tenun-galeri.webp";
 import pelangganBelanjaImg from "~/assets/galleries/pelanggan-belanja-koleksi-uwaisgen.webp";
-
-export const galleryCategories: GalleryCategoryTab[] = [
-  { id: "all", label: "Semua" },
-  { id: "testimoni", label: "Testimoni" },
-  { id: "pameran", label: "Pameran" },
-  { id: "galeri", label: "Galeri & Workshop" },
-];
 
 export const galleryItems: GalleryItem[] = [
   {

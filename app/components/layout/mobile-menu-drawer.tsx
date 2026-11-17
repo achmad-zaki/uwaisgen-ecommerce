@@ -1,7 +1,6 @@
 import { Link, useLocation } from "react-router";
 import logoImg from "~/assets/logo.webp";
 import {
-  RiCloseLine,
   RiWhatsappLine,
   RiInstagramLine,
   RiArrowRightSLine,
@@ -11,8 +10,6 @@ import { getGeneralInquiryWhatsAppUrl } from "~/lib/whatsapp";
 import {
   Sheet,
   SheetContent,
-  SheetHeader,
-  SheetTitle,
 } from "~/components/ui/sheet";
 
 interface MobileMenuDrawerProps {

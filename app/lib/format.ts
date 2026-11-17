@@ -11,15 +11,3 @@ export function formatIDR(amount: number): string {
   }).format(amount);
 }
 
-/**
- * Format date in Indonesian locale or standard readable format.
- */
-export function formatDate(dateString: string): string {
-  const date = new Date(dateString);
-  return new Intl.DateTimeFormat("id-ID", {
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-  }).format(date);
-}
-

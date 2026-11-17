@@ -16,7 +16,10 @@ import {
 } from "~/components/ui/dialog";
 import { siteConfig } from "~/config/site";
 import { galleryItems } from "~/data/galleries";
-import { getGeneralInquiryWhatsAppUrl } from "~/lib/whatsapp";
+import {
+  getGalleryInquiryWhatsAppUrl,
+  getGeneralInquiryWhatsAppUrl,
+} from "~/lib/whatsapp";
 import type { GalleryItem } from "~/types/gallery";
 
 export function meta() {
@@ -217,7 +220,7 @@ export default function TestimonyPage() {
                   <span>{activeIndex + 1} / {galleryItems.length}</span>
                   <Button asChild variant="ghost" size="sm" className="h-8 gap-1.5 text-xs text-foreground hover:text-primary">
                     <a
-                      href={getGeneralInquiryWhatsAppUrl()}
+                      href={getGalleryInquiryWhatsAppUrl(activeItem.alt)}
                       target="_blank"
                       rel="noopener noreferrer"
                     >

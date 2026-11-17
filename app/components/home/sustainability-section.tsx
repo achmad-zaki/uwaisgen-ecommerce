@@ -1,12 +1,12 @@
 import {
   RiAncientGateLine,
   RiHandHeartLine,
+  RiLeafLine,
   RiSparklingLine,
   RiVipCrownLine,
-  RiLeafLine,
 } from "@remixicon/react";
-import { PageContainer } from "~/components/layout/page-container";
 import { SectionHeading } from "~/components/common/section-heading";
+import { PageContainer } from "~/components/layout/page-container";
 import { cn } from "~/lib/utils";
 
 export function SustainabilitySection() {
@@ -93,6 +93,3 @@ export function SustainabilitySection() {
     </section>
   );
 }
-
-// Alias export for semantic naming
-export const KeunggulanSection = SustainabilitySection;
