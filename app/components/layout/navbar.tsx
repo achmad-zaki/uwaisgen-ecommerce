@@ -81,33 +81,37 @@ export function Navbar() {
             {/* Wishlist Link */}
             <Link
               to="/wishlist"
-              className="relative inline-flex size-11 items-center justify-center rounded-md text-foreground hover:bg-muted hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              className="inline-flex size-11 items-center justify-center rounded-md text-foreground hover:bg-muted hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               aria-label={`Wishlist (${wishlistCount} item)`}
             >
-              {wishlistCount > 0 ? (
-                <RiHeartFill className="size-5 text-primary" />
-              ) : (
-                <RiHeartLine className="size-5" />
-              )}
-              {wishlistCount > 0 && (
-                <span className="absolute top-2 right-2 flex size-4 items-center justify-center rounded-full bg-primary text-[10px] font-bold text-primary-foreground">
-                  {wishlistCount > 9 ? "9+" : wishlistCount}
-                </span>
-              )}
+              <div className="relative">
+                {wishlistCount > 0 ? (
+                  <RiHeartFill className="size-5 text-primary" />
+                ) : (
+                  <RiHeartLine className="size-5" />
+                )}
+                {wishlistCount > 0 && (
+                  <span className="absolute -top-1.5 -right-2 flex min-w-4 h-4 px-1 items-center justify-center rounded-full bg-primary text-[9px] font-bold text-primary-foreground leading-none">
+                    {wishlistCount > 9 ? "9+" : wishlistCount}
+                  </span>
+                )}
+              </div>
             </Link>
 
             {/* Cart / Shopping Bag Link */}
             <Link
               to="/cart"
-              className="relative inline-flex size-11 items-center justify-center rounded-md text-foreground hover:bg-muted hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              className="inline-flex size-11 items-center justify-center rounded-md text-foreground hover:bg-muted hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               aria-label={`Keranjang belanja (${cartCount} item)`}
             >
-              <RiShoppingBag3Line className="size-5" />
-              {cartCount > 0 && (
-                <span className="absolute top-2 right-2 flex size-4 items-center justify-center rounded-full bg-primary text-[10px] font-bold text-primary-foreground">
-                  {cartCount > 9 ? "9+" : cartCount}
-                </span>
-              )}
+              <div className="relative">
+                <RiShoppingBag3Line className="size-5" />
+                {cartCount > 0 && (
+                  <span className="absolute -top-1.5 -right-2 flex min-w-4 h-4 px-1 items-center justify-center rounded-full bg-primary text-[9px] font-bold text-primary-foreground leading-none">
+                    {cartCount > 9 ? "9+" : cartCount}
+                  </span>
+                )}
+              </div>
             </Link>
           </div>
         </div>

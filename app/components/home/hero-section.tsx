@@ -1,9 +1,9 @@
+import { RiArrowRightLine, RiSparklingLine, RiWhatsappLine } from "@remixicon/react";
 import { Link } from "react-router";
-import { RiArrowRightLine, RiWhatsappLine, RiSparklingLine } from "@remixicon/react";
-import { Button } from "~/components/ui/button";
+import heroImg from "~/assets/hero.webp";
 import { PageContainer } from "~/components/layout/page-container";
+import { Button } from "~/components/ui/button";
 import { getGeneralInquiryWhatsAppUrl } from "~/lib/whatsapp";
-import heroImg from "~/assets/tas-selempang-bahu-wanita/hamira-bag-tas-wanita-etnik-bali.webp";
 
 export function HeroSection() {
   return (
@@ -75,19 +75,6 @@ export function HeroSection() {
                   className="h-full w-full object-cover object-center"
                   loading="eager"
                 />
-              </div>
-
-              {/* Floating Craftsmanship Badge Card */}
-              <div className="absolute -bottom-5 -left-4 sm:-bottom-6 sm:-left-6 rounded-xl border border-border/90 bg-card/95 p-4 sm:p-5 shadow-lg backdrop-blur-md max-w-[220px] sm:max-w-[250px] space-y-1">
-                <span className="text-[10px] uppercase tracking-widest font-semibold text-primary font-sans block">
-                  Karya Pengrajin
-                </span>
-                <p className="font-serif text-sm sm:text-base font-medium text-foreground leading-snug">
-                  Dibuat perlahan oleh penenun desa di Bali
-                </p>
-                <span className="text-xs text-muted-foreground block font-sans">
-                  Bukan produksi massal
-                </span>
               </div>
             </div>
           </div>

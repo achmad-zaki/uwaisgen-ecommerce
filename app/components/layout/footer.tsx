@@ -2,7 +2,6 @@ import { Link } from "react-router";
 import logoImg from "~/assets/logo.webp";
 import {
   RiWhatsappLine,
-  RiInstagramLine,
   RiMapPinLine,
   RiHeartLine,
 } from "@remixicon/react";
@@ -122,7 +121,7 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Col 4: WhatsApp Orders & Social */}
+          {/* Col 4: WhatsApp Orders */}
           <div className="space-y-4">
             <h4 className="font-serif text-lg font-medium text-foreground">
               Pemesanan Langsung
@@ -143,18 +142,6 @@ export function Footer() {
               <span className="block text-[11px] text-muted-foreground mt-1.5 text-center">
                 {whatsappConfig.displayPhoneNumber}
               </span>
-            </div>
-
-            <div className="pt-2">
-              <a
-                href={siteConfig.instagram.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
-              >
-                <RiInstagramLine className="size-5" />
-                <span>Ikuti {siteConfig.instagram.handle}</span>
-              </a>
             </div>
           </div>
         </div>

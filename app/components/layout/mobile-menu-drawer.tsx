@@ -2,7 +2,6 @@ import { Link, useLocation } from "react-router";
 import logoImg from "~/assets/logo.webp";
 import {
   RiWhatsappLine,
-  RiInstagramLine,
   RiArrowRightSLine,
 } from "@remixicon/react";
 import { siteConfig } from "~/config/site";
@@ -101,17 +100,8 @@ export function MobileMenuDrawer({ isOpen, onClose }: MobileMenuDrawerProps) {
               <span>Chat via WhatsApp</span>
             </a>
 
-            <div className="mt-4 flex items-center justify-between text-xs text-muted-foreground">
+            <div className="mt-4 text-center text-xs text-muted-foreground">
               <span>{siteConfig.location}</span>
-              <a
-                href={siteConfig.instagram.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-1 hover:text-primary transition-colors"
-              >
-                <RiInstagramLine className="size-4" />
-                <span>{siteConfig.instagram.handle}</span>
-              </a>
             </div>
           </div>
         </div>

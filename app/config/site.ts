@@ -16,10 +16,6 @@ export const siteConfig = {
     "UwaisGen merayakan keaslian karya pengrajin Bali dengan tas dan dompet handmade premium dari kain tenun ikat Endek, serat goni alami, dan kulit asli.",
   url: "https://uwaisgen.com",
   location: "Bali, Indonesia",
-  instagram: {
-    handle: "@uwaisgen",
-    url: "https://instagram.com/uwaisgen",
-  },
   announcement: "Kerajinan Tangan Bali · Dibuat dengan Warisan Tradisi · Konsultasi Gratis via WhatsApp",
   navItems: [
     { label: "Beranda", href: "/" },
