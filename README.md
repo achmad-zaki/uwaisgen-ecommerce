@@ -12,6 +12,12 @@ Tujuan utama project ini adalah mereplikasi tampilan dan pengalaman pengguna dar
 - **Purpose:** Learning & Portfolio
 - **Development:** Independent Implementation
 
+## 🖼️ Preview
+
+| Desktop View | Mobile View |
+| :---: | :---: |
+| <img src="./public/MacBook%20%2013.webp" alt="UwaisGen Desktop Preview" width="480" /> | <img src="./public/Hand%20and%20iPhone%2016%20Pro.webp" alt="UwaisGen Mobile Preview" width="320" /> |
+
 ## ✨ Objectives
 
 Beberapa tujuan dari pengembangan project ini:
